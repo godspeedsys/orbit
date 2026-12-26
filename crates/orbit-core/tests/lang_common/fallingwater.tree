@@ -1,0 +1,94 @@
+document
+  units: metric
+  module: metric
+  rules: irc
+  catalog: 1
+level stream <At (neg 21/5M)>
+  storey: false
+level living <At 0>
+level second <At 31/10M>
+level third <At 59/10M>
+material ochre
+  color: #e3c690ff
+  hatch: concrete
+material rubble
+  color: #8a8378ff
+  hatch: rubble
+material cherokee
+  color: #8b2e1eff
+let slab_t = 2/5Cm
+defaults floor
+  thickness: slab_t
+  material: ochre
+  rules: 'none
+defaults parapet
+  height: 17/20Cm
+  thickness: 9/50Cm
+  material: ochre
+defaults terrain
+  material: rubble
+terrain ledge <At (tuple (neg 4/1M) 2/1M)>
+  outline: (rect! 20/1M 14/1M)
+  top: (- living slab_t)
+terrain cliff <At (tuple 16/1M 6/1M)>
+  outline: (rect! 8/1M 12/1M)
+  top: (+ second 6/5M)
+terrain bed <At (tuple (neg 8/1M) (neg 8/1M))>
+  outline: (rect! 30/1M 24/1M)
+  top: (- stream 1/2Cm)
+water run <At (tuple (neg 8/1M) (neg 8/1M))>
+  outline: (rect! 30/1M 9/1M)
+  top: stream
+  depth: 1/2Cm
+floor tray1 <On living> <At (tuple (neg 1/1M) (neg 5/1M))>
+  outline: (rect! 15/1M 10/1M)
+parapet rim1 <On tray1>
+  edges: [west south east]
+stair plunge <From plinth.top> <To living> <On tray1> <At (tuple 33/5M 6/1M)> <Facing north>
+  pin: top
+  support: hung
+  riser_style: open
+  width: 11/10M
+  railing: 'none
+  well_guard: 'none
+  rules: 'none
+box plinth <On bed> <At (- plunge.foot (tuple 4/5Cm 6/5M))>
+  size: (tuple 8/5M 7/5M 9/10Cm)
+  material: ochre
+for i in (.. 0 4)
+  extrude bolster <Against ledge.south> <At (from! plunge.foot (* (- i 1.5) 18/5M))> <Under tray1>
+    axis: across
+    length: 4/5Cm
+    material: ochre
+    profile: (poly! (tuple 0 0) (tuple 18/5M 0) (tuple 18/5M (neg 2/5Cm)) (tuple 12/5M (neg 2/5Cm)) (tuple 12/5M (neg 4/5Cm)) (tuple 6/5M (neg 4/5Cm)) (tuple 6/5M (neg 6/5M)) (tuple 0 (neg 6/5M)))
+extrude core <On ledge> <At (tuple 10/1M 2/5Cm)>
+  profile: (rect! 17/5M 14/5M)
+  top: (+ third 21/5M)
+  plan: encloses
+  material: rubble
+floor tray2 <On second> <At (tray1.at! 3/1M 4/5Cm)>
+  outline: (rect! 9/1M 13/1M)
+parapet rim2 <On tray2>
+floor tray3 <On third> <At (tray2.at! 2/1M 21/5M)>
+  outline: (rect! 6/1M 9/1M)
+parapet rim3 <On tray3>
+wall sill1 <On tray1> <Along (polyline! (tuple 17/5M 7/5M) (tuple 58/5M 7/5M) (tuple 58/5M 34/5M))>
+  height: 19/20Cm
+  thickness: 3/10Cm
+  material: rubble
+glazing ribbon <On sill1>
+  bays: 11/10M
+  rails: [11/10M]
+  materials: {frame:cherokee}
+  corner_posts: false
+door terrace <In ribbon.south> <At (bay! 2)>
+  swing: out
+wall drive_wall <On ledge> <From (tuple 15/1M 9/1M)> <To (tuple 15/1M 14/1M)>
+  top: second
+  thickness: 1/2Cm
+  material: rubble
+for i in (.. 0 5)
+  beam trellis <On drive_wall> <From drive_wall.west> <To cliff.west> <At (spread! i 5)>
+    section: (tuple 1/4Cm 1/2Cm)
+    bear: 2/5Cm
+    material: ochre

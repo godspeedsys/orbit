@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="594mm" height="420mm" viewBox="0 0 594 420" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" font-family="Helvetica, Arial, sans-serif" xml:space="preserve">
+<title>A102 Elevations and sections</title>
+<defs>
+<pattern id="h1" width="1.5" height="1.5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M0 0.75H1.5" stroke-width="0.13"/></pattern>
+<pattern id="h2" width="2" height="2" patternUnits="userSpaceOnUse"><path d="M0.35 0.35h0.3v0.3h-0.3ZM1.35 1.35h0.3v0.3h-0.3Z" fill="#000" stroke="none"/></pattern>
+<pattern id="h3" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M0 1.5H3" stroke-width="0.13"/></pattern>
+</defs>
+<rect width="594" height="420" fill="#fff" stroke="none"/>
+<path d="M10 410L584 410L584 10L10 10Z" stroke-width="0.5"/>
+<g data-view="elevation_north" data-kind="elevation">
+<path d="M258 108.5L18 108.5" stroke-width="0.5"/>
+<path d="M58 106.5L58 52.5" stroke-width="0.35"/>
+<path d="M218 106.5L218 52.5" stroke-width="0.35"/>
+<path d="M58 108.5L58 106.5" stroke-width="0.35"/>
+<path d="M218 108.5L218 106.5" stroke-width="0.35"/>
+<path d="M58 52.5L58 22.5" stroke-width="0.35"/>
+<path d="M58 22.5L218 22.5" stroke-width="0.35"/>
+<path d="M218 52.5L218 22.5" stroke-width="0.35"/>
+<path d="M58 106.5L218 106.5" stroke-width="0.25"/>
+<path d="M58 52.5L218 52.5" stroke-width="0.25"/>
+<path d="M142 88.5L142 64.5" stroke-width="0.25"/>
+<path d="M142 88.5L178 88.5" stroke-width="0.25"/>
+<path d="M142 64.5L178 64.5" stroke-width="0.25"/>
+<path d="M178 88.5L178 64.5" stroke-width="0.25"/>
+<path d="M58 111.5L58 108.5" stroke-width="0.18" stroke-dasharray="2 1" stroke-linecap="butt"/>
+<path d="M58 111.5L218 111.5" stroke-width="0.18" stroke-dasharray="2 1" stroke-linecap="butt"/>
+<path d="M218 111.5L218 108.5" stroke-width="0.18" stroke-dasharray="2 1" stroke-linecap="butt"/>
+<path d="M226 106.5L227.5 104.5L224.5 104.5ZM223 106.5L253.325 106.5" stroke-width="0.18"/>
+<text x="229" y="105.5" font-size="3.482" fill="#000" stroke="none">Ground ±0.000</text>
+<path d="M226 52.5L227.5 50.5L224.5 50.5ZM223 52.5L249.648 52.5" stroke-width="0.18"/>
+<text x="229" y="51.5" font-size="3.482" fill="#000" stroke="none">Plate +2.700</text>
+<path d="M226 22.5L227.5 20.5L224.5 20.5ZM223 22.5L250.808 22.5" stroke-width="0.18"/>
+<text x="229" y="21.5" font-size="3.482" fill="#000" stroke="none">Ridge +4.200</text>
+<text x="18" y="119" font-size="4.875" fill="#000" stroke="none">North elevation</text>
+<path d="M18 120.5L50.782 120.5" stroke-width="0.35"/>
+<text x="18" y="124.5" font-size="3.482" fill="#000" stroke="none">Scale 1:50</text>
+<path d="M58.782 124.5L68.782 124.5L68.782 123L58.782 123Z" fill="#000" fill-rule="evenodd" stroke="none"/>
+<path d="M58.782 124.5L68.782 124.5L68.782 123L58.782 123Z" stroke-width="0.18"/>
+<path d="M68.782 124.5L78.782 124.5L78.782 123L68.782 123Z" stroke-width="0.18"/>
+<path d="M78.782 124.5L88.782 124.5L88.782 123L78.782 123Z" fill="#000" fill-rule="evenodd" stroke="none"/>
+<path d="M78.782 124.5L88.782 124.5L88.782 123L78.782 123Z" stroke-width="0.18"/>
+<path d="M88.782 124.5L98.782 124.5L98.782 123L88.782 123Z" stroke-width="0.18"/>
+<text x="58.782" y="122" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">0</text>
+<text x="78.782" y="122" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">1</text>
+<text x="98.782" y="122" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">2 m</text>
+</g>
+<g data-view="elevation_west" data-kind="elevation">
+<path d="M446 108.5L266 108.5" stroke-width="0.5"/>
+<path d="M306 106.5L306 52.5" stroke-width="0.35"/>
+<path d="M406 106.5L406 52.5" stroke-width="0.35"/>
+<path d="M306 108.5L306 106.5" stroke-width="0.35"/>
+<path d="M406 108.5L406 106.5" stroke-width="0.35"/>
+<path d="M306 52.5L356 22.5" stroke-width="0.35"/>
+<path d="M356 22.5L406 52.5" stroke-width="0.35"/>
+<path d="M306 106.5L406 106.5" stroke-width="0.25"/>
+<path d="M306 52.5L406 52.5" stroke-width="0.25"/>
+<path d="M306 111.5L306 108.5" stroke-width="0.18" stroke-dasharray="2 1" stroke-linecap="butt"/>
+<path d="M306 111.5L406 111.5" stroke-width="0.18" stroke-dasharray="2 1" stroke-linecap="butt"/>
+<path d="M406 111.5L406 108.5" stroke-width="0.18" stroke-dasharray="2 1" stroke-linecap="butt"/>
+<path d="M414 106.5L415.5 104.5L412.5 104.5ZM411 106.5L441.325 106.5" stroke-width="0.18"/>
+<text x="417" y="105.5" font-size="3.482" fill="#000" stroke="none">Ground ±0.000</text>
+<path d="M414 52.5L415.5 50.5L412.5 50.5ZM411 52.5L437.648 52.5" stroke-width="0.18"/>
+<text x="417" y="51.5" font-size="3.482" fill="#000" stroke="none">Plate +2.700</text>
+<path d="M414 22.5L415.5 20.5L412.5 20.5ZM411 22.5L438.808 22.5" stroke-width="0.18"/>
+<text x="417" y="21.5" font-size="3.482" fill="#000" stroke="none">Ridge +4.200</text>
+<text x="266" y="119" font-size="4.875" fill="#000" stroke="none">West elevation</text>
+<path d="M266 120.5L297.968 120.5" stroke-width="0.35"/>
+<text x="266" y="124.5" font-size="3.482" fill="#000" stroke="none">Scale 1:50</text>
+<path d="M305.968 124.5L315.968 124.5L315.968 123L305.968 123Z" fill="#000" fill-rule="evenodd" stroke="none"/>
+<path d="M305.968 124.5L315.968 124.5L315.968 123L305.968 123Z" stroke-width="0.18"/>
+<path d="M315.968 124.5L325.968 124.5L325.968 123L315.968 123Z" stroke-width="0.18"/>
+<path d="M325.968 124.5L335.968 124.5L335.968 123L325.968 123Z" fill="#000" fill-rule="evenodd" stroke="none"/>
+<path d="M325.968 124.5L335.968 124.5L335.968 123L325.968 123Z" stroke-width="0.18"/>
+<path d="M335.968 124.5L345.968 124.5L345.968 123L335.968 123Z" stroke-width="0.18"/>
+<text x="305.968" y="122" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">0</text>
+<text x="325.968" y="122" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">1</text>
+<text x="345.968" y="122" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">2 m</text>
+</g>
+<g data-view="section_a" data-kind="section">
+<path d="M58 221L64 221L64 167L58 167Z" fill="url(#h1)" fill-rule="evenodd" stroke="none" data-poche="brick"/>
+<path d="M212 221L218 221L218 167L212 167Z" fill="url(#h1)" fill-rule="evenodd" stroke="none" data-poche="brick"/>
+<path d="M158 179L160 179L160 167L158 167Z" fill="url(#h1)" fill-rule="evenodd" stroke="none" data-poche="brick"/>
+<path d="M58 226L218 226L218 221L58 221Z" fill="url(#h2)" fill-rule="evenodd" stroke="none" data-poche="concrete"/>
+<path d="M58 167L218 167L218 137L58 137Z" fill="none" fill-rule="evenodd" stroke="none" data-poche="slate"/>
+<path d="M159.2 221L160 221L160 180.2L159.2 180.2Z" fill="url(#h1)" fill-rule="evenodd" stroke="none" data-poche="timber"/>
+<path d="M18 251L258 251L258 223L218 223L218 226L58 226L58 223L18 223Z" fill="url(#h3)" fill-rule="evenodd" stroke="none" data-poche="earth"/>
+<path d="M58 221L64 221L64 167L58 167Z" stroke-width="0.5"/>
+<path d="M212 221L218 221L218 167L212 167Z" stroke-width="0.5"/>
+<path d="M158 179L160 179L160 167L158 167Z" stroke-width="0.5"/>
+<path d="M58 221L58 226L218 226L218 221" stroke-width="0.5"/>
+<path d="M212 221L64 221" stroke-width="0.5"/>
+<path d="M64 167L158 167" stroke-width="0.5"/>
+<path d="M160 167L212 167" stroke-width="0.5"/>
+<path d="M218 167L218 137L58 137L58 167" stroke-width="0.5"/>
+<path d="M18 251L258 251" stroke-width="0.5"/>
+<path d="M58 223L18 223" stroke-width="0.5"/>
+<path d="M258 223L218 223" stroke-width="0.5"/>
+<path d="M160 221L160 180.2L159.2 180.2L159.2 221" stroke-width="0.5"/>
+<path d="M98 203L98 179" stroke-width="0.25"/>
+<path d="M98 203L134 203" stroke-width="0.25"/>
+<path d="M98 179L134 179" stroke-width="0.25"/>
+<path d="M134 203L134 179" stroke-width="0.25"/>
+<path d="M158 221L158 179" stroke-width="0.25"/>
+<path d="M160 180.2L160 179" stroke-width="0.25"/>
+<path d="M226 221L227.5 219L224.5 219ZM223 221L253.325 221" stroke-width="0.18"/>
+<text x="229" y="220" font-size="3.482" fill="#000" stroke="none">Ground ±0.000</text>
+<path d="M226 167L227.5 165L224.5 165ZM223 167L249.648 167" stroke-width="0.18"/>
+<text x="229" y="166" font-size="3.482" fill="#000" stroke="none">Plate +2.700</text>
+<path d="M226 137L227.5 135L224.5 135ZM223 137L250.808 137" stroke-width="0.18"/>
+<text x="229" y="136" font-size="3.482" fill="#000" stroke="none">Ridge +4.200</text>
+<text x="18" y="258.5" font-size="4.875" fill="#000" stroke="none">Section A</text>
+<path d="M18 260L38.864 260" stroke-width="0.35"/>
+<text x="18" y="264" font-size="3.482" fill="#000" stroke="none">Scale 1:50</text>
+<path d="M46.864 264L56.864 264L56.864 262.5L46.864 262.5Z" fill="#000" fill-rule="evenodd" stroke="none"/>
+<path d="M46.864 264L56.864 264L56.864 262.5L46.864 262.5Z" stroke-width="0.18"/>
+<path d="M56.864 264L66.864 264L66.864 262.5L56.864 262.5Z" stroke-width="0.18"/>
+<path d="M66.864 264L76.864 264L76.864 262.5L66.864 262.5Z" fill="#000" fill-rule="evenodd" stroke="none"/>
+<path d="M66.864 264L76.864 264L76.864 262.5L66.864 262.5Z" stroke-width="0.18"/>
+<path d="M76.864 264L86.864 264L86.864 262.5L76.864 262.5Z" stroke-width="0.18"/>
+<text x="46.864" y="261.5" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">0</text>
+<text x="66.864" y="261.5" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">1</text>
+<text x="86.864" y="261.5" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">2 m</text>
+</g>
+<g data-view="section_b" data-kind="section">
+<path d="M306 221L312 221L312 167L306 167Z" fill="url(#h1)" fill-rule="evenodd" stroke="none" data-poche="brick"/>
+<path d="M400 221L406 221L406 167L400 167Z" fill="url(#h1)" fill-rule="evenodd" stroke="none" data-poche="brick"/>
+<path d="M306 226L406 226L406 221L306 221Z" fill="url(#h2)" fill-rule="evenodd" stroke="none" data-poche="concrete"/>
+<path d="M306 167L406 167L356 137Z" fill="none" fill-rule="evenodd" stroke="none" data-poche="slate"/>
+<path d="M266 251L446 251L446 223L406 223L406 226L306 226L306 223L266 223Z" fill="url(#h3)" fill-rule="evenodd" stroke="none" data-poche="earth"/>
+<path d="M306 221L312 221L312 167L306 167Z" stroke-width="0.5"/>
+<path d="M400 221L406 221L406 167L400 167Z" stroke-width="0.5"/>
+<path d="M306 221L306 226L406 226L406 221" stroke-width="0.5"/>
+<path d="M400 221L312 221" stroke-width="0.5"/>
+<path d="M312 167L400 167" stroke-width="0.5"/>
+<path d="M406 167L356 137L306 167" stroke-width="0.5"/>
+<path d="M266 251L446 251" stroke-width="0.5"/>
+<path d="M306 223L266 223" stroke-width="0.5"/>
+<path d="M446 223L406 223" stroke-width="0.5"/>
+<path d="M414 221L415.5 219L412.5 219ZM411 221L441.325 221" stroke-width="0.18"/>
+<text x="417" y="220" font-size="3.482" fill="#000" stroke="none">Ground ±0.000</text>
+<path d="M414 167L415.5 165L412.5 165ZM411 167L437.648 167" stroke-width="0.18"/>
+<text x="417" y="166" font-size="3.482" fill="#000" stroke="none">Plate +2.700</text>
+<path d="M414 137L415.5 135L412.5 135ZM411 137L438.808 137" stroke-width="0.18"/>
+<text x="417" y="136" font-size="3.482" fill="#000" stroke="none">Ridge +4.200</text>
+<text x="266" y="258.5" font-size="4.875" fill="#000" stroke="none">Section B</text>
+<path d="M266 260L286.864 260" stroke-width="0.35"/>
+<text x="266" y="264" font-size="3.482" fill="#000" stroke="none">Scale 1:50</text>
+<path d="M294.864 264L304.864 264L304.864 262.5L294.864 262.5Z" fill="#000" fill-rule="evenodd" stroke="none"/>
+<path d="M294.864 264L304.864 264L304.864 262.5L294.864 262.5Z" stroke-width="0.18"/>
+<path d="M304.864 264L314.864 264L314.864 262.5L304.864 262.5Z" stroke-width="0.18"/>
+<path d="M314.864 264L324.864 264L324.864 262.5L314.864 262.5Z" fill="#000" fill-rule="evenodd" stroke="none"/>
+<path d="M314.864 264L324.864 264L324.864 262.5L314.864 262.5Z" stroke-width="0.18"/>
+<path d="M324.864 264L334.864 264L334.864 262.5L324.864 262.5Z" stroke-width="0.18"/>
+<text x="294.864" y="261.5" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">0</text>
+<text x="314.864" y="261.5" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">1</text>
+<text x="334.864" y="261.5" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">2 m</text>
+</g>
+<g data-title="">
+<path d="M524 410L524 10" stroke-width="0.5"/>
+<text x="526" y="408" font-size="3.482" fill="#000" stroke="none">Sheet 2 of 3</text>
+<path d="M524 403.5L584 403.5" stroke-width="0.18"/>
+<text x="526" y="401.5" font-size="6.964" fill="#000" stroke="none">A102</text>
+<path d="M524 394.5L584 394.5" stroke-width="0.18"/>
+<text x="526" y="392.5" font-size="3.482" fill="#000" stroke="none">Date: 2026-01-15</text>
+<path d="M524 388L584 388" stroke-width="0.18"/>
+<text x="526" y="382" font-size="3.482" fill="#000" stroke="none">Dimensions in millimetres;</text>
+<text x="526" y="386" font-size="3.482" fill="#000" stroke="none">elevations in metres</text>
+<path d="M524 377.5L584 377.5" stroke-width="0.18"/>
+<text x="526" y="375.5" font-size="3.482" fill="#000" stroke="none">Scale: 1:50</text>
+<path d="M524 371L584 371" stroke-width="0.18"/>
+<text x="526" y="361" font-size="6.964" fill="#000" stroke="none">Elevations and</text>
+<text x="526" y="369" font-size="6.964" fill="#000" stroke="none">sections</text>
+<path d="M524 354L584 354" stroke-width="0.18"/>
+<text x="526" y="352" font-size="3.482" fill="#000" stroke="none">Orbit</text>
+<path d="M524 347.5L584 347.5" stroke-width="0.18"/>
+<text x="526" y="345.5" font-size="3.482" fill="#000" stroke="none">1 Lattice Lane</text>
+<path d="M524 341L584 341" stroke-width="0.18"/>
+<text x="526" y="339" font-size="4.875" fill="#000" stroke="none">Two-room house</text>
+<path d="M524 333.5L584 333.5" stroke-width="0.18"/>
+<text x="526" y="14.5" font-size="3.482" fill="#000" stroke="none">Notes</text>
+<text x="526" y="18.5" font-size="3.482" fill="#000" stroke="none">1.</text>
+<text x="531.404" y="18.5" font-size="3.482" fill="#000" stroke="none">UNCHECKED: this sheet has</text>
+<text x="531.404" y="22.5" font-size="3.482" fill="#000" stroke="none">not been compared with the</text>
+<text x="531.404" y="26.5" font-size="3.482" fill="#000" stroke="none">model.</text>
+</g>
+</svg>

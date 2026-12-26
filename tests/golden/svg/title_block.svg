@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" font-family="Helvetica, Arial, sans-serif" xml:space="preserve">
+<title>A101 Ground floor plan</title>
+<rect width="420" height="297" fill="#fff" stroke="none"/>
+<path d="M10 287L410 287L410 10L10 10Z" stroke-width="0.5"/>
+<g data-title="">
+<path d="M350 287L350 10" stroke-width="0.5"/>
+<text x="352" y="285" font-size="3.482" fill="#000" stroke="none">Sheet 1 of 7</text>
+<path d="M350 280.5L410 280.5" stroke-width="0.18"/>
+<text x="352" y="278.5" font-size="6.964" fill="#000" stroke="none">A101</text>
+<path d="M350 271.5L410 271.5" stroke-width="0.18"/>
+<text x="352" y="269.5" font-size="3.482" fill="#000" stroke="none">Date: 2026-03-01</text>
+<path d="M350 265L410 265" stroke-width="0.18"/>
+<text x="352" y="259" font-size="3.482" fill="#000" stroke="none">Dimensions in millimetres, levels in</text>
+<text x="352" y="263" font-size="3.482" fill="#000" stroke="none">metres</text>
+<path d="M350 254.5L410 254.5" stroke-width="0.18"/>
+<text x="352" y="252.5" font-size="3.482" fill="#000" stroke="none">Scale: 1:50</text>
+<path d="M350 248L410 248" stroke-width="0.18"/>
+<text x="352" y="246" font-size="6.964" fill="#000" stroke="none">Ground floor plan</text>
+<path d="M350 239L410 239" stroke-width="0.18"/>
+<text x="352" y="237" font-size="3.482" fill="#000" stroke="none">Orbit &lt;test&gt;</text>
+<path d="M350 232.5L410 232.5" stroke-width="0.18"/>
+<text x="352" y="230.5" font-size="3.482" fill="#000" stroke="none">1 Mill Lane, Ohiopyle</text>
+<path d="M350 226L410 226" stroke-width="0.18"/>
+<text x="352" y="218.4" font-size="4.875" fill="#000" stroke="none">House &amp; Studio at Mill</text>
+<text x="352" y="224" font-size="4.875" fill="#000" stroke="none">Run</text>
+<path d="M350 212.9L410 212.9" stroke-width="0.18"/>
+<circle cx="380" cy="200.9" r="6" stroke-width="0.18"/>
+<path d="M383 206.096L377 195.704" stroke-width="0.18"/>
+<path d="M377 195.704L378.268 201.9L381.732 199.9Z" fill="#000" stroke="none"/>
+<text x="375.5" y="194.356" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">N</text>
+<path d="M350 188.9L410 188.9" stroke-width="0.18"/>
+<text x="352" y="14.5" font-size="3.482" fill="#000" stroke="none">Sheet index</text>
+<text x="352" y="18.5" font-size="3.482" fill="#000" stroke="none">A101</text>
+<text x="362.63" y="18.5" font-size="3.482" fill="#000" stroke="none">Ground floor plan</text>
+<text x="352" y="22.5" font-size="3.482" fill="#000" stroke="none">A102</text>
+<text x="362.63" y="22.5" font-size="3.482" fill="#000" stroke="none">Upper floor plan and roof</text>
+<text x="362.63" y="26.5" font-size="3.482" fill="#000" stroke="none">plan</text>
+<text x="352" y="30.5" font-size="3.482" fill="#000" stroke="none">A201</text>
+<text x="362.63" y="30.5" font-size="3.482" fill="#000" stroke="none">Elevations</text>
+<text x="352" y="34.5" font-size="3.482" fill="#000" stroke="none">A301</text>
+<text x="362.63" y="34.5" font-size="3.482" fill="#000" stroke="none">Sections</text>
+<text x="352" y="41" font-size="3.482" fill="#000" stroke="none">Notes</text>
+<text x="352" y="45" font-size="3.482" fill="#000" stroke="none">1.</text>
+<text x="357.404" y="45" font-size="3.482" fill="#000" stroke="none">No foundation plan.</text>
+<text x="352" y="49" font-size="3.482" fill="#000" stroke="none">2.</text>
+<text x="357.404" y="49" font-size="3.482" fill="#000" stroke="none">No ceiling-height lines under</text>
+<text x="357.404" y="53" font-size="3.482" fill="#000" stroke="none">sloping ceilings.</text>
+<text x="352" y="57" font-size="3.482" fill="#000" stroke="none">3.</text>
+<text x="357.404" y="57" font-size="3.482" fill="#000" stroke="none">No wall-type or hatch legend.</text>
+<text x="352" y="61" font-size="3.482" fill="#000" stroke="none">4.</text>
+<text x="357.404" y="61" font-size="3.482" fill="#000" stroke="none">Support is checked for</text>
+<text x="357.404" y="65" font-size="3.482" fill="#000" stroke="none">connectivity only.</text>
+</g>
+</svg>

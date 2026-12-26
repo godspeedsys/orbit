@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="609.6mm" height="457.2mm" viewBox="0 0 609.6 457.2" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" font-family="Helvetica, Arial, sans-serif" xml:space="preserve">
+<title>A102 Section A and section B</title>
+<defs>
+<pattern id="h1" width="1.5" height="1.5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M0 0.75H1.5" stroke-width="0.13"/></pattern>
+<pattern id="h2" width="2" height="2" patternUnits="userSpaceOnUse"><path d="M0.35 0.35h0.3v0.3h-0.3ZM1.35 1.35h0.3v0.3h-0.3Z" fill="#000" stroke="none"/></pattern>
+<pattern id="h3" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M0 1.5H3" stroke-width="0.13"/></pattern>
+</defs>
+<rect width="609.6" height="457.2" fill="#fff" stroke="none"/>
+<path d="M10 447.2L599.6 447.2L599.6 10L10 10Z" stroke-width="0.5"/>
+<g data-view="section_a" data-kind="section">
+<path d="M59.667 110L65.917 110L65.917 53.75L59.667 53.75Z" fill="url(#h1)" fill-rule="evenodd" stroke="none" data-poche="brick"/>
+<path d="M220.083 110L226.333 110L226.333 53.75L220.083 53.75Z" fill="url(#h1)" fill-rule="evenodd" stroke="none" data-poche="brick"/>
+<path d="M163.833 66.25L165.917 66.25L165.917 53.75L163.833 53.75Z" fill="url(#h1)" fill-rule="evenodd" stroke="none" data-poche="brick"/>
+<path d="M59.667 115.208L226.333 115.208L226.333 110L59.667 110Z" fill="url(#h2)" fill-rule="evenodd" stroke="none" data-poche="concrete"/>
+<path d="M59.667 53.75L226.333 53.75L226.333 22.5L59.667 22.5Z" fill="none" fill-rule="evenodd" stroke="none" data-poche="slate"/>
+<path d="M165.083 110L165.917 110L165.917 67.5L165.083 67.5Z" fill="url(#h1)" fill-rule="evenodd" stroke="none" data-poche="timber"/>
+<path d="M18 141.25L268 141.25L268 112.083L226.333 112.083L226.333 115.208L59.667 115.208L59.667 112.083L18 112.083Z" fill="url(#h3)" fill-rule="evenodd" stroke="none" data-poche="earth"/>
+<path d="M59.667 110L65.917 110L65.917 53.75L59.667 53.75Z" stroke-width="0.5"/>
+<path d="M220.083 110L226.333 110L226.333 53.75L220.083 53.75Z" stroke-width="0.5"/>
+<path d="M163.833 66.25L165.917 66.25L165.917 53.75L163.833 53.75Z" stroke-width="0.5"/>
+<path d="M59.667 110L59.667 115.208L226.333 115.208L226.333 110" stroke-width="0.5"/>
+<path d="M220.083 110L65.917 110" stroke-width="0.5"/>
+<path d="M65.917 53.75L163.833 53.75" stroke-width="0.5"/>
+<path d="M165.917 53.75L220.083 53.75" stroke-width="0.5"/>
+<path d="M226.333 53.75L226.333 22.5L59.667 22.5L59.667 53.75" stroke-width="0.5"/>
+<path d="M18 141.25L268 141.25" stroke-width="0.5"/>
+<path d="M59.667 112.083L18 112.083" stroke-width="0.5"/>
+<path d="M268 112.083L226.333 112.083" stroke-width="0.5"/>
+<path d="M165.917 110L165.917 67.5L165.083 67.5L165.083 110" stroke-width="0.5"/>
+<path d="M101.333 91.25L101.333 66.25" stroke-width="0.25"/>
+<path d="M101.333 91.25L138.833 91.25" stroke-width="0.25"/>
+<path d="M101.333 66.25L138.833 66.25" stroke-width="0.25"/>
+<path d="M138.833 91.25L138.833 66.25" stroke-width="0.25"/>
+<path d="M163.833 110L163.833 66.25" stroke-width="0.25"/>
+<path d="M165.917 67.5L165.917 66.25" stroke-width="0.25"/>
+<path d="M234.333 110L235.833 108L232.833 108ZM231.333 110L257.846 110" stroke-width="0.18"/>
+<text x="237.333" y="109" font-size="3.482" fill="#000" stroke="none">Ground 0'-0&quot;</text>
+<path d="M234.333 53.75L235.833 51.75L232.833 51.75ZM231.333 53.75L265.882 53.75" stroke-width="0.18"/>
+<text x="237.333" y="52.75" font-size="3.482" fill="#000" stroke="none">Plate +8'-10 5/16&quot;</text>
+<path d="M234.333 22.5L235.833 20.5L232.833 20.5ZM231.333 22.5L265.106 22.5" stroke-width="0.18"/>
+<text x="237.333" y="21.5" font-size="3.482" fill="#000" stroke="none">Ridge +13'-9 3/8&quot;</text>
+<text x="18" y="148.75" font-size="4.875" fill="#000" stroke="none">Section A</text>
+<path d="M18 150.25L44.654 150.25" stroke-width="0.35"/>
+<text x="18" y="154.25" font-size="3.482" fill="#000" stroke="none">Scale 1/4&quot; = 1'-0&quot;</text>
+<path d="M52.654 154.25L65.354 154.25L65.354 152.75L52.654 152.75Z" fill="#000" fill-rule="evenodd" stroke="none"/>
+<path d="M52.654 154.25L65.354 154.25L65.354 152.75L52.654 152.75Z" stroke-width="0.18"/>
+<path d="M65.354 154.25L78.054 154.25L78.054 152.75L65.354 152.75Z" stroke-width="0.18"/>
+<path d="M78.054 154.25L90.754 154.25L90.754 152.75L78.054 152.75Z" fill="#000" fill-rule="evenodd" stroke="none"/>
+<path d="M78.054 154.25L90.754 154.25L90.754 152.75L78.054 152.75Z" stroke-width="0.18"/>
+<path d="M90.754 154.25L103.454 154.25L103.454 152.75L90.754 152.75Z" stroke-width="0.18"/>
+<text x="52.654" y="151.75" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">0</text>
+<text x="78.054" y="151.75" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">4</text>
+<text x="103.454" y="151.75" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">8'</text>
+</g>
+<g data-view="section_b" data-kind="section">
+<path d="M317.667 110L323.917 110L323.917 53.75L317.667 53.75Z" fill="url(#h1)" fill-rule="evenodd" stroke="none" data-poche="brick"/>
+<path d="M415.583 110L421.833 110L421.833 53.75L415.583 53.75Z" fill="url(#h1)" fill-rule="evenodd" stroke="none" data-poche="brick"/>
+<path d="M317.667 115.208L421.833 115.208L421.833 110L317.667 110Z" fill="url(#h2)" fill-rule="evenodd" stroke="none" data-poche="concrete"/>
+<path d="M317.667 53.75L421.833 53.75L369.75 22.5Z" fill="none" fill-rule="evenodd" stroke="none" data-poche="slate"/>
+<path d="M276 141.25L463.5 141.25L463.5 112.083L421.833 112.083L421.833 115.208L317.667 115.208L317.667 112.083L276 112.083Z" fill="url(#h3)" fill-rule="evenodd" stroke="none" data-poche="earth"/>
+<path d="M317.667 110L323.917 110L323.917 53.75L317.667 53.75Z" stroke-width="0.5"/>
+<path d="M415.583 110L421.833 110L421.833 53.75L415.583 53.75Z" stroke-width="0.5"/>
+<path d="M317.667 110L317.667 115.208L421.833 115.208L421.833 110" stroke-width="0.5"/>
+<path d="M415.583 110L323.917 110" stroke-width="0.5"/>
+<path d="M323.917 53.75L415.583 53.75" stroke-width="0.5"/>
+<path d="M421.833 53.75L369.75 22.5L317.667 53.75" stroke-width="0.5"/>
+<path d="M276 141.25L463.5 141.25" stroke-width="0.5"/>
+<path d="M317.667 112.083L276 112.083" stroke-width="0.5"/>
+<path d="M463.5 112.083L421.833 112.083" stroke-width="0.5"/>
+<path d="M429.833 110L431.333 108L428.333 108ZM426.833 110L453.346 110" stroke-width="0.18"/>
+<text x="432.833" y="109" font-size="3.482" fill="#000" stroke="none">Ground 0'-0&quot;</text>
+<path d="M429.833 53.75L431.333 51.75L428.333 51.75ZM426.833 53.75L461.382 53.75" stroke-width="0.18"/>
+<text x="432.833" y="52.75" font-size="3.482" fill="#000" stroke="none">Plate +8'-10 5/16&quot;</text>
+<path d="M429.833 22.5L431.333 20.5L428.333 20.5ZM426.833 22.5L460.606 22.5" stroke-width="0.18"/>
+<text x="432.833" y="21.5" font-size="3.482" fill="#000" stroke="none">Ridge +13'-9 3/8&quot;</text>
+<text x="276" y="148.75" font-size="4.875" fill="#000" stroke="none">Section B</text>
+<path d="M276 150.25L302.654 150.25" stroke-width="0.35"/>
+<text x="276" y="154.25" font-size="3.482" fill="#000" stroke="none">Scale 1/4&quot; = 1'-0&quot;</text>
+<path d="M310.654 154.25L323.354 154.25L323.354 152.75L310.654 152.75Z" fill="#000" fill-rule="evenodd" stroke="none"/>
+<path d="M310.654 154.25L323.354 154.25L323.354 152.75L310.654 152.75Z" stroke-width="0.18"/>
+<path d="M323.354 154.25L336.054 154.25L336.054 152.75L323.354 152.75Z" stroke-width="0.18"/>
+<path d="M336.054 154.25L348.754 154.25L348.754 152.75L336.054 152.75Z" fill="#000" fill-rule="evenodd" stroke="none"/>
+<path d="M336.054 154.25L348.754 154.25L348.754 152.75L336.054 152.75Z" stroke-width="0.18"/>
+<path d="M348.754 154.25L361.454 154.25L361.454 152.75L348.754 152.75Z" stroke-width="0.18"/>
+<text x="310.654" y="151.75" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">0</text>
+<text x="336.054" y="151.75" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">4</text>
+<text x="361.454" y="151.75" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">8'</text>
+</g>
+<g data-title="">
+<path d="M539.6 447.2L539.6 10" stroke-width="0.5"/>
+<text x="541.6" y="445.2" font-size="3.482" fill="#000" stroke="none">Sheet 2 of 3</text>
+<path d="M539.6 440.7L599.6 440.7" stroke-width="0.18"/>
+<text x="541.6" y="438.7" font-size="6.964" fill="#000" stroke="none">A102</text>
+<path d="M539.6 431.7L599.6 431.7" stroke-width="0.18"/>
+<text x="541.6" y="429.7" font-size="3.482" fill="#000" stroke="none">Date: 2026-01-15</text>
+<path d="M539.6 425.2L599.6 425.2" stroke-width="0.18"/>
+<text x="541.6" y="423.2" font-size="3.482" fill="#000" stroke="none">Dimensions in feet and inches</text>
+<path d="M539.6 418.7L599.6 418.7" stroke-width="0.18"/>
+<text x="541.6" y="416.7" font-size="3.482" fill="#000" stroke="none">Scale: 1/4&quot; = 1'-0&quot;</text>
+<path d="M539.6 412.2L599.6 412.2" stroke-width="0.18"/>
+<text x="541.6" y="402.2" font-size="6.964" fill="#000" stroke="none">Section A and</text>
+<text x="541.6" y="410.2" font-size="6.964" fill="#000" stroke="none">section B</text>
+<path d="M539.6 395.2L599.6 395.2" stroke-width="0.18"/>
+<text x="541.6" y="393.2" font-size="3.482" fill="#000" stroke="none">Orbit</text>
+<path d="M539.6 388.7L599.6 388.7" stroke-width="0.18"/>
+<text x="541.6" y="386.7" font-size="3.482" fill="#000" stroke="none">1 Lattice Lane</text>
+<path d="M539.6 382.2L599.6 382.2" stroke-width="0.18"/>
+<text x="541.6" y="380.2" font-size="4.875" fill="#000" stroke="none">Two-room house</text>
+<path d="M539.6 374.7L599.6 374.7" stroke-width="0.18"/>
+<text x="541.6" y="14.5" font-size="3.482" fill="#000" stroke="none">Notes</text>
+<text x="541.6" y="18.5" font-size="3.482" fill="#000" stroke="none">1.</text>
+<text x="547.004" y="18.5" font-size="3.482" fill="#000" stroke="none">UNCHECKED: this sheet has</text>
+<text x="547.004" y="22.5" font-size="3.482" fill="#000" stroke="none">not been compared with the</text>
+<text x="547.004" y="26.5" font-size="3.482" fill="#000" stroke="none">model.</text>
+</g>
+</svg>

@@ -1,0 +1,71 @@
+document
+  units: imperial
+  module: imperial
+  round: 127/80000In
+  rules: irc
+  catalog: 1
+level first <At 0>
+level second <At 7239/2500FtIn>
+let plate = (+ second 6477/2500FtIn)
+defaults wall
+  thickness: 127/625In
+  material: stucco
+defaults roof
+  thickness: 127/500In
+  overhang: 381/1250Ft
+  material: slate
+wall main <On first> <Along (rect! 6477/625Ft 4953/625Ft)>
+  top: plate
+floor slab <On first>
+floor f2 <On second>
+roof big <On main>
+  shape: gable
+  pitch: 10:12
+  ridge_dir: east
+wall bay <On first> <Along (wing! main.south (left! 1143/625Ft) 2667/625Ft 762/625Ft)>
+  top: plate
+roof front <On bay> <Joins big>
+  shape: gable
+  pitch: 12:12
+  ridge_dir: north
+door entry <In bay.outer> <At center>
+  width: 1143/1250Ft
+  height: 254/125FtIn
+  tags: ["egress"]
+window <In bay.outer> <At center>
+  sill: (+ second 381/500FtIn)
+  width: 1143/1250Ft
+  height: 3429/2500FtIn
+dormer d1 <In big.south> <At 4953/625Ft>
+  width: 381/250Ft
+  setback: 1143/1250Ft
+  face: 762/625Ft
+  pitch: 12:12
+window <In d1.front> <At center>
+  width: 381/500FtIn
+  height: 1143/1250Ft
+  sill: 381/2500In
+chimney stack <On first> <Against main.east.inside> <At (start! 1143/250Ft)> <Through [f2 big]>
+  width: 762/625Ft
+  depth: 381/500FtIn
+  top: (+ big.ridge 381/625Ft)
+  material: brick
+stair hall <From first> <To second> <Within (rect! 2667/1250Ft 381/125Ft at:(tuple 2667/625Ft 2286/625Ft))> <Facing north>
+  shape: u
+  turn: left
+wall garage <On first> <Along (wing! main.west (left! 1143/1250Ft) 762/125Ft 2286/625Ft)>
+  height: 1524/625Ft
+  attach: closed
+roof garage_roof <On garage>
+  shape: gable
+  pitch: 8:12
+  ridge_dir: east
+door <In garage.outer> <At center>
+  width: 3429/1250Ft
+  height: 2667/1250Ft
+  style: overhead
+for i in [0 1 4 5]
+  box stud <Against bay.outer> <At (spread! i 6)>
+    size: (tuple 381/2500In 127/5000In 2667/1250Ft)
+    base: (+ second 381/1250Ft)
+    material: timber

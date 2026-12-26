@@ -1,0 +1,39 @@
+document { units: imperial, module: imperial, round: 1/16in, rules: irc, catalog: 1 }
+
+level first  at 0
+level second at 9ft 6in
+let   plate = second + 8ft 6in
+
+defaults wall { thickness: 8in, material: stucco }
+defaults roof { thickness: 10in, overhang: 1ft, material: slate }
+
+wall  main on first along rect(34ft, 26ft) { top: plate }
+floor slab on first
+floor f2   on second
+roof  big  on main { shape: gable, pitch: 10:12, ridge_dir: east }
+
+// Front cross gable: 14 ft wide, 4 ft proud, its ridge below the main ridge.
+wall  bay   on first along wing(main.south, left(6ft), 14ft, 4ft) { top: plate }
+roof  front on bay joins big { shape: gable, pitch: 12:12, ridge_dir: north }
+door  entry in bay.outer at center { width: 3ft, height: 6ft 8in, tags: ["egress"] }
+window in bay.outer at center { sill: second + 2ft 6in, width: 3ft, height: 4ft 6in }
+
+dormer d1 in big.south at 26ft { width: 5ft, setback: 3ft, face: 4ft, pitch: 12:12 }
+window in d1.front at center { width: 2ft 6in, height: 3ft, sill: 6in }
+
+// Chimney breast against the inside of the east wall, up through the upper floor and the roof.
+chimney stack on first against main.east.inside at start(15ft) through f2, big {
+  width: 4ft, depth: 2ft 6in, top: big.ridge + 2ft, material: brick
+}
+
+stair hall from first to second within rect(7ft, 10ft, at: (14ft, 12ft)) facing north { shape: u, turn: left }
+
+// Attached garage with a lower roof of its own that stops against the main wall.
+wall garage on first along wing(main.west, left(3ft), 20ft, 12ft) { height: 8ft, attach: closed }
+roof garage_roof on garage { shape: gable, pitch: 8:12, ridge_dir: east }
+door in garage.outer at center { width: 9ft, height: 7ft, style: overhead }
+
+// Half-timber trim: boards set against the stucco, either side of the gable window.
+for i in [0, 1, 4, 5] {
+  box stud against bay.outer at spread(i, 6) { size: (6in, 1in, 7ft), base: second + 1ft, material: timber }
+}

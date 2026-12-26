@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="304.8mm" height="228.6mm" viewBox="0 0 304.8 228.6" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" font-family="Helvetica, Arial, sans-serif" xml:space="preserve">
+<title>A101 Test sheet</title>
+<rect width="304.8" height="228.6" fill="#fff" stroke="none"/>
+<path d="M10 218.6L294.8 218.6L294.8 10L10 10Z" stroke-width="0.5"/>
+<g data-view="plan" data-kind="plan">
+<path d="M30 128.6L155 128.6L155 45.267L30 45.267Z" stroke-width="0.35"/>
+<text x="92.5" y="82.767" font-size="4.875" text-anchor="middle" fill="#000" stroke="none">Kitchen</text>
+<text x="92.5" y="91.1" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">258.3 sq ft</text>
+<text x="36.25" y="122.35" font-size="3.482" transform="rotate(-90 36.25 122.35)" fill="#000" stroke="none">Bath &amp; WC</text>
+<text x="148.75" y="122.35" font-size="3.482" text-anchor="end" fill="#000" stroke="none">area 48.4 sq ft</text>
+</g>
+<g data-table="">
+<path d="M30 193.1L102.992 193.1M40.737 198.6L40.737 182.1M60.349 198.6L60.349 182.1M81.347 198.6L81.347 182.1" stroke-width="0.18"/>
+<path d="M30 187.6L102.992 187.6" stroke-width="0.35"/>
+<path d="M30 198.6L102.992 198.6L102.992 182.1L30 182.1Z" stroke-width="0.35"/>
+<text x="31.5" y="186.1" font-size="3.482" fill="#000" stroke="none">mark</text>
+<text x="42.237" y="186.1" font-size="3.482" fill="#000" stroke="none">width</text>
+<text x="61.849" y="186.1" font-size="3.482" fill="#000" stroke="none">rough width</text>
+<text x="82.847" y="186.1" font-size="3.482" fill="#000" stroke="none">sill elev</text>
+<text x="31.5" y="191.6" font-size="3.482" fill="#000" stroke="none">D1</text>
+<text x="42.237" y="191.6" font-size="3.482" fill="#000" stroke="none">2'-11 7/16&quot;</text>
+<text x="61.849" y="191.6" font-size="3.482" fill="#000" stroke="none">3'-1&quot;</text>
+<text x="82.847" y="191.6" font-size="3.482" fill="#000" stroke="none">0'-0&quot;</text>
+<text x="31.5" y="197.1" font-size="3.482" fill="#000" stroke="none">D2</text>
+<text x="42.237" y="197.1" font-size="3.482" fill="#000" stroke="none">3'-11 1/4&quot;</text>
+<text x="61.849" y="197.1" font-size="3.482" fill="#000" stroke="none">4'-0 13/16&quot;</text>
+<text x="82.847" y="197.1" font-size="3.482" fill="#000" stroke="none">+8'-10 5/16&quot;</text>
+</g>
+<g data-title="">
+<path d="M234.8 218.6L234.8 10" stroke-width="0.5"/>
+<text x="236.8" y="216.6" font-size="3.482" fill="#000" stroke="none">Sheet 1 of 1</text>
+<path d="M234.8 212.1L294.8 212.1" stroke-width="0.18"/>
+<text x="236.8" y="210.1" font-size="6.964" fill="#000" stroke="none">A101</text>
+<path d="M234.8 203.1L294.8 203.1" stroke-width="0.18"/>
+<text x="236.8" y="201.1" font-size="3.482" fill="#000" stroke="none">Scale: 1/4&quot; = 1'-0&quot;</text>
+<path d="M234.8 196.6L294.8 196.6" stroke-width="0.18"/>
+<text x="236.8" y="194.6" font-size="6.964" fill="#000" stroke="none">Test sheet</text>
+<path d="M234.8 187.6L294.8 187.6" stroke-width="0.18"/>
+</g>
+</svg>

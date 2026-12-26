@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" font-family="Helvetica, Arial, sans-serif" xml:space="preserve">
+<title>a101</title>
+<defs>
+<pattern id="h1" width="1.5" height="1.5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M0 0.75H1.5" stroke-width="0.13"/></pattern>
+</defs>
+<rect width="420" height="297" fill="#fff" stroke="none"/>
+<path d="M10 287L410 287L410 10L10 10Z" stroke-width="0.5"/>
+<g data-view="plan_ground" data-kind="plan">
+<path d="M60 130.397L110 217L127.321 207L124.321 201.804L112.196 208.804L68.196 132.594L97.641 115.594L94.641 110.397Z" fill="url(#h1)" fill-rule="evenodd" stroke="none" data-poche="brick"/>
+<path d="M125.818 92.397L128.818 97.594L196.368 58.594L240.368 134.804L139.909 192.804L142.909 198L248.564 137L198.564 50.397Z" fill="url(#h1)" fill-rule="evenodd" stroke="none" data-poche="brick"/>
+<path d="M149.603 85.594L168.603 118.503L170.335 117.503L151.335 84.594Z" fill="url(#h1)" fill-rule="evenodd" stroke="none" data-poche="brick"/>
+<path d="M176.603 132.359L193.603 161.804L195.335 160.804L178.335 131.359Z" fill="url(#h1)" fill-rule="evenodd" stroke="none" data-poche="brick"/>
+<path d="M60 130.397L110 217L127.321 207L124.321 201.804L112.196 208.804L68.196 132.594L97.641 115.594L94.641 110.397Z" stroke-width="0.5"/>
+<path d="M125.818 92.397L128.818 97.594L149.603 85.594L168.603 118.503L170.335 117.503L151.335 84.594L196.368 58.594L240.368 134.804L195.335 160.804L178.335 131.359L176.603 132.359L193.603 161.804L139.909 192.804L142.909 198L248.564 137L198.564 50.397Z" stroke-width="0.5"/>
+</g>
+<g data-title="">
+<path d="M350 287L350 10" stroke-width="0.5"/>
+</g>
+</svg>

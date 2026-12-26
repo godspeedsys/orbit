@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" font-family="Helvetica, Arial, sans-serif" xml:space="preserve">
+<title>A101 Test sheet</title>
+<rect width="297" height="210" fill="#fff" stroke="none"/>
+<path d="M10 200L287 200L287 10L10 10Z" stroke-width="0.5"/>
+<g data-view="plan" data-kind="plan">
+<path d="M30 110L150 110L150 30L30 30Z" stroke-width="0.35"/>
+<text x="90" y="66" font-size="4.875" text-anchor="middle" fill="#000" stroke="none">Küche</text>
+<text x="90" y="74" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">24.00 m²</text>
+<text x="36" y="104" font-size="3.482" transform="rotate(-90 36 104)" fill="#000" stroke="none">Bad &lt;WC&gt;</text>
+<text x="144" y="104" font-size="3.482" text-anchor="end" fill="#000" stroke="none">area 4.50 m²</text>
+</g>
+<g data-table="">
+<path d="M30 174.5L87.275 174.5M40.737 180L40.737 163.5M51.864 180L51.864 163.5M72.861 180L72.861 163.5" stroke-width="0.18"/>
+<path d="M30 169L87.275 169" stroke-width="0.35"/>
+<path d="M30 180L87.275 180L87.275 163.5L30 163.5Z" stroke-width="0.35"/>
+<text x="31.5" y="167.5" font-size="3.482" fill="#000" stroke="none">mark</text>
+<text x="42.237" y="167.5" font-size="3.482" fill="#000" stroke="none">width</text>
+<text x="53.364" y="167.5" font-size="3.482" fill="#000" stroke="none">rough width</text>
+<text x="74.361" y="167.5" font-size="3.482" fill="#000" stroke="none">sill elev</text>
+<text x="31.5" y="173" font-size="3.482" fill="#000" stroke="none">D1</text>
+<text x="42.237" y="173" font-size="3.482" fill="#000" stroke="none">900</text>
+<text x="53.364" y="173" font-size="3.482" fill="#000" stroke="none">940</text>
+<text x="74.361" y="173" font-size="3.482" fill="#000" stroke="none">±0.000</text>
+<text x="31.5" y="178.5" font-size="3.482" fill="#000" stroke="none">D2</text>
+<text x="42.237" y="178.5" font-size="3.482" fill="#000" stroke="none">1200</text>
+<text x="53.364" y="178.5" font-size="3.482" fill="#000" stroke="none">1240</text>
+<text x="74.361" y="178.5" font-size="3.482" fill="#000" stroke="none">+2.700</text>
+</g>
+<g data-title="">
+<path d="M227 200L227 10" stroke-width="0.5"/>
+<text x="229" y="198" font-size="3.482" fill="#000" stroke="none">Sheet 1 of 1</text>
+<path d="M227 193.5L287 193.5" stroke-width="0.18"/>
+<text x="229" y="191.5" font-size="6.964" fill="#000" stroke="none">A101</text>
+<path d="M227 184.5L287 184.5" stroke-width="0.18"/>
+<text x="229" y="182.5" font-size="3.482" fill="#000" stroke="none">Scale: 1:50</text>
+<path d="M227 178L287 178" stroke-width="0.18"/>
+<text x="229" y="176" font-size="6.964" fill="#000" stroke="none">Test sheet</text>
+<path d="M227 169L287 169" stroke-width="0.18"/>
+</g>
+</svg>

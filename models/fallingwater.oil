@@ -1,0 +1,63 @@
+document { units: metric, module: metric, rules: irc, catalog: 1 }
+
+level stream at -4.2m { storey: false }
+level living at 0
+level second at 3.1m
+level third  at 5.9m
+
+material ochre    { color: #E3C690, hatch: concrete }
+material rubble   { color: #8A8378, hatch: rubble }
+material cherokee { color: #8B2E1E }
+
+let slab_t = 40cm
+// The parapets are 85 cm, lower than a modern guard: the trays opt out of the guard rule, and the report says so.
+defaults floor   { thickness: slab_t, material: ochre, rules: none }
+defaults parapet { height: 85cm, thickness: 18cm, material: ochre }
+defaults terrain { material: rubble }
+
+// The site. Each mass is placed by its corner. A later mass yields to an earlier one, water to rock, all of it to the house.
+terrain ledge at (-4m, 2m)  { outline: rect(20m, 14m), top: living - slab_t }
+terrain cliff at (16m, 6m)  { outline: rect(8m, 12m),  top: second + 1.2m }
+terrain bed   at (-8m, -8m) { outline: rect(30m, 24m), top: stream - 50cm }
+water   run   at (-8m, -8m) { outline: rect(30m, 9m),  top: stream, depth: 50cm }
+
+// First tray: bears on the ledge and cantilevers over the stream. Everything on it is measured from its corner.
+floor   tray1 on living at (-1m, -5m) { outline: rect(15m, 10m) }
+parapet rim1  on tray1 { edges: [west, south, east] }
+
+// Hatch and hung stair from the living room down to a plinth in the stream.
+stair plunge from plinth.top to living on tray1 at (6.6m, 6m) facing north {
+  pin: top, support: hung, riser_style: open, width: 1.1m, railing: none, well_guard: none, rules: none
+}
+box   plinth on bed at plunge.foot - (80cm, 1.2m) { size: (1.6m, 1.4m, 90cm), material: ochre }
+
+// Bolsters under the tray, two on each side of the stair, measured from its foot so the lane it hangs in cannot close.
+for i in 0..4 {
+  extrude bolster against ledge.south at from(plunge.foot, (i - 1.5) * 3.6m) under tray1 {
+    axis: across, length: 80cm, material: ochre
+    profile: poly((0, 0), (3.6m, 0), (3.6m, -40cm), (2.4m, -40cm), (2.4m, -80cm), (1.2m, -80cm), (1.2m, -1.2m), (0, -1.2m))
+  }
+}
+
+// Stone core: stands on the ledge, closes the rooms round it, and, because its top is stated, passes through every tray.
+extrude core on ledge at (10m, 40cm) { profile: rect(3.4m, 2.8m), top: third + 4.2m, plan: encloses, material: rubble }
+
+floor   tray2 on second at tray1.at(3m, 80cm)  { outline: rect(9m, 13m) }
+parapet rim2  on tray2
+floor   tray3 on third  at tray2.at(2m, 4.2m) { outline: rect(6m, 9m) }
+parapet rim3  on tray3
+
+// Ribbon window on a stone sill wall; glass meets glass at the corner; a door takes one bay and the sill under it.
+wall    sill1  on tray1 along polyline((3.4m, 1.4m), (11.6m, 1.4m), (11.6m, 6.8m)) {
+  height: 95cm, thickness: 30cm, material: rubble
+}
+glazing ribbon on sill1 { bays: 1.1m, rails: [1.1m], materials: { frame: cherokee }, corner_posts: false }
+door    terrace in ribbon.south at bay(2) { swing: out }
+
+// Trellis over the drive: beams resting on a stone wall and seated in the cliff.
+wall drive_wall on ledge from (15m, 9m) to (15m, 14m) { top: second, thickness: 50cm, material: rubble }
+for i in 0..5 {
+  beam trellis on drive_wall from drive_wall.west to cliff.west at spread(i, 5) {
+    section: (25cm, 50cm), bear: 40cm, material: ochre
+  }
+}

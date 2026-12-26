@@ -1,0 +1,23 @@
+[package]
+name = "orbit-app"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "orbit"
+path = "src/main.rs"
+
+[dependencies]
+orbit-base.workspace = true
+orbit-core.workspace = true
+orbit-check.workspace = true
+orbit-store.workspace = true
+wgpu.workspace = true
+winit.workspace = true
+nalgebra.workspace = true
+bytemuck.workspace = true
+pollster.workspace = true
+image.workspace = true
+log.workspace = true
+env_logger.workspace = true
+anyhow.workspace = true

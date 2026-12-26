@@ -1,0 +1,17 @@
+[package]
+name = "orbit-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+orbit-base.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+libm.workspace = true
+rstar.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+orbit-check.workspace = true
+proptest.workspace = true

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" font-family="Helvetica, Arial, sans-serif" xml:space="preserve">
+<title>A101 Test sheet</title>
+<defs>
+<pattern id="h1" width="1.5" height="1.5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M0 0.75H1.5" stroke-width="0.13"/></pattern>
+<pattern id="h2" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M0 1H2M1 0V2" stroke-width="0.13"/></pattern>
+<pattern id="h3" width="2" height="2" patternUnits="userSpaceOnUse"><path d="M0.35 0.35h0.3v0.3h-0.3ZM1.35 1.35h0.3v0.3h-0.3Z" fill="#000" stroke="none"/></pattern>
+<pattern id="h4" width="6" height="4" patternUnits="userSpaceOnUse"><path d="M1 1H5M0 3H2M4 3H6" stroke-width="0.13" stroke-linecap="butt"/></pattern>
+<pattern id="h5" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M0 1.5H3" stroke-width="0.13"/></pattern>
+<pattern id="h6" width="1" height="1" patternUnits="userSpaceOnUse" patternTransform="rotate(0)"><path d="M0 0.5H1" stroke-width="0.13"/></pattern>
+</defs>
+<rect width="297" height="210" fill="#fff" stroke="none"/>
+<path d="M10 200L287 200L287 10L10 10Z" stroke-width="0.5"/>
+<g data-view="key" data-kind="plan">
+<path d="M20 185L80 185L80 169L20 169Z" fill="none" fill-rule="evenodd" stroke="none"/>
+<path d="M20 185L80 185L80 169L20 169Z" stroke-width="0.18"/>
+<text x="84" y="179" font-size="3.482" fill="#000" stroke="none">none</text>
+<path d="M20 165L80 165L80 149L20 149Z" fill="#000" fill-rule="evenodd" stroke="none"/>
+<path d="M20 165L80 165L80 149L20 149Z" stroke-width="0.18"/>
+<text x="84" y="159" font-size="3.482" fill="#000" stroke="none">steel</text>
+<path d="M20 145L80 145L80 129L20 129Z" fill="url(#h1)" fill-rule="evenodd" stroke="none"/>
+<path d="M20 145L80 145L80 129L20 129Z" stroke-width="0.18"/>
+<text x="84" y="139" font-size="3.482" fill="#000" stroke="none">brick</text>
+<path d="M20 125L80 125L80 109L20 109Z" fill="url(#h2)" fill-rule="evenodd" stroke="none"/>
+<path d="M20 125L80 125L80 109L20 109Z" stroke-width="0.18"/>
+<text x="84" y="119" font-size="3.482" fill="#000" stroke="none">stone</text>
+<path d="M20 105L80 105L80 89L20 89Z" fill="url(#h3)" fill-rule="evenodd" stroke="none"/>
+<path d="M20 105L80 105L80 89L20 89Z" stroke-width="0.18"/>
+<text x="84" y="99" font-size="3.482" fill="#000" stroke="none">concrete</text>
+<path d="M20 85L80 85L80 69L20 69Z" fill="url(#h4)" fill-rule="evenodd" stroke="none"/>
+<path d="M20 85L80 85L80 69L20 69Z" stroke-width="0.18"/>
+<text x="84" y="79" font-size="3.482" fill="#000" stroke="none">water</text>
+<path d="M20 65L80 65L80 49L20 49Z" fill="url(#h5)" fill-rule="evenodd" stroke="none"/>
+<path d="M20 65L80 65L80 49L20 49Z" stroke-width="0.18"/>
+<text x="84" y="59" font-size="3.482" fill="#000" stroke="none">earth</text>
+<path d="M20 45L80 45L80 29L20 29Z" fill="url(#h6)" fill-rule="evenodd" stroke="none"/>
+<path d="M20 45L80 45L80 29L20 29Z" stroke-width="0.18"/>
+<text x="84" y="39" font-size="3.482" fill="#000" stroke="none">insulation</text>
+<path d="M130 177L190 177" stroke-width="0.5"/>
+<text x="194" y="178" font-size="3.482" fill="#000" stroke="none">Cut</text>
+<path d="M130 161L190 161" stroke-width="0.35"/>
+<text x="194" y="162" font-size="3.482" fill="#000" stroke="none">Outline</text>
+<path d="M130 145L190 145" stroke-width="0.25"/>
+<text x="194" y="146" font-size="3.482" fill="#000" stroke="none">Medium</text>
+<path d="M130 129L190 129" stroke-width="0.18"/>
+<text x="194" y="130" font-size="3.482" fill="#000" stroke="none">Fine</text>
+<path d="M130 113L190 113" stroke-width="0.18" stroke-dasharray="2 1" stroke-linecap="butt"/>
+<text x="194" y="114" font-size="3.482" fill="#000" stroke="none">Hidden</text>
+<path d="M130 97L190 97" stroke-width="0.18" stroke-dasharray="2 1" stroke-linecap="butt"/>
+<text x="194" y="98" font-size="3.482" fill="#000" stroke="none">Above</text>
+<path d="M130 81L190 81" stroke-width="0.18" stroke-dasharray="6 1 1 1" stroke-linecap="butt"/>
+<text x="194" y="82" font-size="3.482" fill="#000" stroke="none">Center</text>
+<path d="M130 65L190 65" stroke-width="0.13"/>
+<text x="194" y="66" font-size="3.482" fill="#000" stroke="none">Hatch</text>
+<path d="M130 49L190 49" stroke-width="0.18"/>
+<text x="194" y="50" font-size="3.482" fill="#000" stroke="none">Dim</text>
+</g>
+<g data-title="">
+<path d="M227 200L227 10" stroke-width="0.5"/>
+<text x="229" y="198" font-size="3.482" fill="#000" stroke="none">Sheet 1 of 1</text>
+<path d="M227 193.5L287 193.5" stroke-width="0.18"/>
+<text x="229" y="191.5" font-size="6.964" fill="#000" stroke="none">A101</text>
+<path d="M227 184.5L287 184.5" stroke-width="0.18"/>
+<text x="229" y="182.5" font-size="6.964" fill="#000" stroke="none">Test sheet</text>
+<path d="M227 175.5L287 175.5" stroke-width="0.18"/>
+</g>
+</svg>

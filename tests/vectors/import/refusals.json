@@ -1,0 +1,47 @@
+[
+{
+ "base": {"ids":["00000000000000000000000000000001","00000000000000000000000000000002"],"seq":1,"text":"//! orbit doc=00000000000000000000000000000d0c\n\nwall a { height: 1m }\nbox b on a.top\n"},
+ "changes": [
+  {"apply_rev":1,"base_hash":"0000000000000000000000000000000000000000000000000000000000000000","base_seq":0,"format":1,"id":"000000000000000000000000000000c1","label":"","ops":[{"Insert":{"after":null,"fields":{"height":"1m"},"id":"00000000000000000000000000000001","kind":"block:wall","name":"a","note":null,"parent":null}},{"Insert":{"after":"00000000000000000000000000000001","fields":{"on":"@00000000000000000000000001.top"},"id":"00000000000000000000000000000002","kind":"block:box","name":"b","note":null,"parent":null}}],"prev":"00000000000000000000000000000000","replica":"00000000000000000000000000000001"}],
+ "name": "a value that does not parse",
+ "refused": [
+  ["E-PARSE",3]],
+ "text": "//! orbit doc=00000000000000000000000000000d0c\n\nwall a { height: 1m + }\nbox b on a.top\n"
+},
+{
+ "base": {"ids":["00000000000000000000000000000001","00000000000000000000000000000002"],"seq":1,"text":"//! orbit doc=00000000000000000000000000000d0c\n\nwall a { height: 1m }\nbox b on a.top\n"},
+ "changes": [
+  {"apply_rev":1,"base_hash":"0000000000000000000000000000000000000000000000000000000000000000","base_seq":0,"format":1,"id":"000000000000000000000000000000c1","label":"","ops":[{"Insert":{"after":null,"fields":{"height":"1m"},"id":"00000000000000000000000000000001","kind":"block:wall","name":"a","note":null,"parent":null}},{"Insert":{"after":"00000000000000000000000000000001","fields":{"on":"@00000000000000000000000001.top"},"id":"00000000000000000000000000000002","kind":"block:box","name":"b","note":null,"parent":null}}],"prev":"00000000000000000000000000000000","replica":"00000000000000000000000000000001"}],
+ "name": "a brace that is not closed",
+ "refused": [
+  ["E-PARSE",3]],
+ "text": "//! orbit doc=00000000000000000000000000000d0c\n\nwall a { height: 1m\nbox b on a.top\n"
+},
+{
+ "base": {"ids":["00000000000000000000000000000001","00000000000000000000000000000002"],"seq":1,"text":"//! orbit doc=00000000000000000000000000000d0c\n\nwall a { height: 1m }\nbox b on a.top\n"},
+ "changes": [
+  {"apply_rev":1,"base_hash":"0000000000000000000000000000000000000000000000000000000000000000","base_seq":0,"format":1,"id":"000000000000000000000000000000c1","label":"","ops":[{"Insert":{"after":null,"fields":{"height":"1m"},"id":"00000000000000000000000000000001","kind":"block:wall","name":"a","note":null,"parent":null}},{"Insert":{"after":"00000000000000000000000000000001","fields":{"on":"@00000000000000000000000001.top"},"id":"00000000000000000000000000000002","kind":"block:box","name":"b","note":null,"parent":null}}],"prev":"00000000000000000000000000000000","replica":"00000000000000000000000000000001"}],
+ "name": "a statement in the body of a wall",
+ "refused": [
+  ["E-NEST",3]],
+ "text": "//! orbit doc=00000000000000000000000000000d0c\n\nwall a { box c {} }\nbox b on a.top\n"
+},
+{
+ "base": {"ids":["00000000000000000000000000000001","00000000000000000000000000000002"],"seq":1,"text":"//! orbit doc=00000000000000000000000000000d0c\n\nwall a { height: 1m }\nbox b on a.top\n"},
+ "changes": [
+  {"apply_rev":1,"base_hash":"0000000000000000000000000000000000000000000000000000000000000000","base_seq":0,"format":1,"id":"000000000000000000000000000000c1","label":"","ops":[{"Insert":{"after":null,"fields":{"height":"1m"},"id":"00000000000000000000000000000001","kind":"block:wall","name":"a","note":null,"parent":null}},{"Insert":{"after":"00000000000000000000000000000001","fields":{"on":"@00000000000000000000000001.top"},"id":"00000000000000000000000000000002","kind":"block:box","name":"b","note":null,"parent":null}}],"prev":"00000000000000000000000000000000","replica":"00000000000000000000000000000001"}],
+ "name": "a text of another document",
+ "refused": [
+  ["E-IMPORT-BASE",0]],
+ "text": "//! orbit doc=00000000000000000000000000000bad\n\nwall a { height: 1m }\nbox b on a.top\n"
+},
+{
+ "base": {"ids":["00000000000000000000000000000002","00000000000000000000000000000001"],"seq":1,"text":"//! orbit doc=00000000000000000000000000000d0c\n\nwall a { height: 1m }\nbox b on a.top\n"},
+ "changes": [
+  {"apply_rev":1,"base_hash":"0000000000000000000000000000000000000000000000000000000000000000","base_seq":0,"format":1,"id":"000000000000000000000000000000c1","label":"","ops":[{"Insert":{"after":null,"fields":{"height":"1m"},"id":"00000000000000000000000000000001","kind":"block:wall","name":"a","note":null,"parent":null}},{"Insert":{"after":"00000000000000000000000000000001","fields":{"on":"@00000000000000000000000001.top"},"id":"00000000000000000000000000000002","kind":"block:box","name":"b","note":null,"parent":null}}],"prev":"00000000000000000000000000000000","replica":"00000000000000000000000000000001"}],
+ "name": "a row that does not fit",
+ "refused": [
+  ["E-IMPORT-BASE",0]],
+ "text": "//! orbit doc=00000000000000000000000000000d0c\n\nwall a { height: 2m }\nbox b on a.top\n"
+}
+]

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="609.6mm" height="457.2mm" viewBox="0 0 609.6 457.2" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" font-family="Helvetica, Arial, sans-serif" xml:space="preserve">
+<title>A103 Plans and schedules</title>
+<rect width="609.6" height="457.2" fill="#fff" stroke="none"/>
+<path d="M10 447.2L599.6 447.2L599.6 10L10 10Z" stroke-width="0.5"/>
+<g data-view="site_plan" data-kind="site_plan">
+<path d="M18 299.25L18 18" stroke-width="0.35"/>
+<path d="M18 299.25L330.5 299.25" stroke-width="0.35"/>
+<path d="M18 18L330.5 18" stroke-width="0.35"/>
+<path d="M330.5 299.25L330.5 18" stroke-width="0.35"/>
+<path d="M132.583 184.667L215.917 184.667" stroke-width="0.25"/>
+<path d="M132.583 132.583L215.917 132.583" stroke-width="0.25"/>
+<path d="M132.583 184.667L132.583 132.583" stroke-width="0.25"/>
+<path d="M132.583 158.625L215.917 158.625" stroke-width="0.25"/>
+<path d="M215.917 184.667L215.917 132.583" stroke-width="0.25"/>
+<path d="M174.25 166.646L174.25 176.646" stroke-width="0.18"/>
+<path d="M175.083 174.146L174.25 176.646L173.417 174.146" stroke-width="0.18"/>
+<text x="172.75" y="171.646" font-size="3.482" text-anchor="middle" transform="rotate(-90 172.75 171.646)" fill="#000" stroke="none">7.2:12</text>
+<path d="M174.25 150.604L174.25 140.604" stroke-width="0.18"/>
+<path d="M173.417 143.104L174.25 140.604L175.083 143.104" stroke-width="0.18"/>
+<text x="172.75" y="145.604" font-size="3.482" text-anchor="middle" transform="rotate(-90 172.75 145.604)" fill="#000" stroke="none">7.2:12</text>
+<text x="18" y="306.75" font-size="4.875" fill="#000" stroke="none">Site plan</text>
+<path d="M18 308.25L44.654 308.25" stroke-width="0.35"/>
+<text x="18" y="312.25" font-size="3.482" fill="#000" stroke="none">Scale 1/8&quot; = 1'-0&quot;</text>
+<path d="M52.654 312.25L59.004 312.25L59.004 310.75L52.654 310.75Z" fill="#000" fill-rule="evenodd" stroke="none"/>
+<path d="M52.654 312.25L59.004 312.25L59.004 310.75L52.654 310.75Z" stroke-width="0.18"/>
+<path d="M59.004 312.25L65.354 312.25L65.354 310.75L59.004 310.75Z" stroke-width="0.18"/>
+<path d="M65.354 312.25L71.704 312.25L71.704 310.75L65.354 310.75Z" fill="#000" fill-rule="evenodd" stroke="none"/>
+<path d="M65.354 312.25L71.704 312.25L71.704 310.75L65.354 310.75Z" stroke-width="0.18"/>
+<path d="M71.704 312.25L78.054 312.25L78.054 310.75L71.704 310.75Z" stroke-width="0.18"/>
+<text x="52.654" y="309.75" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">0</text>
+<text x="65.354" y="309.75" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">4</text>
+<text x="78.054" y="309.75" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">8'</text>
+</g>
+<g data-table="">
+<text x="338.5" y="293.75" font-size="4.875" fill="#000" stroke="none">Door schedule</text>
+<path d="M338.5 306.75L511.322 306.75M349.237 312.25L349.237 295.75M360.753 312.25L360.753 295.75M380.366 312.25L380.366 295.75M398.042 312.25L398.042 295.75M419.04 312.25L419.04 295.75M441.396 312.25L441.396 295.75M448.455 312.25L448.455 295.75M470.003 312.25L470.003 295.75M482.098 312.25L482.098 295.75M495.937 312.25L495.937 295.75" stroke-width="0.18"/>
+<path d="M338.5 301.25L511.322 301.25" stroke-width="0.35"/>
+<path d="M338.5 312.25L511.322 312.25L511.322 295.75L338.5 295.75Z" stroke-width="0.35"/>
+<text x="340" y="299.75" font-size="3.482" fill="#000" stroke="none">mark</text>
+<text x="350.737" y="299.75" font-size="3.482" fill="#000" stroke="none">count</text>
+<text x="362.253" y="299.75" font-size="3.482" fill="#000" stroke="none">width</text>
+<text x="381.866" y="299.75" font-size="3.482" fill="#000" stroke="none">height</text>
+<text x="399.542" y="299.75" font-size="3.482" fill="#000" stroke="none">rough width</text>
+<text x="420.54" y="299.75" font-size="3.482" fill="#000" stroke="none">rough height</text>
+<text x="442.896" y="299.75" font-size="3.482" fill="#000" stroke="none">sill</text>
+<text x="449.955" y="299.75" font-size="3.482" fill="#000" stroke="none">head</text>
+<text x="471.503" y="299.75" font-size="3.482" fill="#000" stroke="none">style</text>
+<text x="483.598" y="299.75" font-size="3.482" fill="#000" stroke="none">level</text>
+<text x="497.437" y="299.75" font-size="3.482" fill="#000" stroke="none">host</text>
+<text x="340" y="305.25" font-size="3.482" fill="#000" stroke="none">D1</text>
+<text x="350.737" y="305.25" font-size="3.482" fill="#000" stroke="none">1</text>
+<text x="362.253" y="305.25" font-size="3.482" fill="#000" stroke="none">2'-6 11/16&quot;</text>
+<text x="381.866" y="305.25" font-size="3.482" fill="#000" stroke="none">6'-8 5/16&quot;</text>
+<text x="399.542" y="305.25" font-size="3.482" fill="#000" stroke="none">2'-11 7/16&quot;</text>
+<text x="420.54" y="305.25" font-size="3.482" fill="#000" stroke="none">6'-10 11/16&quot;</text>
+<text x="442.896" y="305.25" font-size="3.482" fill="#000" stroke="none">0&quot;</text>
+<text x="449.955" y="305.25" font-size="3.482" fill="#000" stroke="none">6'-10 11/16&quot;</text>
+<text x="471.503" y="305.25" font-size="3.482" fill="#000" stroke="none">single</text>
+<text x="483.598" y="305.25" font-size="3.482" fill="#000" stroke="none">ground</text>
+<text x="497.437" y="305.25" font-size="3.482" fill="#000" stroke="none">shell</text>
+<text x="340" y="310.75" font-size="3.482" fill="#000" stroke="none">D2</text>
+<text x="350.737" y="310.75" font-size="3.482" fill="#000" stroke="none">1</text>
+<text x="362.253" y="310.75" font-size="3.482" fill="#000" stroke="none">2'-2 3/4&quot;</text>
+<text x="381.866" y="310.75" font-size="3.482" fill="#000" stroke="none">6'-8 5/16&quot;</text>
+<text x="399.542" y="310.75" font-size="3.482" fill="#000" stroke="none">2'-7 1/2&quot;</text>
+<text x="420.54" y="310.75" font-size="3.482" fill="#000" stroke="none">6'-10 11/16&quot;</text>
+<text x="442.896" y="310.75" font-size="3.482" fill="#000" stroke="none">0&quot;</text>
+<text x="449.955" y="310.75" font-size="3.482" fill="#000" stroke="none">6'-10 11/16&quot;</text>
+<text x="471.503" y="310.75" font-size="3.482" fill="#000" stroke="none">single</text>
+<text x="483.598" y="310.75" font-size="3.482" fill="#000" stroke="none">ground</text>
+<text x="497.437" y="310.75" font-size="3.482" fill="#000" stroke="none">partition</text>
+</g>
+<g data-table="">
+<text x="18" y="329.25" font-size="4.875" fill="#000" stroke="none">Window schedule</text>
+<path d="M28.737 342.25L28.737 331.25M40.253 342.25L40.253 331.25M57.93 342.25L57.93 331.25M75.606 342.25L75.606 331.25M95.218 342.25L95.218 331.25M116.766 342.25L116.766 331.25M127.12 342.25L127.12 331.25M140.959 342.25L140.959 331.25" stroke-width="0.18"/>
+<path d="M18 336.75L151.118 336.75" stroke-width="0.35"/>
+<path d="M18 342.25L151.118 342.25L151.118 331.25L18 331.25Z" stroke-width="0.35"/>
+<text x="19.5" y="335.25" font-size="3.482" fill="#000" stroke="none">mark</text>
+<text x="30.237" y="335.25" font-size="3.482" fill="#000" stroke="none">count</text>
+<text x="41.753" y="335.25" font-size="3.482" fill="#000" stroke="none">width</text>
+<text x="59.43" y="335.25" font-size="3.482" fill="#000" stroke="none">height</text>
+<text x="77.106" y="335.25" font-size="3.482" fill="#000" stroke="none">sill</text>
+<text x="96.718" y="335.25" font-size="3.482" fill="#000" stroke="none">head</text>
+<text x="118.266" y="335.25" font-size="3.482" fill="#000" stroke="none">style</text>
+<text x="128.62" y="335.25" font-size="3.482" fill="#000" stroke="none">level</text>
+<text x="142.459" y="335.25" font-size="3.482" fill="#000" stroke="none">host</text>
+<text x="19.5" y="340.75" font-size="3.482" fill="#000" stroke="none">W1</text>
+<text x="30.237" y="340.75" font-size="3.482" fill="#000" stroke="none">1</text>
+<text x="41.753" y="340.75" font-size="3.482" fill="#000" stroke="none">5'-10 7/8&quot;</text>
+<text x="59.43" y="340.75" font-size="3.482" fill="#000" stroke="none">3'-11 1/4&quot;</text>
+<text x="77.106" y="340.75" font-size="3.482" fill="#000" stroke="none">2'-11 7/16&quot;</text>
+<text x="96.718" y="340.75" font-size="3.482" fill="#000" stroke="none">6'-10 11/16&quot;</text>
+<text x="118.266" y="340.75" font-size="3.482" fill="#000" stroke="none">fixed</text>
+<text x="128.62" y="340.75" font-size="3.482" fill="#000" stroke="none">ground</text>
+<text x="142.459" y="340.75" font-size="3.482" fill="#000" stroke="none">shell</text>
+</g>
+<g data-table="">
+<text x="159.118" y="323.75" font-size="4.875" fill="#000" stroke="none">Room schedule</text>
+<path d="M159.118 336.75L225.86 336.75M171.212 342.25L171.212 325.75M185.052 342.25L185.052 325.75M204.312 342.25L204.312 325.75" stroke-width="0.18"/>
+<path d="M159.118 331.25L225.86 331.25" stroke-width="0.35"/>
+<path d="M159.118 342.25L225.86 342.25L225.86 325.75L159.118 325.75Z" stroke-width="0.35"/>
+<text x="160.618" y="329.75" font-size="3.482" fill="#000" stroke="none">name</text>
+<text x="172.712" y="329.75" font-size="3.482" fill="#000" stroke="none">level</text>
+<text x="186.552" y="329.75" font-size="3.482" fill="#000" stroke="none">area</text>
+<text x="205.812" y="329.75" font-size="3.482" fill="#000" stroke="none">perimeter</text>
+<text x="160.618" y="335.25" font-size="3.482" fill="#000" stroke="none">Living</text>
+<text x="172.712" y="335.25" font-size="3.482" fill="#000" stroke="none">ground</text>
+<text x="186.552" y="335.25" font-size="3.482" fill="#000" stroke="none">222.6 sq ft</text>
+<text x="205.812" y="335.25" font-size="3.482" fill="#000" stroke="none">59'-8 9/16&quot;</text>
+<text x="160.618" y="340.75" font-size="3.482" fill="#000" stroke="none">Study</text>
+<text x="172.712" y="340.75" font-size="3.482" fill="#000" stroke="none">ground</text>
+<text x="186.552" y="340.75" font-size="3.482" fill="#000" stroke="none">123.1 sq ft</text>
+<text x="205.812" y="340.75" font-size="3.482" fill="#000" stroke="none">45'-11 3/16&quot;</text>
+</g>
+<g data-title="">
+<path d="M539.6 447.2L539.6 10" stroke-width="0.5"/>
+<text x="541.6" y="445.2" font-size="3.482" fill="#000" stroke="none">Sheet 3 of 3</text>
+<path d="M539.6 440.7L599.6 440.7" stroke-width="0.18"/>
+<text x="541.6" y="438.7" font-size="6.964" fill="#000" stroke="none">A103</text>
+<path d="M539.6 431.7L599.6 431.7" stroke-width="0.18"/>
+<text x="541.6" y="429.7" font-size="3.482" fill="#000" stroke="none">Date: 2026-01-15</text>
+<path d="M539.6 425.2L599.6 425.2" stroke-width="0.18"/>
+<text x="541.6" y="423.2" font-size="3.482" fill="#000" stroke="none">Dimensions in feet and inches</text>
+<path d="M539.6 418.7L599.6 418.7" stroke-width="0.18"/>
+<text x="541.6" y="416.7" font-size="3.482" fill="#000" stroke="none">Scale: 1/8&quot; = 1'-0&quot;</text>
+<path d="M539.6 412.2L599.6 412.2" stroke-width="0.18"/>
+<text x="541.6" y="402.2" font-size="6.964" fill="#000" stroke="none">Plans and</text>
+<text x="541.6" y="410.2" font-size="6.964" fill="#000" stroke="none">schedules</text>
+<path d="M539.6 395.2L599.6 395.2" stroke-width="0.18"/>
+<text x="541.6" y="393.2" font-size="3.482" fill="#000" stroke="none">Orbit</text>
+<path d="M539.6 388.7L599.6 388.7" stroke-width="0.18"/>
+<text x="541.6" y="386.7" font-size="3.482" fill="#000" stroke="none">1 Lattice Lane</text>
+<path d="M539.6 382.2L599.6 382.2" stroke-width="0.18"/>
+<text x="541.6" y="380.2" font-size="4.875" fill="#000" stroke="none">Two-room house</text>
+<path d="M539.6 374.7L599.6 374.7" stroke-width="0.18"/>
+<circle cx="569.6" cy="362.7" r="6" stroke-width="0.18"/>
+<path d="M569.6 368.7L569.6 356.7" stroke-width="0.18"/>
+<path d="M569.6 356.7L567.6 362.7L571.6 362.7Z" fill="#000" stroke="none"/>
+<text x="569.6" y="354.95" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">N</text>
+<path d="M539.6 350.7L599.6 350.7" stroke-width="0.18"/>
+<text x="541.6" y="14.5" font-size="3.482" fill="#000" stroke="none">Notes</text>
+<text x="541.6" y="18.5" font-size="3.482" fill="#000" stroke="none">1.</text>
+<text x="547.004" y="18.5" font-size="3.482" fill="#000" stroke="none">UNCHECKED: this sheet has</text>
+<text x="547.004" y="22.5" font-size="3.482" fill="#000" stroke="none">not been compared with the</text>
+<text x="547.004" y="26.5" font-size="3.482" fill="#000" stroke="none">model.</text>
+</g>
+</svg>

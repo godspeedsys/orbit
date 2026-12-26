@@ -1,0 +1,2437 @@
+warning: calls to `std::mem::drop` with a value that implements `Copy` does nothing
+   --> crates/orbit-core/tests/doc_apply.rs:563:39
+    |
+563 |         ("a record in no list", |doc| drop(doc.order.get_mut(&None).unwrap().pop())),
+    |                                       ^^^^^---------------------------------------^
+    |                                            |
+    |                                            argument has type `Option<orbit_core::RecordId>`
+    |
+    = note: use `let _ = ...` to ignore the expression or result
+    = note: `#[warn(dropping_copy_types)]` on by default
+
+warning: `orbit-core` (test "doc_apply") generated 1 warning
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 16.40s
+warning: the following packages contain code that will be rejected by a future version of Rust: block v0.1.6
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+     Running unittests src/main.rs (target/debug/build/orbit-app/7fcc5155cc14b688/out/orbit-7fcc5155cc14b688)
+
+running 85 tests
+test cli::args::tests::sections ... ok
+test cli::args::tests::sizes ... ok
+test cli::proof_check::tests::arguments ... ok
+test cli::view::tests::arguments ... ok
+test cli::args::tests::files_and_lists ... ok
+test cli::args::tests::everything_after_two_dashes_is_a_word ... ok
+test cli::args::tests::words_flags_and_options_in_any_order ... ok
+test cli::schema::tests::arguments ... ok
+test cli::fmt::tests::arguments ... ok
+test cli::export::tests::arguments ... ok
+test cli::fix::tests::arguments ... ok
+test cli::add::tests::arguments ... ok
+test cli::orb::tests::arguments ... ok
+test cli::args::tests::wrong_lines_are_usage_errors ... ok
+test cli::sync::tests::arguments ... ok
+test cli::set::tests::arguments ... ok
+test cli::render::tests::qa_is_shorthand ... ok
+test cli::import::tests::arguments ... ok
+test cli::demo_scene::tests::arguments ... ok
+test cli::draw::tests::all_sheets_is_the_default ... ok
+test cli::rename::tests::arguments ... ok
+test cli::args::tests::sets_need_a_name_and_an_expression ... ok
+test cli::new::tests::arguments ... ok
+test cli::rm::tests::arguments ... ok
+test cli::check::tests::arguments ... ok
+test cli::render::tests::arguments ... ok
+test cli::prove::tests::arguments ... ok
+test cli::tests::exit_statuses ... ok
+test cli::draw::tests::arguments ... ok
+test cli::tests::every_command_of_11_3_is_there_and_its_usage_starts_with_its_name ... ok
+test render::camera::tests::a_camera_inside_a_large_site_still_sees_what_is_close ... ok
+test render::camera::tests::a_drag_orbits_only_while_the_button_is_down ... ok
+test render::camera::tests::a_nudge_moves_by_a_share_of_the_distance ... ok
+test render::camera::tests::clip_planes_follow_the_bounds_for_every_frame ... ok
+test render::camera::tests::depth_falls_away_from_the_eye ... ok
+test render::camera::tests::right_is_east_when_looking_north_and_from_above ... ok
+test render::camera::tests::the_controller_continues_from_the_camera ... ok
+test render::camera::tests::the_depth_range_is_the_clip_range_reversed ... ok
+test render::camera::tests::the_shadow_map_covers_the_bounds ... ok
+test render::camera::tests::the_zoom_is_bounded_and_never_turns_inside_out ... ok
+test render::headless::tests::dates_are_civil ... ok
+test reload::tests::a_write_is_seen_once_and_a_missing_file_is_no_change ... ok
+test render::lock::tests::a_path_without_a_file_name_is_refused ... ok
+test render::camera::tests::a_fitted_view_holds_the_box_and_fills_the_picture ... ok
+test render::tests::a_filter_splits_the_ranges_around_what_it_leaves_out ... ok
+test render::lock::tests::a_new_viewer_takes_over_and_the_old_one_leaves_its_lock_alone ... ok
+test render::lock::tests::viewers_of_two_files_do_not_meet ... ok
+test render::tests::a_view_that_cannot_be_drawn_is_an_error ... ok
+test render::tests::an_axis_section_goes_by_where_the_eye_is_and_not_where_it_looks ... ok
+test render::tests::an_axis_section_cuts_away_the_side_of_the_eye ... ok
+test render::tests::colours_are_made_linear_and_alpha_is_not ... ok
+test render::tests::glass_is_sorted_from_back_to_front ... ok
+test render::tests::picking_hits_the_expected_item ... ok
+test render::tests::the_house_has_the_expected_items_and_batches ... ok
+test render::tests::view_modes_cycle ... ok
+test window::tests::keys_do_what_11_2_says ... ok
+test window::tests::the_edge_width_stays_between_its_limits ... ok
+test render::tests::the_whole_house_is_one_draw_per_opaque_material ... ok
+test reload::tests::a_viewer_reloads_keeps_the_last_good_model_and_gives_way ... ok
+test render::tests::views_stand_where_11_2_says ... ok
+test render::headless::tests::screenshots_are_numbered_on_and_never_overwritten ... ok
+test render::tests::every_crease_knows_the_two_faces_beside_it ... ok
+test render::tests::the_items_of_the_house_are_closed_and_not_inside_out ... ok
+test render::tests::any_filter_draws_exactly_what_it_keeps ... ok
+test render::tests::the_sun_casts_shadows_only_when_asked_and_not_of_hidden_items ... ok
+test render::tests::the_renderer_works_without_the_optional_depth_format ... ok
+test render::tests::the_outline_of_a_thin_plate_keeps_its_width_and_its_place ... ok
+test render::tests::the_wireframe_sees_through_and_has_no_diagonals ... ok
+test render::tests::no_line_is_drawn_over_the_middle_of_a_cap ... ok
+test render::tests::one_device_renders_any_number_of_pictures_and_repeats_them ... ok
+test render::tests::headless_shows_the_roof_above_the_walls ... ok
+test render::tests::every_qa_view_shows_the_colours_it_should ... ok
+test render::tests::glass_lets_the_room_show_through_and_is_not_a_hole ... ok
+test render::tests::edges_are_drawn_on_the_creases_and_nowhere_else ... ok
+test render::tests::faces_hide_what_is_behind_them_from_every_side ... ok
+test render::tests::an_empty_scene_renders_the_background ... ok
+test render::tests::an_edge_that_passes_the_eye_is_drawn_up_to_it ... ok
+test render::tests::a_section_that_cuts_nothing_changes_nothing ... ok
+test render::tests::a_section_discards_what_is_above_and_caps_the_cut_in_the_cut_colour ... ok
+test render::tests::a_lit_surface_does_not_shade_itself ... ok
+test render::tests::a_line_is_whole_along_its_edge ... ok
+test render::tests::a_cap_is_whole_where_solids_touch ... ok
+test render::tests::an_impossible_size_is_an_error ... ok
+test render::tests::a_cap_covers_the_edges_inside_the_solid ... ok
+test render::tests::a_cap_is_whole_when_the_eye_looks_straight_at_it ... ok
+
+test result: ok. 85 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.51s
+
+     Running tests/attack_render.rs (target/debug/build/orbit-app/949c2e0dfefbeef9/out/attack_render-949c2e0dfefbeef9)
+
+running 28 tests
+test headless::tests::dates_are_civil ... ok
+test camera::tests::a_nudge_moves_by_a_share_of_the_distance ... ok
+test camera::tests::the_depth_range_is_the_clip_range_reversed ... ok
+test camera::tests::the_shadow_map_covers_the_bounds ... ok
+test camera::tests::a_drag_orbits_only_while_the_button_is_down ... ok
+test camera::tests::the_zoom_is_bounded_and_never_turns_inside_out ... ok
+test camera::tests::a_camera_inside_a_large_site_still_sees_what_is_close ... ok
+test camera::tests::depth_falls_away_from_the_eye ... ok
+test camera::tests::right_is_east_when_looking_north_and_from_above ... ok
+test camera::tests::clip_planes_follow_the_bounds_for_every_frame ... ok
+test camera::tests::the_controller_continues_from_the_camera ... ok
+test a_camera_block_called_front_does_not_replace_the_qa_view ... ok
+test tilting_the_camera_does_not_swap_the_half_a_section_keeps ... ok
+test an_orthographic_view_of_no_height_is_not_a_panic ... ok
+test camera::tests::a_fitted_view_holds_the_box_and_fills_the_picture ... ok
+test headless::tests::screenshots_are_numbered_on_and_never_overwritten ... ok
+test screenshots_carry_the_utc_date_and_follow_the_highest_number ... ok
+test the_qa_views_look_where_the_specification_says_and_hold_the_whole_model ... ok
+test fix_takes_set_like_every_command_that_evaluates ... ok
+test the_demo_refuses_a_section_in_millimetres ... ok
+test every_command_line_of_11_3_is_understood ... ok
+test a_cap_close_by_is_whole_on_a_large_site ... ok
+test a_crease_behind_a_cover_strip_is_not_drawn_through_it ... ok
+test a_section_that_does_not_reach_a_solid_leaves_it_as_it_was ... ok
+test a_cut_solid_shows_a_cap_of_0_6_of_its_colour_and_its_neighbour_stays_lit ... ok
+test an_empty_scene_gives_five_empty_pictures ... ok
+test a_partition_down_the_hall_keeps_its_face_below_a_plan_cut ... ok
+test a_thin_plate_is_one_colour_from_a_camera_on_the_lawn ... ok
+
+test result: ok. 28 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.10s
+
+     Running tests/builder_example.rs (target/debug/build/orbit-app/3b7a83cf73b2b3d8/out/builder_example-3b7a83cf73b2b3d8)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/cli.rs (target/debug/build/orbit-app/4c39774a5a484163/out/cli-4c39774a5a484163)
+
+running 4 tests
+test a_command_that_waits_for_another_part_says_so ... ok
+test help_lists_the_commands ... ok
+test usage_errors_exit_with_2_and_say_what_is_wrong ... ok
+test demo_scene_writes_the_qa_views_and_the_wireframe ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running tests/engine_slice.rs (target/debug/build/orbit-app/001fed8050a34ebb/out/engine_slice-001fed8050a34ebb)
+
+running 15 tests
+test camera::tests::a_nudge_moves_by_a_share_of_the_distance ... ok
+test headless::tests::dates_are_civil ... ok
+test camera::tests::the_depth_range_is_the_clip_range_reversed ... ok
+test camera::tests::the_shadow_map_covers_the_bounds ... ok
+test camera::tests::a_camera_inside_a_large_site_still_sees_what_is_close ... ok
+test camera::tests::clip_planes_follow_the_bounds_for_every_frame ... ok
+test camera::tests::a_drag_orbits_only_while_the_button_is_down ... ok
+test camera::tests::the_zoom_is_bounded_and_never_turns_inside_out ... ok
+test camera::tests::depth_falls_away_from_the_eye ... ok
+test camera::tests::right_is_east_when_looking_north_and_from_above ... ok
+test camera::tests::the_controller_continues_from_the_camera ... ok
+test camera::tests::a_fitted_view_holds_the_box_and_fills_the_picture ... ok
+test headless::tests::screenshots_are_numbered_on_and_never_overwritten ... ok
+test a_mistake_in_the_text_stops_its_block_only ... ok
+test from_text_to_a_picture_and_an_edit ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.60s
+
+     Running tests/kernel_checker_seam.rs (target/debug/build/orbit-app/bda22f215c029634/out/kernel_checker_seam-bda22f215c029634)
+
+running 9 tests
+test many_random_bodies_are_accepted ... ignored, a long run of the test above: cargo test --release -p orbit-app --test kernel_checker_seam -- --ignored
+test two_boxes_in_one_body_are_accepted ... ok
+test two_boxes_that_overlap_are_refuted ... ok
+test two_boxes_in_contact_and_apart_are_accepted ... ok
+test a_hole_larger_than_its_claim_is_refuted ... ok
+test a_slab_with_a_claimed_hole_is_accepted ... ok
+test bodies_of_one_block_are_accepted ... ok
+test a_body_with_something_changed_is_refuted ... ok
+test random_bodies_are_accepted ... ok
+
+test result: ok. 8 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.26s
+
+     Running unittests src/lib.rs (target/debug/build/orbit-base/4fb1ff34a76b7b64/out/orbit_base-4fb1ff34a76b7b64)
+
+running 17 tests
+test num::tests::boxes_and_planes ... ok
+test num::tests::frames_compose_and_invert ... ok
+test num::tests::snapping_rounds_to_the_nearest_step ... ok
+test num::tests::the_tolerance_budget_closes ... ok
+test num::tests::the_world_fits_the_lattice ... ok
+test class::tests::the_table_has_the_rows_of_8_6 ... ok
+test units::tests::literals_are_exact_rationals ... ok
+test units::tests::literals_at_the_ends_of_i64_do_not_overflow ... ok
+test units::tests::metres_takes_any_fields ... ok
+test units::tests::atan_agrees_with_the_standard_library ... ok
+test units::tests::nearest_at_its_limits ... ok
+test units::tests::the_allowance_follows_2_2_and_stops_at_a_quarter ... ok
+test rules::tests::a_door_owes_its_clear_width_when_it_is_hinged ... ok
+test rules::tests::one_limit_applies_to_each_stair ... ok
+test num::tests::a_snap_moves_a_point_by_at_most_half_a_step ... ok
+test num::tests::lattice_points_survive_the_round_trip ... ok
+test units::tests::nearest_is_the_best_of_all_that_fit ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/attack_units.rs (target/debug/build/orbit-base/932f5999d3c3677c/out/attack_units-932f5999d3c3677c)
+
+running 10 tests
+test attack_13_9_more_rows_by_hand ... ok
+test attack_2_2_a_literal_becomes_the_nearest_f64_finding ... ok
+test attack_2_2_the_allowance_is_the_formula_below_5e8_finding ... ok
+test attack_9_1_a_hyphen_joins_feet_and_inches_in_words_too_finding ... ok
+test attack_9_1_a_long_decimal_is_still_a_length_finding ... ok
+test attack_13_7_position_does_not_change_millimetres_finding ... ok
+test attack_14_whole_quotients_in_mixed_units ... ok
+test attack_13_9_every_printed_form_reads_back_exactly ... ok
+test attack_2_2_an_f64_printed_with_its_unit_reads_back_finding ... ok
+test attack_13_7_rounding_agrees_with_exact_arithmetic ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/units_format.rs (target/debug/build/orbit-base/c27d7ed432d4e3a8/out/units_format-c27d7ed432d4e3a8)
+
+running 14 tests
+test units_13_7_a_chain_closes_in_quanta ... ok
+test units_13_7_ties_round_up_within_the_allowance ... ok
+test units_13_9_checked_values ... ok
+test units_13_9_areas ... ok
+test units_13_9_dual ... ok
+test units_13_9_every_denominator ... ok
+test units_13_9_metric_lengths ... ok
+test units_13_9_elevations ... ok
+test units_13_9_metric_rounding_steps ... ok
+test units_13_9_imperial_forms ... ok
+test units_13_9_rounding_carries ... ok
+test units_13_9_slopes ... ok
+test units_13_9_fractions_are_reduced ... ok
+test units_values_that_are_no_size_print_as_they_are ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/units_integers.rs (target/debug/build/orbit-base/2c802b1526820444/out/units_integers-2c802b1526820444)
+
+running 8 tests
+test units_14_the_six_fixed_cases ... ok
+test units_2_2_conversions_table ... ok
+test units_2_2_mod_table ... ok
+test units_2_2_large_whole_numbers_are_themselves ... ok
+test units_14_the_six_fixed_cases_with_a_step ... ok
+test units_2_2_steps_table ... ok
+test units_2_2_the_allowance_at_millions ... ok
+test units_2_2_the_quotients_are_not_whole_in_f64 ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/units_parse.rs (target/debug/build/orbit-base/4294e38181394342/out/units_parse-4294e38181394342)
+
+running 16 tests
+test units_2_2_an_inch_is_exact_and_converted_once ... ok
+test units_2_2_zero_needs_no_unit ... ok
+test units_2_2_every_listed_length ... ok
+test units_9_1_compounds_beyond_the_listed_ones ... ok
+test units_9_1_every_listed_length ... ok
+test units_9_1_any_number_of_digits_is_read ... ok
+test units_9_1_numbers_and_fractions_before_each_unit ... ok
+test units_a_leading_minus_negates_the_whole_literal ... ok
+test units_a_length_too_small_to_hold_is_zero_but_not_a_bare_zero ... ok
+test units_a_literal_at_the_limits_of_an_i64_is_exact ... ok
+test units_a_literal_beyond_any_size_is_refused ... ok
+test units_a_rounded_literal_can_be_written_as_a_fraction ... ok
+test units_e_parse ... ok
+test units_e_unit_missing ... ok
+test units_9_1_every_sixty_fourth_is_exact ... ok
+test units_e_unit_space ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/units_props.rs (target/debug/build/orbit-base/39786f5040541442/out/units_props-39786f5040541442)
+
+running 13 tests
+test units_13_7_where_position_can_show_in_the_text ... ok
+test units_2_2_steps_bracket_the_value ... ok
+test units_inches_never_reach_twelve ... ok
+test units_10_4_a_literal_reads_back_from_its_own_text ... ok
+test units_format_never_panics ... ok
+test units_2_2_an_f64_with_a_unit_reads_back ... ok
+test units_a_negative_length_prints_as_the_positive_one_with_a_minus ... ok
+test units_every_whole_quantum_reads_back_as_itself ... ok
+test units_14_position_does_not_change_the_text ... ok
+test units_14_parse_of_format_is_within_half_a_quantum ... ok
+test units_14_whole_quotients_count_as_whole ... ok
+test units_9_1_every_decimal_is_read ... ok
+test units_parse_never_panics ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.22s
+
+     Running unittests src/lib.rs (target/debug/build/orbit-check/67e55d925601f78b/out/orbit_check-67e55d925601f78b)
+
+running 152 tests
+test building_tests::c2_members_of_one_body_share_a_face ... ok
+test building_tests::f3_a_glazing_run_bears_on_its_head ... ok
+test building_tests::c2_levels_have_nothing_to_touch_and_a_clearance_needs_a_hole ... ok
+test building_tests::a_contact_is_measured_where_two_faces_meet ... ok
+test building_tests::c2_a_contact_nobody_showed_is_undecided_and_an_absent_one_refuted ... ok
+test building_tests::f2_an_abutment_is_covered_by_faces ... ok
+test building_tests::f2_an_open_roof_is_held_to_its_cliffs_only ... ok
+test building_tests::f3_a_mass_declared_under_a_roof_must_reach_it ... ok
+test building_tests::f2_a_rake_is_listed_from_end_to_end ... ok
+test building_tests::l1_a_flight_of_one_tread ... ok
+test building_tests::f3_a_contact_nobody_showed_is_undecided ... ok
+test building_tests::a_spoilt_contact_is_rejected_and_shows_nothing ... ok
+test building_tests::h1_a_skylight_clear_of_a_valley_is_whole ... ok
+test building_tests::h1_a_shaft_never_lands_on_a_wall_head ... ok
+test building_tests::l1_a_landing_zone_is_there_and_covers_its_landing ... ok
+test building_tests::a_stated_cover_must_be_true ... ok
+test building_tests::l1_a_low_zone_is_not_headroom ... ok
+test building_tests::f1_to_f3_hold_the_roof_row_to_the_roof ... ok
+test building_tests::f1_a_hole_without_its_claim ... ok
+test building_tests::h1_the_region_is_the_prism_the_face_row_states ... ok
+test building_tests::l1_a_false_witness_decides_nothing ... ok
+test building_tests::h1_framed_is_as_deep_as_its_members_and_takes_from_its_bay_only ... ok
+test building_tests::h1_a_niche_ends_inside_its_wall ... ok
+test building_tests::f2_the_high_edge_of_a_shed_is_closed ... ok
+test building_tests::l1_a_u_stair_and_its_landing ... ok
+test building_tests::l1_an_l_stair_turns_on_its_landing ... ok
+test building_tests::l1_the_zones_of_doors_and_of_other_blocks ... ok
+test building_tests::l1_a_door_swings_its_leaf_through_a_right_angle ... ok
+test building_tests::s1_a_body_shared_with_a_site_block_owes_it_for_the_rest ... ok
+test building_tests::s1_water_carries_nothing ... ok
+test building_tests::l1_and_r1_a_double_door ... ok
+test building_tests::s1_a_stated_path_must_be_one ... ok
+test building_tests::s1_names_every_floating_component_and_takes_the_ground_where_there_is_no_terrain ... ok
+test cells::tests::a_separation_holds_up_to_the_tolerance ... ok
+test cells::tests::a_witness_ball_must_fit_in_both ... ok
+test cells::tests::edge_against_edge_needs_a_crossed_axis ... ok
+test building_tests::r1_measures_what_was_drawn ... ok
+test building_tests::r1_an_attested_row_is_compared ... ok
+test cells::tests::g1_a_flipped_face ... ok
+test cells::tests::g1_a_non_convex_cell ... ok
+test building_tests::h1_framed_needs_its_rail_and_runs_from_mullion_to_mullion ... ok
+test cells::tests::g1_a_vertex_at_and_past_its_tolerance ... ok
+test cells::tests::g1_accepts_straight_and_oblique_cells ... ok
+test cells::tests::g1_an_open_or_doubled_surface ... ok
+test clip::tests::a_ring_is_convex_within_the_tolerance ... ok
+test cells::tests::g1_k5_the_thinnest_cell ... ok
+test clip::tests::a_ring_is_read_as_the_kernel_reads_it ... ok
+test clip::tests::a_simple_polygon_in_triangles ... ok
+test clip::tests::clipping_and_peeling ... ok
+test clip::tests::hulls_areas_and_sides ... ok
+test clip::tests::offsets_and_covers ... ok
+test clip::tests::ranges_and_segments ... ok
+test clip::tests::the_tolerant_polygon_tests_of_5_2 ... ok
+test building_tests::r1_a_spiral_handrail_is_measured_over_the_helix ... ok
+test fixture_tests::a_large_bundle_is_checked_in_seconds ... ignored, timing; run with --release --ignored --nocapture
+test fixture_tests::a_malformed_bundle_fails_every_obligation ... ok
+test clip::tests::a_hull_is_a_convex_ring_and_holds_its_points ... ok
+test building_tests::the_printed_report_of_a_stair_without_headroom ... ok
+test building_tests::l1_the_shape_and_the_kind_of_a_stair_zone ... ok
+test clip::tests::peeling_conserves_area ... ok
+test fixture_tests::c1_a_false_witness_refutes_nothing_and_proves_nothing ... ok
+test fixture_tests::c1_a_refutation_names_both_blocks_and_a_move ... ok
+test fixture_tests::an_empty_bundle_and_a_repeat_run ... ok
+test fixture_tests::e1_a_group_has_cells_through_its_members_only ... ok
+test fixture_tests::e1_a_blocked_an_empty_and_a_symbolic_block ... ok
+test cells::tests::c1_oracle_on_integer_boxes_turned_and_snapped ... ok
+test fixture_tests::e1_expectations_follow_the_facts ... ok
+test building_tests::l1_a_spiral_owes_a_zone_on_every_tread ... ok
+test fixture_tests::c1_the_band_between_contact_and_collision_is_undecided ... ok
+test fixture_tests::evidence_filed_under_other_blocks_does_not_count ... ok
+test building_tests::l1_a_zone_must_stand_on_its_stair ... ok
+test building_tests::l1_spoilt_planes_prove_nothing ... ok
+test fixture_tests::g5_a_child_outside_its_parent ... ok
+test building_tests::r1_the_walking_surfaces_must_be_there_and_level ... ok
+test fixture_tests::fill_does_not_ask_for_a_bar_between_two_pieces_of_one_void ... ok
+test building_tests::r1_rails_shapes_and_attested_rows ... ok
+test fixture_tests::g5_dropped_slivers_are_counted_and_bounded ... ok
+test fixture_tests::g5_a_u_stair_may_take_the_strip_between_its_flights ... ok
+test fixture_tests::fill_is_owed_where_the_class_has_a_margin ... ok
+test fixture_tests::g5_siblings_owe_a_separation ... ok
+test fixture_tests::g5_a_lost_a_doubled_and_a_misfiled_piece ... ok
+test fixture_tests::the_full_check_accepts_nothing_it_has_not_decided ... ok
+test building_tests::r1_a_handrail_is_as_high_as_its_top_face ... ok
+test fixture_tests::the_report_lists_what_was_narrowed ... ok
+test format::tests::elevations_areas_slopes_and_dual ... ok
+test format::tests::imperial_fractions_are_reduced ... ok
+test format::tests::metric_lengths ... ok
+test format::tests::the_checked_values_of_13_9 ... ok
+test hull::tests::points_without_volume_have_no_hull ... ok
+test fixture_tests::e1_every_kind_of_row_is_missed ... ok
+test hull::tests::the_hull_of_a_row_of_posts_is_one_slab ... ok
+test kinds_gen::tests::every_kind_has_one_row_and_a_known_class ... ok
+test planes::tests::a_margin_is_kept_and_nan_never_passes ... ok
+test fixture_tests::g5_a_bound_needs_the_rows_it_is_built_from ... ok
+test planes::tests::a_plane_needs_a_finite_unit_normal ... ok
+test planes::tests::extents_and_half_spaces ... ok
+test planes::tests::the_basis_is_right_handed_about_the_normal ... ok
+test print::tests::a_rejected_model_as_text ... ok
+test print::tests::thousands_are_grouped ... ok
+test print::tests::an_accepted_model_as_text_and_json ... ok
+test rules::tests::every_row_is_judged_at_its_limit ... ok
+test skin::tests::g3_a_flipped_or_missing_piece ... ok
+test format::tests::a_number_is_near_its_length ... ok
+test fixture_tests::g5_a_role_that_does_not_fit_is_malformed ... ok
+test skin::tests::g3_g4_a_body_with_a_hole ... ok
+test skin::tests::g4_a_vertex_at_and_past_its_tolerance ... ok
+test format::tests::a_text_is_its_number ... ok
+test skin::tests::g4_an_internal_membrane ... ok
+test fixture_tests::g5_headspace_ends_at_the_next_level_or_at_2_7_m ... ok
+test skin::tests::g4_an_uncovered_face_a_doubled_piece_and_a_wrong_source ... ok
+test skin::tests::g4_two_faces_are_coplanar_within_t_on ... ok
+test skin::tests::g4_the_winding_of_every_piece_reversed ... ok
+test skin::tests::g4_pieces_split_at_a_conforming_vertex ... ok
+test sweep::tests::apart_near_touching_and_overlapping ... ok
+test sweep::tests::the_growth_is_tol ... ok
+test validate::tests::a_lot_is_a_site_block_without_solids ... ok
+test validate::tests::a_ring_of_parents_ends ... ok
+test validate::tests::a_vertex_outside_the_world_is_refused ... ok
+test validate::tests::an_unknown_instance_is_refused_wherever_it_is ... ok
+test validate::tests::an_index_out_of_range_is_refused_wherever_it_is ... ok
+test building_tests::splitting_a_wall_under_a_slab_changes_no_verdict ... ok
+test validate::tests::the_list_of_defects_is_bounded ... ok
+test building_tests::l1_the_approaches_of_a_spiral_lie_at_its_ends ... ok
+test hull::tests::a_turned_box_is_bounded_tightly ... ok
+test validate::tests::a_plane_scaled_or_not_finite_is_refused_wherever_it_is ... ok
+test validate::tests::the_cells_of_a_body_are_of_its_members ... ok
+test validate::tests::the_tables_must_make_sense ... ok
+test building_tests::a_clockwise_spiral_is_the_mirror_of_the_other ... ok
+test building_tests::r1_each_limit_of_a_stair_is_held ... ok
+test hull::tests::the_exact_hull_is_closed_and_convex ... ok
+test validate::tests::whether_a_kind_is_physical_is_a_matter_of_its_class ... ok
+test fixture_tests::splitting_a_cell_changes_no_verdict ... ok
+test validate::tests::every_fixture_base_is_well_formed ... ok
+test fixture_tests::a_twin_fails_for_its_own_reason_only ... ok
+test sweep::tests::the_sweep_finds_what_the_double_loop_finds ... ok
+test building_tests::e1_a_lost_obligation_of_every_class_is_missed ... ok
+test fixture_tests::moving_a_fixture_changes_no_verdict ... ok
+test fixture_tests::every_fixture_comes_to_its_verdict ... ok
+test fixture_tests::a_damaged_bundle_never_panics ... ok
+test fixture_tests::a_shift_or_a_turn_changes_no_verdict ... ok
+test building_tests::h1_oracle_on_random_windows ... ok
+test building_tests::f3_holds_from_half_the_top_on ... ok
+test building_tests::h1_a_skylight_moves_up_to_100_mm_from_the_ridge ... ok
+test building_tests::turning_a_building_by_30_degrees_changes_no_verdict ... ok
+test building_tests::no_evidence_saves_a_refuted_building ... ok
+test building_tests::l1_a_beam_is_free_of_the_arrival_from_2_032_m_on ... ok
+test building_tests::c1_oracle_on_random_convex_pairs ... ok
+test building_tests::every_building_comes_to_its_verdict_and_fails_for_its_own_reason_only ... ok
+test building_tests::moving_a_building_changes_no_verdict ... ok
+test skin::tests::g4_oracle_on_random_unions ... ok
+test fixture_tests::the_fixture_files_are_what_the_builders_make ... ok
+test fixture_tests::a_bundle_reads_back_as_written ... ok
+
+test result: ok. 151 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 1.20s
+
+     Running tests/attack_checker.rs (target/debug/build/orbit-check/94921a04c6a4f3b1/out/attack_checker-94921a04c6a4f3b1)
+
+running 36 tests
+test explore_surviving_mutants ... ignored, exploration
+test s1_does_not_take_a_contact_larger_than_its_faces ... ok
+test c1_wants_a_certificate_for_boxes_that_touch ... ok
+test g1_minimum_feature ... ok
+test the_box_models_are_accepted_as_built ... ok
+test s1_is_owed_for_a_cube_in_a_body_that_goes_by_the_terrain ... ok
+test s1_is_owed_by_what_the_cells_are_not_by_the_id_the_body_states ... ok
+test s1_water_bears_nothing ... ok
+test e1_takes_whether_a_kind_is_physical_from_its_class ... ok
+test s1_without_a_site_roots_at_the_ground_height ... ok
+test the_edge_of_the_world_is_inside_it ... ok
+test l1_refuses_a_swing_that_stops_short_of_its_angle ... ok
+test c1_rejects_planes_that_do_not_separate ... ok
+test s1_floating_and_small_contacts ... ok
+test splitting_a_cell_changes_no_verdict ... ok
+test g1_vertices_against_their_planes ... ok
+test l1_takes_a_door_that_opens_150_degrees ... ok
+test c1_holds_its_tolerance_band_exactly ... ok
+test l1_takes_a_door_that_folds_back_180_degrees ... ok
+test r1_holds_a_stair_to_the_profile_it_states ... ok
+test r1_measures_a_handrail_on_its_top_face_whatever_the_cut_of_its_ends ... ok
+test r1_wants_a_rail_on_every_flight ... ok
+test l1_validates_every_zone_of_a_stair ... ok
+test the_public_check_decides_the_full_fixtures_as_they_are_named ... ok
+test the_order_of_the_evidence_changes_no_verdict ... ok
+test the_order_of_the_contact_table_changes_no_verdict ... ok
+test stated_axis_planes_change_no_verdict ... ok
+test l1_wants_every_zone_a_stair_or_a_door_owes ... ok
+test e1_misses_every_class_that_is_dropped ... ok
+test metamorphic_isometries_keep_accepted_models_accepted ... ok
+test metamorphic_isometries_keep_refuted_models_refuted ... ok
+test metamorphic_turns_keep_accepted_models_accepted ... ok
+test metamorphic_turns_keep_refuted_models_refuted ... ok
+test the_report_is_deterministic ... ok
+test e1_refuses_a_blocked_instance ... ok
+test damaged_bundles_never_panic ... ok
+
+test result: ok. 35 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 3.81s
+
+     Running unittests src/lib.rs (target/debug/build/orbit-core/b04a5c5e43722f75/out/orbit_core-b04a5c5e43722f75)
+
+running 166 tests
+test diag::tests::codes_are_sorted_unique_and_start_with_their_severity ... ok
+test draw::svg::tests::drawing_area_is_inside_border_and_strip ... ok
+test draw::svg::tests::numbers_have_one_spelling ... ok
+test build::tests::what_is_no_length_is_not_taken_for_zero ... ok
+test draw::svg::tests::dimension_text_is_the_ir_s_own ... ok
+test draw::svg::tests::markup_and_control_characters_are_escaped ... ok
+test draw::svg::tests::y_is_up_in_the_ir_and_down_in_the_file ... ok
+test draw::svg::tests::convex_outlines_apart_or_not ... ok
+test build::tests::lengths_are_exact ... ok
+test draw::svg::tests::mark_stands_on_its_height ... ok
+test draw::svg::tests::hatches_11_1_every_kind ... ok
+test draw::svg::tests::dimension_convention_witness_lines_line_ticks_and_text ... ok
+test build::tests::clauses_are_fields ... ok
+test draw::svg::tests::pens_13_5_line_weights ... ok
+test draw::svg::tests::dimension_between_offset_points_keeps_its_line_along_the_axis ... ok
+test eval::cover::tests::lengths_as_they_are_written ... ok
+test eval::faces::tests::an_outline_hosts_where_an_edge_runs_back ... ok
+test eval::faces::tests::a_straight_run_keeps_the_length_of_its_edges ... ok
+test draw::svg::tests::wrapped_lines_fit_and_lose_nothing ... ok
+test build::tests::members_and_methods_hold_the_record_id ... ok
+test eval::faces::tests::faces_of_a_ring_of_walls ... ok
+test eval::faces::tests::a_compass_word_reaches_22_5_degrees ... ok
+test draw::svg::tests::arcs_turn_the_right_way_in_quarter_pieces ... ok
+test eval::faces::tests::labels_that_a_fix_proposes ... ok
+test eval::faces::tests::names_on_a_closed_outline ... ok
+test eval::faces::tests::compass_words_on_an_open_path ... ok
+test draw::svg::tests::a_quantity_that_was_not_formatted_is_left_out_13_1 ... ok
+test eval::faces::tests::the_ends_of_an_open_path_are_square ... ok
+test draw::svg::tests::placement_uses_the_corner_of_the_extent_and_the_scale ... ok
+test draw::svg::tests::a_table_measures_what_it_draws ... ok
+test draw::svg::tests::dimension_without_a_direction_is_still_drawn ... ok
+test draw::svg::tests::dimension_line_is_signed_from_the_direction_measured ... ok
+test eval::query::tests::a_fingerprint_is_the_truncated_sha_256_of_the_encoding ... ok
+test draw::svg::tests::dimension_text_reads_from_the_bottom_or_the_right ... ok
+test eval::query::tests::every_bit_of_a_float_counts ... ok
+test eval::query::tests::a_shared_value_has_the_fingerprint_of_what_it_holds ... ok
+test eval::query::tests::values_that_run_together_have_different_fingerprints ... ok
+test eval::memo::tests::a_query_keeps_its_number ... ok
+test draw::svg::tests::dimension_13_7_too_short_for_its_text_moves_it_past_alternate_ends ... ok
+test eval::query::tests::who_may_read_what_from_stage_three_on ... ok
+test eval::query::tests::every_row_of_the_table_has_its_stage_and_a_key_of_its_own ... ok
+test eval::memo::tests::what_no_root_reaches_is_dropped_and_its_number_used_again ... ok
+test kernel::chain::tests::an_edge_and_its_reverse_split_alike ... ok
+test kernel::chain::tests::what_is_walked_both_ways_cancels ... ok
+test kernel::chain::tests::a_loop_is_cut_where_it_comes_back_along_itself ... ok
+test kernel::chain::tests::a_part_of_an_edge_is_split_at_what_lies_on_the_part ... ok
+test kernel::chain::tests::a_new_vertex_is_one_only_where_there_is_none ... ok
+test kernel::check::tests::a_dent_of_several_short_edges_is_a_dent ... ok
+test kernel::chain::tests::holes_find_the_outline_they_are_in ... ok
+test kernel::chain::tests::loops_keep_to_their_own_region_where_they_touch ... ok
+test kernel::check::tests::the_common_part_does_not_follow_the_line_of_a_short_edge ... ok
+test kernel::check::tests::a_ring_may_be_dented_by_t_in_and_no_more ... ok
+test kernel::chain::tests::a_vertex_beside_an_edge_is_put_on_it_by_force ... ok
+test eval::targets::tests::closures_follow_every_pair_both_ways ... ok
+test kernel::decompose::tests::orientation_is_exact_at_the_ends_of_the_world ... ok
+test kernel::decompose::tests::a_face_that_is_bent_a_little_is_one_piece ... ok
+test kernel::decompose::tests::points_inside_a_ring ... ok
+test kernel::decompose::tests::a_ring_too_long_for_one_cell_becomes_several ... ok
+test kernel::decompose::tests::a_face_with_a_hole_keeps_its_border ... ok
+test eval::cover::tests::how_much_of_a_line_a_region_covers ... ok
+test draw::svg::tests::dimension_noise_does_not_turn_the_text_or_a_witness_line ... ok
+test kernel::decompose::tests::segments_that_meet ... ok
+test kernel::poly::tests::a_ring_is_clipped_and_measured ... ok
+test kernel::decompose::tests::rings_that_cross_are_still_cut_up_with_their_border_kept ... ok
+test kernel::poly::tests::the_frame_of_a_plane_is_fixed_by_its_normal ... ok
+test draw::svg::tests::what_has_no_place_on_paper_leaves_a_comment_and_nothing_else ... ok
+test kernel::sep::tests::half_spaces_without_a_common_point_have_a_negative_ball ... ok
+test kernel::sep::tests::repeated_and_tied_planes_do_not_hold_the_walk_up ... ok
+test kernel::sep::tests::the_ball_in_a_cube_is_found_from_anywhere ... ok
+test draw::svg::tests::title_fields_shrink_rather_than_overflow ... ok
+test kernel::split::tests::meet_is_one_point_whatever_the_order_and_the_sides ... ok
+test kernel::split::tests::meet_of_planes_without_a_common_point_is_none ... ok
+test kernel::split::tests::rings_are_reduced ... ok
+test kernel::split::tests::settling_equals_meeting_where_the_planes_are_square_and_stays_near_where_they_are_not ... ok
+test kernel::weld::tests::a_cluster_wider_than_six_steps_is_divided ... ok
+test kernel::weld::tests::points_within_t_on_become_the_smallest_of_them ... ok
+test kernel::weld::tests::a_step_of_four_is_not_welded_on_any_axis ... ok
+test kinds::base::tests::default_materials_of_8_1 ... ok
+test kernel::sliver::tests::a_step_is_repeated_only_after_a_change_nearby ... ok
+test draw::svg::tests::index_and_notes_shrink_rather_than_overflow ... ok
+test kinds::roof::pieces::tests::a_line_through_a_corner_adds_none ... ok
+test kinds::base::tests::contract_parameters_and_defaults_of_8_2_and_8_6 ... ok
+test kinds::base::tests::every_class_of_8_6_has_a_row_and_every_row_a_class ... ok
+test kinds::roof::pieces::tests::edges_within_t_on_of_one_line_share_it ... ok
+test kinds::roof::pieces::tests::lines_know_how_they_cross ... ok
+test kinds::roof::pieces::tests::sets_compare_whatever_their_length ... ok
+test kinds::roof::pieces::tests::cells_that_touch_at_a_corner_are_not_connected ... ok
+test kinds::roof::pieces::tests::the_half_span_of_a_piece_is_its_inradius ... ok
+test kinds::roof::plan2::tests::a_corner_that_is_there_twice_stays_once ... ok
+test kinds::roof::pieces::tests::the_cells_of_an_l ... ok
+test kinds::roof::plan2::tests::a_corner_that_sticks_out_is_not_covered ... ok
+test kinds::roof::plan2::tests::a_line_is_positive_to_its_left ... ok
+test kinds::roof::plan2::tests::a_hole_is_peeled_by_the_sides_it_was_cut_by ... ok
+test kinds::roof::plan2::tests::a_moved_line_tells_the_sides_of_a_boundary_apart ... ok
+test kinds::roof::plan2::tests::a_point_on_the_boundary_is_contained ... ok
+test kinds::roof::plan2::tests::a_range_is_split_by_others ... ok
+test kinds::roof::pieces::tests::cells_fit_together_whatever_the_lines ... ok
+test kinds::roof::plan2::tests::a_segment_shares_the_stretch_near_the_line ... ok
+test kinds::roof::plan2::tests::a_shallow_side_ends_where_it_crosses_the_line_not_the_moved_one ... ok
+test kinds::roof::plan2::tests::a_simple_polygon_falls_into_convex_pieces ... ok
+test kinds::roof::plan2::tests::clipping_keeps_the_positive_side ... ok
+test kinds::roof::plan2::tests::lines_meet_unless_parallel ... ok
+test kinds::roof::plan2::tests::pieces_that_make_a_convex_one_are_merged ... ok
+test kinds::roof::plan2::tests::segments_touch_when_they_cross_or_meet ... ok
+test kinds::roof::plan2::tests::subtracting_a_hole_leaves_the_rest ... ok
+test kinds::roof::plan2::tests::what_is_as_wide_as_rounding_is_no_piece ... ok
+test kinds::roof::profile::tests::the_first_meeting ... ok
+test kinds::roof::profile::tests::the_higher_of_two_changes_where_they_cross ... ok
+test kinds::roof::profile::tests::the_middle_of_a_level_top_is_its_highest_point ... ok
+test kinds::roof::shapes::tests::a_percentage_break_is_of_the_half_span ... ok
+test kinds::roof::shapes::tests::a_ridge_takes_the_longest_side_nearest_to_x ... ok
+test kinds::roof::shapes::tests::auto_pitch_reads_the_farthest_high_wall ... ok
+test kinds::stair::plan::tests::a_guard_may_stand_nearer_to_one_edge ... ok
+test kinds::roof::shapes::tests::the_defaults_of_the_table ... ok
+test kinds::stair::plan::tests::a_guard_meets_itself_at_corners ... ok
+test kinds::stair::plan::tests::a_guard_that_just_misses_an_inside_corner_does_not_cross_itself ... ok
+test kinds::stair::plan::tests::a_guard_turns_inside_a_corner ... ok
+test kinds::stair::plan::tests::a_mirrored_frame_keeps_polygons_counter_clockwise ... ok
+test kinds::stair::plan::tests::spans_are_cut ... ok
+test kinds::stair::plan::tests::the_reach_of_a_polygon_along_a_line ... ok
+test kinds::stair::plan::tests::what_is_alongside_is_measured_square_to_the_line ... ok
+test kinds::stair::plan::tests::the_outline_of_rectangles ... ok
+test kinds::stair::solve::tests::elevations_end_exactly_on_both_levels ... ok
+test kinds::stair::solve::tests::lengths_in_a_refusal_never_print_equal_when_one_is_short ... ok
+test eval::targets::tests::declared_targets ... ok
+test kinds::stair::solve::tests::the_key_puts_comfort_first_then_the_preferred_riser_then_fewer_risers ... ok
+test pick::tests::a_cell_without_planes_is_never_met ... ok
+test pick::tests::an_oblique_cell_is_met_on_its_slope_and_not_on_its_box ... ok
+test pick::tests::cells_of_two_members_tell_their_instances_apart ... ok
+test kinds::stair::solve::tests::every_row_of_7_2_reaches_the_profile ... ok
+test kernel::sliver::tests::a_piece_is_thin_in_one_two_or_three_ways ... ok
+test pick::tests::a_ray_that_starts_inside_a_cell_meets_it_at_once ... ok
+test pick::tests::scene_pick_finds_the_item_and_its_index ... ok
+test kinds::tests::the_builtin_catalogue_assembles ... ok
+test scene::tests::a_fan_avoids_spanning_a_vertex_on_a_straight_edge ... ok
+test scene::tests::a_box_is_twelve_triangles_twelve_edges ... ok
+test scene::tests::a_face_of_an_undescribed_material_is_drawn_grey ... ok
+test scene::tests::a_broken_skin_does_not_panic ... ok
+test scene::tests::a_material_without_edges_keeps_its_outlines ... ok
+test pick::tests::picks_the_nearest_from_either_end ... ok
+test scene::tests::a_material_without_edges_draws_no_creases_in_a_model ... ok
+test pick::tests::t_is_metres_whatever_the_length_of_the_direction ... ok
+test scene::tests::coplanar_faces_share_an_outline_but_no_crease ... ok
+test scene::tests::batches_follow_the_material_order_and_skip_unused_ones ... ok
+test scene::tests::an_edge_between_two_members_is_in_the_outline_of_both ... ok
+test scene::tests::far_from_the_origin_a_lattice_step_survives ... ok
+test kinds::roof::pieces::tests::a_wall_a_little_out_of_line_makes_no_gap ... ok
+test scene::tests::material_defaults_of_8_1 ... ok
+test scene::tests::model_scene_survives_a_cycle_of_parents ... ok
+test scene::tests::model_scene_labels_and_ranges ... ok
+test scene::tests::model_scene_leaves_out_a_hidden_block_and_what_is_below_it ... ok
+test scene::tests::push_solid_refuses_what_is_no_solid ... ok
+test scene::tests::model_scene_names_a_defined_kind_from_the_style ... ok
+test scene::tests::smooth_edges_are_not_creases_and_share_a_normal ... ok
+test scene::tests::model_scene_takes_the_authored_tags_and_not_those_of_the_facts ... ok
+test scene::tests::the_empty_scene_can_be_written_out ... ok
+test kernel::split::tests::a_tip_grazed_again_and_again_stays_sound ... ok
+test pick::tests::misses_and_bad_rays_are_none ... ok
+test draw::svg::tests::dimension_13_7_moved_texts_are_clear_of_every_other_dimension ... ok
+test kernel::sep::tests::the_walk_finds_the_ball_that_trial_finds ... ok
+test kernel::weld::tests::welding_is_a_function_of_the_set ... ok
+test draw::svg::tests::dimension_with_no_clear_place_still_has_its_text ... ok
+test scene::tests::assembled_scenes_are_well_formed ... ok
+test draw::svg::tests::text_width_follows_helvetica ... ok
+test pick::tests::index_and_scene_agree_with_brute_force ... ok
+test kernel::split::tests::grazing_cuts_give_polytopes ... FAILED
+
+failures:
+
+---- kernel::split::tests::grazing_cuts_give_polytopes stdout ----
+
+thread 'kernel::split::tests::grazing_cuts_give_polytopes' (23266344) panicked at crates/orbit-core/src/kernel/split.rs:721:5:
+Test failed: 4.0974713754840195 RES off at crates/orbit-core/src/kernel/split.rs:635.
+minimal failing input: cuts = [
+    (
+        3,
+        33,
+        0.0,
+        [
+            0.0,
+            0.0,
+            0.0,
+        ],
+        -2.2927988171559563e-6,
+    ),
+    (
+        61,
+        5,
+        -2.338687376507062,
+        [
+            -0.950883558181573,
+            0.814933452659567,
+            -0.8912738639150534,
+        ],
+        0.0,
+    ),
+    (
+        50,
+        26,
+        -3.9674302443129785,
+        [
+            -0.5479450079391268,
+            0.0,
+            -0.41141448183443613,
+        ],
+        0.0,
+    ),
+    (
+        30,
+        39,
+        -3.4199781441739834,
+        [
+            0.5026165367082669,
+            0.0,
+            0.670276943870987,
+        ],
+        -1.9067045707896e-6,
+    ),
+    (
+        11,
+        45,
+        -0.8103783855532255,
+        [
+            -0.7326752352564423,
+            -0.7405598373319461,
+            -0.7970011172796128,
+        ],
+        1.1451213958347747e-6,
+    ),
+    (
+        8,
+        36,
+        -2.544307253227087,
+        [
+            0.7905398821613165,
+            -0.19864549784164945,
+            -0.14162731127262593,
+        ],
+        0.0,
+    ),
+    (
+        28,
+        2,
+        -1.8149324977776833,
+        [
+            -0.18279113960438997,
+            0.188651204293356,
+            0.10109735915016613,
+        ],
+        0.0,
+    ),
+    (
+        31,
+        27,
+        0.0,
+        [
+            0.0,
+            0.0,
+            0.0,
+        ],
+        0.09382873257411554,
+    ),
+    (
+        7,
+        37,
+        -3.878596108033938,
+        [
+            0.3184042971261034,
+            0.0,
+            0.0,
+        ],
+        0.0,
+    ),
+    (
+        41,
+        30,
+        -0.1718174069526046,
+        [
+            -0.3122711143821071,
+            0.9571877420535293,
+            -0.04060948623790323,
+        ],
+        0.0,
+    ),
+    (
+        8,
+        6,
+        -3.928890957624478,
+        [
+            0.7450832395070447,
+            0.5839998474378953,
+            0.8353502592925964,
+        ],
+        7.985036561323538e-7,
+    ),
+]
+	successes: 736
+	local rejects: 0
+	global rejects: 0
+
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    kernel::split::tests::grazing_cuts_give_polytopes
+
+test result: FAILED. 165 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.59s
+
+error: test failed, to rerun pass `-p orbit-core --lib`
+     Running tests/attack_doc.rs (target/debug/build/orbit-core/f3af735b882df48b/out/attack_doc-f3af735b882df48b)
+
+running 27 tests
+test a_change_that_does_not_decode_is_a_no_op_as_a_whole ... ok
+test guards_writers_and_touchers_by_hand ... ok
+test table_rows_by_hand ... ok
+test control_records_are_transparent_to_blocks_and_scopes_for_lets ... ok
+test suffixes_keep_64_characters_by_hand ... ok
+test ops_given_as_text_are_one_change_on_every_path ... ok
+test hashes_from_bytes_written_by_hand ... ok
+test base_mismatch_by_hand ... ok
+test undo_is_not_stuck_after_attach_behind_a_change_that_did_nothing ... ok
+test undo_is_not_stuck_behind_a_sent_change_that_did_nothing ... ok
+test seen_is_at_or_before_the_base_and_nothing_later ... ok
+test undo_is_not_stuck_behind_a_sent_change_that_a_pull_made_a_no_op ... ok
+test insert_under_a_descendant_of_a_deleted_record_tells_both_in_either_order ... ok
+test deleted_unseen_reads_the_toucher_of_the_flag ... ok
+test the_hub_refuses_a_change_that_is_larger_than_a_push ... ok
+test undo_puts_back_a_name_or_a_place_that_nobody_else_wrote ... ok
+test a_change_within_the_limits_can_be_undone ... ok
+test an_undo_that_cannot_be_made_does_not_block_the_stack ... ok
+test every_part_of_a_split_action_can_be_undone ... ok
+test an_undo_that_outgrows_a_change_is_reported_and_the_queue_goes_on ... ok
+test deleting_two_thousand_records_can_be_undone ... ok
+test the_largest_change_can_be_undone ... ok
+test three_writers_with_malformed_ops_undo_and_faults_converge ... ok
+test totality_with_an_oracle_of_this_file ... ok
+test undo_leaves_the_work_of_others_alone ... ok
+test a_stack_unwinds_and_rewinds_in_every_weather ... ok
+test an_undo_that_outgrows_a_push_does_not_stop_the_queue ... ok
+
+test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.01s
+
+     Running tests/attack_kernel.rs (target/debug/build/orbit-core/2f9d223f32f512f2/out/attack_kernel-2f9d223f32f512f2)
+
+running 27 tests
+test attack_from_shape_in_a_frame_that_is_not_orthonormal ... ok
+test attack_a_cut_by_no_plane_is_not_passed_over_in_silence ... ok
+test attack_normalise_names_the_hole_of_an_offending_vertex ... ok
+test attack_offset_that_collides_far_from_any_corner ... ok
+test attack_from_shape_is_total ... ok
+test attack_a_cut_at_the_top_of_a_floor ... ok
+test attack_half_a_millimetre_of_a_corner_or_an_edge_is_a_collision ... ok
+test attack_normalise_keeps_the_shape_of_a_gentle_arc ... ok
+test attack_offset_of_polygons_by_the_area_formula ... ok
+test attack_separate_crossing_laths ... ok
+test attack_contact_of_turned_boxes ... ok
+test attack_contact_of_boxes_by_hand ... ok
+test attack_two_squares_at_45_degrees ... ok
+test attack_separate_boxes_of_known_overlap ... ok
+test attack_prism_of_awkward_polygons ... ok
+test attack_prism_with_a_hole_close_to_the_contour ... ok
+test attack_a_column_of_many_facets ... ok
+test attack_separate_a_box_from_a_prism_of_many_sides ... ok
+test attack_a_slab_to_falls_with_holes ... ok
+test attack_from_planes_does_not_depend_on_the_order_of_the_planes ... ok
+test attack_neighbours_under_a_low_slope_make_the_same_vertices ... ok
+test attack_region_operations_against_a_grid ... ok
+test attack_skin_of_boxes_of_many_sizes ... ok
+test attack_a_slab_with_holes_through_it ... ok
+test attack_a_rod_thin_two_ways_is_dropped_in_no_order_of_the_claims ... ok
+test attack_near_aligned_claims_on_a_wall_in_every_order ... ok
+test attack_booleans_of_two_solids_that_are_nearly_one ... ok
+
+test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.73s
+
+     Running tests/attack_lang.rs (target/debug/build/orbit-core/aa8e683dde939a8b/out/attack_lang-aa8e683dde939a8b)
+
+running 35 tests
+test only_one_spelling_is_a_record_id ... ok
+test lengths_are_exact_rationals_of_a_metre ... ok
+test a_hyphen_with_spaces_is_subtraction ... ok
+test a_line_that_begins_with_in_continues_a_for ... ok
+test a_line_that_begins_with_in_continues_a_define ... ok
+test the_column_behind_a_token_with_letters_outside_ascii_counts_characters ... ok
+test the_arguments_of_a_function_have_one_span_for_each_token ... ok
+test the_fix_of_facing_with_an_angle_leaves_no_mistake ... ok
+test a_unit_behind_a_space_is_reported_and_the_clause_in_is_not ... ok
+test a_reference_to_a_live_block_does_not_dangle_when_its_old_group_goes ... ok
+test two_sibling_loops_use_one_variable_and_one_helper_name ... ok
+test a_reference_to_a_group_member_is_stored_as_the_members_id ... ok
+test a_name_declared_twice_leaves_each_record_its_own_id ... ok
+test an_if_and_an_unnamed_group_with_empty_bodies_are_identified_by_their_ordinal_too ... ok
+test an_unnamed_target_gets_a_name_that_is_free ... ok
+test the_let_of_one_arm_is_not_seen_from_the_other ... ok
+test print_then_read_keeps_a_reference_to_a_group_member ... ok
+test a_for_with_an_empty_body_is_identified_by_its_ordinal_too ... ok
+test feet_and_a_fraction_of_an_inch_keep_the_whole_inch_digit ... ok
+test a_trailing_comma_does_not_move_the_diagnostics_behind_it ... ok
+test a_shadowed_target_is_written_by_its_id_with_a_rename_as_the_fix ... ok
+test editing_a_loop_re_identifies_nothing_inside_it ... ok
+test text_that_does_not_parse_comes_back_as_the_same_text ... ok
+test a_block_made_by_a_loop_is_a_list_from_outside_it ... ok
+test the_expected_type_carries_through_an_if_and_across_an_equality ... ok
+test an_unnamed_block_inserted_above_five_others_changes_no_other_id ... ok
+test call_syntax_never_means_a_block_or_a_value ... ok
+test equality_is_typed_the_same_from_both_sides ... ok
+test diagnostics_point_into_the_text ... ok
+test a_stored_document_has_the_mistakes_its_text_has ... ok
+test the_fixes_of_the_table_give_the_text_the_table_says ... ok
+test ids_are_a_function_of_the_text_and_of_the_files_name ... ok
+test the_source_maps_of_the_models_say_where_things_are ... ok
+test damaged_text_is_read_and_printed_without_a_panic ... ok
+test nesting_of_any_depth_is_a_mistake_and_no_crash ... ok
+
+test result: ok. 35 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.68s
+
+     Running tests/attack_render.rs (target/debug/build/orbit-core/412e0a5f6a345fa6/out/attack_render-412e0a5f6a345fa6)
+
+running 10 tests
+test a_tetrahedron_is_met_on_its_oblique_face_where_the_arithmetic_says ... ok
+test a_turned_box_is_met_on_its_turned_face ... ok
+test a_scene_far_from_the_world_origin_keeps_its_lattice_points ... ok
+test the_nearest_cell_wins_whatever_the_order_of_the_bodies ... ok
+test the_scene_of_an_oblique_cell_is_closed_wound_outward_and_edged_once ... ok
+test rays_along_edges_and_through_corners_are_answered_without_a_panic ... ok
+test a_thin_plate_at_the_edge_of_the_world_is_met_from_the_other_edge ... ok
+test a_ray_through_the_seam_of_a_fan_does_not_slip_through_what_is_drawn ... ok
+test hiding_one_member_of_a_shared_body_leaves_the_other_whole ... ok
+test the_scene_does_not_depend_on_the_order_of_the_bodies ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/attack_roof.rs (target/debug/build/orbit-core/9d1e9fb3b1b000b6/out/attack_roof-9d1e9fb3b1b000b6)
+
+running 16 tests
+test numbers_that_mean_nothing_are_refused ... ok
+test a_gable_beside_a_kink_of_a_few_micrometres_keeps_its_eave_or_is_refused ... ok
+test a_steeper_wing_is_extended_to_where_its_top_ridge_dies ... ok
+test skylight_margins_at_the_ridge_the_eave_and_the_rakes ... ok
+test a_dormer_by_the_numbers_and_at_the_ridge ... ok
+test a_skylight_does_not_straddle_a_valley ... ok
+test the_main_part_of_a_gable_does_not_depend_on_where_the_outline_starts ... ok
+test a_hip_over_a_wall_with_a_clear_bend_follows_the_piece_rule ... ok
+test a_hip_over_a_wall_with_a_slight_bend_is_a_roof ... ok
+test a_hip_over_a_free_outline_with_two_inside_corners_is_a_roof ... ok
+test no_face_is_empty_and_their_number_does_not_depend_on_the_frame ... ok
+test areas_ridges_and_eaves_from_first_principles ... ok
+test a_roof_far_from_the_origin_is_the_same_roof ... ok
+test mansards_follow_both_pitches_on_rectilinear_outlines ... ok
+test hip_undersides_are_the_max_norm_distance_over_walls_and_overhangs ... ok
+test a_hip_over_an_outline_slightly_out_of_square_is_a_roof ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.24s
+
+     Running tests/attack_stair.rs (target/debug/build/orbit-core/102b3c4c1793ed42/out/attack_stair-102b3c4c1793ed42)
+
+running 12 tests
+test a_solid_stair_has_a_waist_of_150_mm_square_to_its_soffit ... ok
+test finding_a_wall_beside_56_percent_of_a_short_flight_takes_its_railing_away ... ok
+test model_c_the_hatch_is_where_9_8_says ... ok
+test finding_a_wall_beside_77_percent_of_a_flight_takes_its_railing_away ... ok
+test finding_a_wall_with_an_automatic_top_is_taken_to_be_endlessly_high ... ok
+test finding_the_well_guard_is_built_inside_a_wall_lower_than_the_guard ... ok
+test finding_the_well_beside_the_stairs_own_top_approach_is_left_open ... ok
+test finding_the_gap_stretch_of_a_u_landing_has_no_guard_when_it_is_short ... ok
+test odd_inputs_are_refused_or_built_and_never_panic ... ok
+test the_solver_agrees_with_7_3_worked_by_hand_for_every_rise ... ok
+test no_guard_stands_in_a_wall_at_any_angle ... ok
+test wells_hold_their_zones_and_stay_inside_their_bound ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.82s
+
+     Running tests/attack_svg.rs (target/debug/build/orbit-core/120b6ee7fb30b408/out/attack_svg-120b6ee7fb30b408)
+
+running 30 tests
+test arc_is_scaled_and_turns_counter_clockwise ... ok
+test leader_text_north_side_odd_member ... ok
+test leader_text_north_side_even_member ... ok
+test chain_segment_across_a_jog ... ok
+test leader_text_south_side_odd_member ... ok
+test dimension_in_a_view_that_mirrors_the_model_axis ... ok
+test mark_at_its_height ... ok
+test dual_dimension_text_13_9 ... ok
+test placement_with_an_extent_away_from_the_origin ... ok
+test leader_text_south_side_even_member ... ok
+test leader_text_single_dimension_default_side ... ok
+test oblique_dimension_by_hand ... ok
+test drawing_area_is_what_the_border_and_strip_leave ... ok
+test neighbouring_short_segments_do_not_share_a_place ... ok
+test region_with_holes_wound_either_way ... ok
+test arc_pieces_lie_on_the_circle ... ok
+test vertical_dimension_on_a_section ... ok
+test north_arrow_turns_counter_clockwise ... ok
+test hatches_13_5_spacing_and_direction ... ok
+test schedule_cells_stand_in_their_boxes ... ok
+test a_point_on_the_dimension_line_to_rounding_is_on_it ... ok
+test an_upright_dimension_reads_from_the_right_whichever_way_the_lattice_leans ... ok
+test leader_text_beside_a_corner_is_clear_of_the_next_tier ... ok
+test text_angle_anchor_and_height ... ok
+test title_block_13_8_lists_everything ... ok
+test the_same_sheet_is_the_same_file ... ok
+test the_golden_dimension_chain_has_no_text_with_a_line_through_it ... ok
+test leader_text_outer_tiers ... ok
+test portrait_and_fractional_sizes_are_physical ... ok
+test a_very_long_text_does_not_overflow_the_width_sum ... ok
+
+test result: ok. 30 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/doc_apply.rs (target/debug/build/orbit-core/e9224b97bf797913/out/doc_apply-e9224b97bf797913)
+
+running 14 tests
+test record_id_spelling_round_trips ... ok
+test record_kind_text_round_trips ... ok
+test insert_writes_every_slot ... ok
+test unknown_format_is_undecodable_to_apply ... ok
+test delete_sets_the_flag_of_one_record_only ... ok
+test check_finds_each_breach ... ok
+test guarded_write_records_the_stamp_and_the_real_toucher ... ok
+test a_forced_rename_is_written_by_the_current_change ... ok
+test base_mismatch_folds_as_a_no_op ... ok
+test apply_table_no_op_changes_nothing_but_seq ... ok
+test a_hundred_thousand_levels ... ok
+test apply_table_every_row ... ok
+test apply_table_vectors ... ok
+test apply_table_every_row_undoes_and_redoes ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.29s
+
+     Running tests/doc_conflicts.rs (target/debug/build/orbit-core/2b9c0a32af1fc2d9/out/doc_conflicts-2b9c0a32af1fc2d9)
+
+running 4 tests
+test the_undo_of_the_earlier_of_two_deletes_or_restores ... ok
+test a_restore_returns_what_the_tombstone_carries ... ok
+test conflict_table_every_row_in_both_orders ... ok
+test conflict_table_vectors ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/doc_encode.rs (target/debug/build/orbit-core/bfd17a8f34d2dfbc/out/doc_encode-bfd17a8f34d2dfbc)
+
+running 16 tests
+test the_digest_is_a_sum_modulo_2_to_the_256 ... ok
+test hex_round_trips ... ok
+test a_newer_format_is_told_from_a_malformed_change ... ok
+test each_adjustment_has_its_bytes ... ok
+test keys_are_sorted_by_their_bytes ... ok
+test a_change_has_its_bytes ... ok
+test strings_escape_what_json_requires_and_nothing_else ... ok
+test hashes_agree_with_another_program ... ok
+test each_op_has_its_bytes ... ok
+test bytes_that_are_no_change_are_refused ... ok
+test each_notice_round_trips ... ok
+test a_document_has_its_bytes ... ok
+test ops_that_do_not_decode_are_kept_as_their_text ... ok
+test the_digest_sees_every_part_of_a_record ... ok
+test encoding_vectors ... ok
+test ops_made_here_that_the_format_cannot_state_hash_as_they_are_read ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/doc_props.rs (target/debug/build/orbit-core/f670f8223ad46fa8/out/doc_props-f670f8223ad46fa8)
+
+running 12 tests
+test record_ids_round_trip ... ok
+test record_kinds_have_one_text ... ok
+test decoders_take_anything ... ok
+test the_store_gives_back_the_change_that_arrived ... ok
+test nothing_inserted_is_ever_lost ... ok
+test apply_is_total ... ok
+test the_generators_reach_every_adjustment ... ok
+test independent_work_encodes_the_same_in_every_order ... ok
+test undo_restores_what_nobody_else_wrote ... ok
+test apply_is_deterministic ... ok
+test undo_and_redo_restore_the_state ... ok
+test a_stack_unwinds_and_rewinds ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.73s
+
+     Running tests/doc_random.rs (target/debug/build/orbit-core/61d8dc499ba461cf/out/doc_random-61d8dc499ba461cf)
+
+running 2 tests
+test the_random_logs_meet_every_adjustment ... ok
+test random_vectors ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+
+     Running tests/doc_undo.rs (target/debug/build/orbit-core/774276ae275c4cdf/out/doc_undo-774276ae275c4cdf)
+
+running 13 tests
+test an_undo_that_would_make_a_cycle_is_reported ... ok
+test the_inverse_of_a_change_starts_with_its_last_op ... ok
+test a_partly_undone_change_names_what_stayed ... ok
+test an_undo_whose_old_name_was_taken_since_is_renamed_and_redone ... ok
+test each_slot_that_stayed_is_named_once ... ok
+test an_edit_its_undo_and_a_foreign_write_end_with_the_foreign_value ... ok
+test undoing_an_op_undoes_the_renames_it_forced ... ok
+test a_move_that_was_renamed_goes_back_past_the_suffix ... ok
+test insert_delete_undo_undo_redo_redo_with_a_foreign_restore_at_every_position ... ok
+test undoing_everything_returns_to_the_start ... ok
+test the_inverse_of_each_op ... ok
+test set_set_undo_undo_redo_redo_with_a_foreign_write_at_every_position ... ok
+test undo_vectors ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/doc_vectors.rs (target/debug/build/orbit-core/a91c94adfe33c229/out/doc_vectors-a91c94adfe33c229)
+
+running 2 tests
+test encodings ... ok
+test logs ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.39s
+
+     Running tests/engine_exprs.rs (target/debug/build/orbit-core/df99ab8e35468c9c/out/engine_exprs-df99ab8e35468c9c)
+
+running 22 tests
+test a_plain_point_moves_along_the_context_of_its_reader ... ok
+test a_reference_in_a_loop_means_its_own_iteration ... ok
+test directions ... ok
+test only_the_taken_side_is_evaluated ... ok
+test wings ... ok
+test selectors ... ok
+test text ... ok
+test lists_and_comprehensions ... ok
+test integer_conversions_are_tie_safe ... ok
+test path_constructors ... ok
+test an_ell_has_its_notch_in_each_corner ... ok
+test members_of_blocks ... ok
+test positions_on_a_face ... ok
+test elevations_and_lengths_are_different ... ok
+test materials_are_constants ... ok
+test literals ... ok
+test comparison_is_on_the_lattice ... ok
+test shapes ... ok
+test path_methods ... ok
+test points ... ok
+test arithmetic_checks_dimensions ... ok
+test numbers ... ok
+
+test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.33s
+
+     Running tests/engine_params.rs (target/debug/build/orbit-core/8941986bdf47469d/out/engine_params-8941986bdf47469d)
+
+running 17 tests
+test a_required_parameter_that_is_missing ... ok
+test a_requirement_whose_condition_cannot_be_evaluated ... ok
+test names_of_the_document_do_not_reach_into_a_schema ... ok
+test the_field_wins_over_every_default ... ok
+test a_default_is_evaluated_for_the_block_it_goes_to ... ok
+test tags_and_hidden_blocks ... ok
+test a_requirement_that_is_not_met ... ok
+test a_second_document_is_ignored ... ok
+test the_unit_policy_of_the_document ... ok
+test lets_are_values_of_their_place ... ok
+test module_defaults ... ok
+test a_document_that_does_not_pin_what_its_sizes_come_from ... ok
+test choices ... ok
+test params_of_the_file ... ok
+test defaults_are_scoped_and_the_later_wins ... ok
+test an_edit_of_a_default_reaches_only_those_that_take_it ... ok
+test hard_and_soft_ranges ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/engine_place.rs (target/debug/build/orbit-core/e07b49f7d6dbbbb8/out/engine_place-e07b49f7d6dbbbb8)
+
+running 21 tests
+test placement_is_kept_with_the_block ... ok
+test a_group_that_states_a_base_lifts_what_stands_on_nothing ... ok
+test a_datum_lends_its_frame_and_no_height ... ok
+test the_middle_of_a_support_can_be_off_it ... ok
+test tilt_and_roll_keep_the_size ... ok
+test slivers_are_dropped_and_reported ... ok
+test levels_are_measured_from_the_datum ... ok
+test storeys_of_4_1 ... ok
+test a_box_on_a_level_is_read_in_the_world ... ok
+test what_is_not_evaluated_yet_says_so_and_blocks ... ok
+test materials_come_from_the_role_the_block_and_the_table ... ok
+test a_tuple_that_misses_its_support ... ok
+test headings_turn_the_front ... ok
+test a_group_carries_what_is_in_it ... ok
+test faces_look_outward ... ok
+test a_block_on_a_block_is_read_in_its_frame ... ok
+test a_mirrored_group_is_the_mirror_image ... ok
+test a_group_has_the_extent_of_its_children ... ok
+test base_and_top ... ok
+test mistakes_of_placement ... ok
+test the_anchors_of_a_box ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests/engine_props.rs (target/debug/build/orbit-core/bc43f5714f0caada/out/engine_props-bc43f5714f0caada)
+
+running 5 tests
+test a_large_document ... ignored, a measurement
+test following_edits_is_starting_again_at_length ... ignored, a long sweep
+test equal_documents_have_equal_hashes ... ok
+test each_edit_alone_and_undone ... ok
+test following_edits_is_starting_again ... ok
+
+test result: ok. 3 passed; 0 failed; 2 ignored; 0 measured; 0 filtered out; finished in 7.34s
+
+     Running tests/engine_queries.rs (target/debug/build/orbit-core/52f11941c1af9d26/out/engine_queries-52f11941c1af9d26)
+
+running 34 tests
+test a_method_that_blocks_without_a_reason ... ok
+test a_loop_runs_at_most_100_000_times ... ok
+test a_mistake_that_no_geometry_reads_is_reported_all_the_same ... ok
+test a_mistake_is_one_error_with_a_note_for_what_it_stopped ... ok
+test a_stage_5_output_is_for_require ... ok
+test a_panic_is_tried_again_at_the_next_revision ... ok
+test a_second_request_runs_nothing ... ok
+test another_spelling_of_the_same_value_stops_at_the_parameter ... ok
+test lets_that_need_each_other ... ok
+test a_query_runs_at_most_once_per_revision ... ok
+test a_value_comes_through_a_chain_of_blocks ... ok
+test a_parameter_of_a_block_that_reads_itself ... ok
+test instances_nest_at_most_64_deep ... ok
+test a_change_that_says_nothing_new_runs_nothing ... ok
+test a_loop_may_run_as_often_as_the_limit ... ok
+test a_deleted_target_is_one_error_with_every_referrer ... ok
+test a_document_yields_at_most_its_instances ... ok
+test a_cycle_is_one_error_that_prints_its_names ... ok
+test a_blocked_claimant_leaves_its_target_whole ... ok
+test instances_are_found_by_kind_class_flag_and_place ... ok
+test a_name_changes_paths_and_no_geometry ... ok
+test a_result_that_stays_the_same_stops_the_change ... ok
+test a_cycle_that_is_broken_is_forgotten ... ok
+test an_edit_runs_only_what_it_reaches ... ok
+test diagnostics_stand_in_the_order_of_the_document ... ok
+test a_kind_generates_the_blocks_its_schema_lists ... ok
+test a_cycle_is_the_same_wherever_the_evaluation_comes_in ... ok
+test reset_compares_and_runs_what_differs ... ok
+test moving_a_cutter_runs_its_target_and_nothing_else ... ok
+test a_block_that_is_removed_and_one_that_is_restored ... ok
+test a_panic_in_any_method_blocks_its_block_and_nothing_else ... ok
+test a_query_that_reads_beyond_its_stage_is_a_bug_that_names_the_read ... ok
+test a_chain_of_values_has_a_limit ... ok
+test very_long_chains_and_rings_do_not_overflow_the_stack ... ok
+
+test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.81s
+
+     Running tests/engine_reads.rs (target/debug/build/orbit-core/7c0e6ebfe24e2a24/out/engine_reads-7c0e6ebfe24e2a24)
+
+running 21 tests
+test a_forbidden_read_shows ... ok
+test a_joined_roof_waits_for_its_solver ... ok
+test two_blocks_on_each_other ... ok
+test a_wall_along_an_automatic_outline ... ok
+test a_column_in_the_middle_of_an_automatic_floor ... ok
+test a_width_from_an_automatic_height ... ok
+test a_roof_on_a_list_of_walls ... ok
+test a_group_against_and_on ... ok
+test blocks_that_may_cut_a_floor ... ok
+test a_hung_stair_and_its_plinth ... ok
+test a_loop_of_tiles_is_not_run_for_the_walls ... ok
+test a_two_storey_house ... ok
+test roof_layouts ... ok
+test level_plans ... ok
+test members ... ok
+test footprints ... ok
+test automatic_tops ... ok
+test verticals ... ok
+test bodies_are_known_from_parameters ... ok
+test plan_places_read_no_height ... ok
+test edits_of_a_house ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.44s
+
+     Running tests/engine_scopes.rs (target/debug/build/orbit-core/e7f0d083e82353c8/out/engine_scopes-e7f0d083e82353c8)
+
+running 14 tests
+test let_functions_see_the_names_of_their_place ... ok
+test a_mistake_in_one_iteration ... ok
+test own_values_are_written_with_self ... ok
+test messages_use_the_names_of_now ... ok
+test a_loop_that_runs_no_times_and_one_over_a_filter ... ok
+test an_arm_in_a_loop_is_chosen_for_each_iteration ... ok
+test blocks_without_a_name ... ok
+test the_nearest_declaration_wins_and_order_does_not_matter ... ok
+test iterations_are_numbered_from_nought ... ok
+test members_are_reached_from_outside ... ok
+test a_condition_that_cannot_be_evaluated_takes_its_body_away ... ok
+test loops_in_loops_and_groups ... ok
+test a_loop_that_grows_keeps_its_first_iterations ... ok
+test the_first_arm_that_holds_is_taken ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/engine_snap.rs (target/debug/build/orbit-core/2b9f305baf3b2489/out/engine_snap-2b9f305baf3b2489)
+
+running 28 tests
+test on_an_upright_face_is_refused ... ok
+test labels_of_the_author ... ok
+test relations_name_what_a_block_is_placed_by ... ok
+test a_name_that_is_no_face ... ok
+test height_on_a_face_is_given_once ... ok
+test a_span_that_misses ... ok
+test a_guest_and_its_host_under_different_mirrors ... ok
+test a_shape_is_read_in_the_own_frame ... ok
+test a_sill_is_measured_from_the_host ... ok
+test against_keeps_the_elevation_of_on ... ok
+test a_block_for_its_face ... ok
+test a_bay_of_a_glazing_run ... ok
+test on_a_sloped_face ... ok
+test from_one_elevation_to_another ... ok
+test along_a_path ... ok
+test on_the_top_face_is_on_the_block ... ok
+test against_with_a_side ... ok
+test points_of_an_outline ... ok
+test along_a_wing ... ok
+test faces_by_name ... ok
+test against_a_box ... ok
+test a_path_with_a_datum ... ok
+test paths_of_the_world_in_a_mirror ... ok
+test compass_words_on_an_open_path ... ok
+test against_each_side_of_a_ring ... ok
+test from_and_to_faces ... ok
+test in_a_face ... ok
+test against_a_face_at_every_kind_of_position ... ok
+
+test result: ok. 28 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+
+     Running tests/engine_solids.rs (target/debug/build/orbit-core/5d2873d38650780b/out/engine_solids-5d2873d38650780b)
+
+running 12 tests
+test what_a_solid_refuses ... ok
+test extruded_forward ... ok
+test a_profile_stands_on_its_zero ... ok
+test extruded_across ... ok
+test a_solid_stands_on_its_zero ... ok
+test a_bolster_hangs ... ok
+test what_an_extrusion_refuses ... ok
+test an_extrusion_leans ... ok
+test shapes ... ok
+test extruded_upward ... ok
+test a_mass_in_plan ... ok
+test mirrored_solids ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/engine_tops.rs (target/debug/build/orbit-core/30a14acc3fa5ae99/out/engine_tops-30a14acc3fa5ae99)
+
+running 20 tests
+test a_large_house ... ignored, a measurement
+test a_height_that_is_given_twice_or_upside_down ... ok
+test nine_feet ... ok
+test a_top_from_defaults_is_stated ... ok
+test a_declared_cover ... ok
+test a_roof_on_a_list ... ok
+test storeys_of_guests_and_floors ... ok
+test a_top_that_is_not_level ... ok
+test a_door_starts_at_the_floor ... ok
+test a_wing_beside_a_taller_house ... ok
+test under_a_slope ... ok
+test segments_resolve_one_by_one ... ok
+test a_partial_cover ... ok
+test covers_that_rest_on_the_block ... ok
+test an_automatic_floor ... ok
+test an_extrusion_with_an_automatic_top ... ok
+test a_wall_stops_at_the_next_level ... ok
+test the_opt_out ... ok
+test a_column_carries_what_is_over_it ... ok
+test two_rings_with_no_tops ... ok
+
+test result: ok. 19 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+     Running tests/kernel_budget.rs (target/debug/build/orbit-core/390bdc9f5020f829/out/kernel_budget-390bdc9f5020f829)
+
+running 6 tests
+test budget_a_vertex_moved_by_welding ... ok
+test budget_a_welded_vertex_from_the_line_of_its_edge ... ok
+test budget_two_welded_bodies_in_exact_contact ... ok
+test budget_a_welded_vertex_from_a_coplanar_face_of_a_neighbour ... ok
+test budget_the_skins_of_two_bodies_in_contact ... ok
+test budget_an_adopted_vertex_in_a_full_cluster_passes_g1 ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/kernel_cell.rs (target/debug/build/orbit-core/d2df2b07dcd40dc0/out/kernel_cell-d2df2b07dcd40dc0)
+
+running 16 tests
+test split_by_a_plane_that_is_none_changes_nothing ... ok
+test volumes_and_centroids_are_exact_on_the_lattice ... ok
+test k1_refuses_what_is_no_polytope ... ok
+test a_cell_is_a_sliver_below_the_smallest_feature ... ok
+test split_shares_the_cut_plane_and_inherits_the_parent_and_the_tag ... ok
+test between_two_slopes ... ok
+test from_planes_gives_a_box ... ok
+test split_through_faces_edges_and_vertices ... ok
+test split_within_the_tolerance_of_a_vertex_an_edge_and_a_face ... ok
+test from_planes_removes_redundant_planes_and_keeps_the_numbers_of_the_rest ... ok
+test from_planes_of_nothing_is_none ... ok
+test from_planes_gives_a_tetrahedron_and_a_wedge ... ok
+test an_unbounded_region_is_told_from_a_bounded_one ... ok
+test cells_that_meet_at_a_vertex_agree_on_it ... ok
+test a_low_slope_meets_an_edge_in_one_point_whatever_the_order ... ok
+test from_planes_does_not_depend_on_the_order ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+     Running tests/kernel_check.rs (target/debug/build/orbit-core/a2a192e8b6ff0672/out/kernel_check-a2a192e8b6ff0672)
+
+running 4 tests
+test k3_finds_an_edge_without_its_reverse ... ok
+test a_small_box_on_a_large_one_shows_the_ring_around_it ... ok
+test the_boundary_of_one_box_and_of_two ... ok
+test k4_finds_every_way_in_which_a_skin_is_not_the_boundary ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/kernel_contact.rs (target/debug/build/orbit-core/b47e48db7b1cb185/out/kernel_contact-b47e48db7b1cb185)
+
+running 13 tests
+test separate_at_the_ends_of_the_world ... ok
+test k2_finds_the_pair_that_overlaps ... ok
+test budget_a_ball_fits_in_the_thinnest_cell ... ok
+test contact_of_a_rafter_foot_and_of_turned_squares ... ok
+test separate_by_an_edge_of_each ... ok
+test budget_the_undecided_band ... ok
+test the_witness_ball_is_the_largest_there_is ... ok
+test contact_of_faces ... ok
+test separate_boxes ... ok
+test a_shallow_tip_is_undecided_and_not_missed ... ok
+test budget_exact_contact_shows_less_than_half_of_tol ... ok
+test budget_a_plane_adopts_a_vertex_at_t_on ... ok
+test budget_vertices_stay_on_their_planes_through_3000_cuts ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.76s
+
+     Running tests/kernel_offset.rs (target/debug/build/orbit-core/064d598518bd183a/out/kernel_offset-064d598518bd183a)
+
+running 10 tests
+test inset_and_outset_of_a_closed_path ... ok
+test an_open_path_moves_to_the_left_of_travel_and_its_ends_stay_square ... ok
+test a_mitre_lies_on_both_moved_edges ... ok
+test the_faces_of_a_wall_are_two_offsets_of_its_path ... ok
+test a_labelled_point_on_a_straight_side_moves_square_to_it ... ok
+test a_closed_path_drawn_clockwise_is_inset_just_the_same ... ok
+test an_offset_of_what_is_no_path_or_leaves_the_world_is_refused ... ok
+test an_offset_that_leaves_nothing_simple_is_refused ... ok
+test labels_flags_and_holes_come_along ... ok
+test a_convex_path_is_inset_by_steiners_formula ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/kernel_path.rs (target/debug/build/orbit-core/1b8f46663ab74b53/out/kernel_path-1b8f46663ab74b53)
+
+running 11 tests
+test normalise_leaves_a_normal_path_alone ... ok
+test normalise_removes_repeated_points ... ok
+test normalise_winds_the_contour_left_and_the_holes_right ... ok
+test normalise_names_the_hole_of_an_offending_vertex ... ok
+test normalise_merges_collinear_edges_of_one_label_only ... ok
+test normalise_names_the_offending_vertex ... ok
+test normalise_makes_one_edge_of_a_run_of_points ... ok
+test from_path_covers_the_region_with_convex_pieces ... ok
+test normalise_keeps_a_finely_sampled_curve ... ok
+test normalise_stays_within_t_on_of_every_point ... ok
+test a_region_is_tiled_by_its_pieces ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests/kernel_props.rs (target/debug/build/orbit-core/eb360843441524d0/out/kernel_props-eb360843441524d0)
+
+running 6 tests
+test the_halves_of_a_cut_are_in_contact ... ok
+test a_cell_is_the_cell_of_its_planes ... ok
+test nearly_aligned_solids_are_cut_soundly ... ok
+test a_subtraction_leaves_nothing_inside ... ok
+test clipping_does_not_depend_on_the_order_of_the_planes ... ok
+test volumes_add_up ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.54s
+
+     Running tests/kernel_region.rs (target/debug/build/orbit-core/4ca7c5f8a43ff51d/out/kernel_region-4ca7c5f8a43ff51d)
+
+running 12 tests
+test contains_by_the_tolerant_test ... ok
+test the_operations_on_nothing ... ok
+test outline_does_not_show_the_pieces ... ok
+test a_strip_thinner_than_a_feature_goes_to_what_is_beside_it ... ok
+test parts_that_touch_at_a_corner_have_an_outline_each ... ok
+test components_and_their_convexity ... ok
+test outline_of_a_region_with_a_hole_and_an_island_in_it ... ok
+test clip_keeps_the_left_of_a_line ... ok
+test the_operations_on_two_squares ... ok
+test the_pieces_of_a_roof_are_the_largest_rectangles_of_its_outline ... ok
+test components_add_up ... ok
+test areas_add_up ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s
+
+     Running tests/kernel_skin.rs (target/debug/build/orbit-core/cf3fe27a4297b3c3/out/kernel_skin-cf3fe27a4297b3c3)
+
+running 12 tests
+test cut_reads_in_the_frame_of_the_plane ... ok
+test pieces_carry_the_material_and_the_finish ... ok
+test faces_in_a_chain_of_planes_are_refused ... ok
+test the_skin_of_a_box ... ok
+test cells_that_touch_along_an_edge_or_at_a_corner ... ok
+test cut_is_half_open ... ok
+test the_skin_of_a_wall_with_a_window ... ok
+test cells_that_share_a_face_have_one_skin ... ok
+test an_edge_takes_the_vertices_of_its_neighbours ... ok
+test a_skin_does_not_depend_on_the_order_of_the_cells ... ok
+test cut_gives_contours_and_holes_that_agree_with_the_section ... ok
+test facets_of_one_surface_are_smooth ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/kernel_skin_props.rs (target/debug/build/orbit-core/acbcc0e9160c2983/out/kernel_skin_props-acbcc0e9160c2983)
+
+running 5 tests
+test a_body_with_aligned_holes_has_a_skin ... ok
+test a_body_cut_at_odd_angles_has_a_skin ... ok
+test a_body_with_nearly_aligned_holes_has_a_skin ... ok
+test slivers_go_to_their_own_shell_cell ... ok
+test the_order_of_the_claims_does_not_matter ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.34s
+
+     Running tests/kernel_sliver.rs (target/debug/build/orbit-core/fb279921ee713d91/out/kernel_sliver-fb279921ee713d91)
+
+running 11 tests
+test near_aligned_from_t_on_to_the_smallest_feature ... ok
+test a_body_without_slivers_comes_back_as_it_was ... ok
+test two_slivers_that_make_a_cell_are_kept ... ok
+test sliver_5_3_another_shell_cell_takes_nothing ... ok
+test sliver_5_3_a_real_feature_too_thin_to_keep_is_dropped ... ok
+test sliver_5_3_the_inside_corner_of_an_l_shaped_slab ... ok
+test sliver_5_3_under_an_oblique_roof_cell ... ok
+test a_shape_has_no_slivers_and_tells_what_it_dropped ... ok
+test a_neighbour_that_ends_just_beyond_the_strip_leaves_no_strip_of_its_own ... ok
+test sliver_5_3_a_strip_beside_the_jamb_of_a_door_and_a_window ... ok
+test strips_cut_across_many_neighbours_all_go ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests/kernel_sliver_order.rs (target/debug/build/orbit-core/f023caa1eb921433/out/kernel_sliver_order-f023caa1eb921433)
+
+running 4 tests
+test sliver_5_3_a_rod_where_two_steps_meet_is_absorbed ... ok
+test a_real_rod_is_dropped_in_every_order ... ok
+test what_is_dropped_is_too_thin_for_any_cell ... ok
+test no_order_of_nearly_aligned_claims_drops_anything ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.08s
+
+     Running tests/kernel_solid.rs (target/debug/build/orbit-core/a178d9547f6bec8e/out/kernel_solid-a178d9547f6bec8e)
+
+running 23 tests
+test prism_refuses_what_has_no_region ... ok
+test prism_pieces_share_their_corners ... ok
+test prism_numbers_its_faces_by_the_edges_of_the_path ... ok
+test prism_out_of_the_world_names_the_vertex_of_the_path ... ok
+test a_frame_that_is_not_orthonormal_is_refused ... ok
+test section_reads_in_the_frame_of_the_plane ... ok
+test prism_does_not_make_thin_pieces_of_a_slight_bend ... ok
+test measures_of_a_solid ... ok
+test from_shape_refuses_thin_and_empty_shapes ... ok
+test prism_keeps_a_labelled_point_on_a_straight_side ... ok
+test a_cut_by_no_plane_is_refused ... ok
+test a_hole_through_a_shell_keeps_its_parents ... ok
+test from_shape_marks_round_faces_as_one_smooth_group_each ... ok
+test a_mitre_leaves_no_gap ... ok
+test prism_of_convex_and_other_outlines ... ok
+test clip_keeps_the_inside_of_a_region ... ok
+test section_is_half_open ... ok
+test subtract_region_peels ... ok
+test union_counts_what_both_hold_once ... ok
+test every_operation_is_a_function_of_its_input ... ok
+test subtract_and_intersect_of_solids_of_several_cells ... ok
+test a_shape_nested_too_deep_is_refused ... ok
+test from_shape_builds_every_constructor ... ok
+
+test result: ok. 23 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/kernel_worked.rs (target/debug/build/orbit-core/e9ad55c5ac694d25/out/kernel_worked-e9ad55c5ac694d25)
+
+running 1 test
+test an_l_shaped_slab_with_a_through_hole_and_a_notch ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/lang_bare.rs (target/debug/build/orbit-core/643b9e7af6e66c20/out/lang_bare-643b9e7af6e66c20)
+
+running 21 tests
+test the_nil_id_stands_for_a_statement_that_does_not_parse ... ok
+test of_a_field_given_twice_the_first_counts ... ok
+test a_record_that_is_written_with_its_id_keeps_it ... ok
+test a_reference_in_an_unnamed_block_is_content_by_id ... ok
+test bare_is_bare_with_the_built_in_kinds ... ok
+test names_and_statements_stand_where_the_map_says ... ok
+test the_field_of_a_parameter_has_the_key_of_the_document ... ok
+test the_header_says_which_document_it_is ... ok
+test the_spacing_of_a_field_and_the_order_of_fields_are_not_content ... ok
+test records_have_their_parents_and_order ... ok
+test a_name_declared_twice_leaves_two_ids ... ok
+test the_arms_of_an_if_and_unnamed_groups_too ... ok
+test every_word_that_names_a_record_is_a_reference ... ok
+test a_named_record_keeps_its_id_whatever_it_says_and_wherever_it_stands ... ok
+test a_loop_is_known_by_its_place_and_not_by_its_range_or_variable ... ok
+test an_unnamed_block_is_known_by_what_it_says ... ok
+test every_record_of_the_models_has_its_own_id ... ok
+test the_text_of_a_reference_is_the_name_of_its_record ... ok
+test ids_are_a_function_of_the_text_and_the_name_of_the_file ... ok
+test any_text_gives_a_document ... ok
+test a_new_statement_changes_no_other_id ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests/lang_check.rs (target/debug/build/orbit-core/a75be1e2f7c2e934/out/lang_check-a75be1e2f7c2e934)
+
+running 36 tests
+test row_hash_comment ... ok
+test a_builtin_kind_named_by_a_definition ... ok
+test a_definition_that_is_deleted ... ok
+test row_names_in_a_definition ... ok
+test row_front_of_a_rectangle ... ok
+test a_parameter_that_was_deleted_is_kept_and_reported ... ok
+test row_width_without_a_unit ... ok
+test definitions_that_contain_themselves ... ok
+test row_through_none ... ok
+test functions_that_call_themselves ... ok
+test a_field_that_cannot_be_read ... ok
+test a_parameter_the_kind_does_not_have ... ok
+test row_facing_an_angle ... ok
+test row_door_in_a_wall_of_three_segments ... ok
+test row_height_of_an_elevation ... ok
+test diagnostics_come_in_the_order_of_the_text ... ok
+test a_misspelt_kind_with_children_keeps_them ... ok
+test row_statement_in_the_body_of_a_wall ... ok
+test one_record_at_a_time_finds_what_the_whole_check_does ... ok
+test a_kind_that_is_like_none ... ok
+test the_host_and_the_class_of_a_definition ... ok
+test a_parameter_of_a_definition_is_named_by_its_id ... ok
+test relations_a_kind_does_not_take ... ok
+test a_misspelt_definition_is_found_too ... ok
+test the_fields_of_an_unknown_kind_are_not_judged ... ok
+test row_loop_over_a_length ... ok
+test row_equals_sign_in_a_body ... ok
+test row_quotient_for_a_pitch ... ok
+test row_bare_name_of_an_own_parameter ... ok
+test row_height_given_twice ... ok
+test row_quoted_word ... ok
+test row_window_on_a_wall ... ok
+test the_nesting_fix_takes_its_word_from_the_catalogue ... ok
+test row_misspelt_kind ... ok
+test two_fields_for_one_quantity ... ok
+test the_definitions_of_9_4_have_no_mistake ... ok
+
+test result: ok. 36 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/lang_examples.rs (target/debug/build/orbit-core/5d6539cc3eb1d569/out/lang_examples-5d6539cc3eb1d569)
+
+running 8 tests
+test model_a_starter_parses ... ok
+test the_models_are_the_sources_the_spec_prints ... ok
+test model_b_tudor_parses ... ok
+test model_c_fallingwater_parses ... ok
+test every_statement_quoted_in_the_prose_parses ... ok
+test the_models_have_the_trees_their_sources_say ... ok
+test every_field_quoted_in_the_prose_parses ... ok
+test every_fenced_example_of_the_spec_parses ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/lang_expr.rs (target/debug/build/orbit-core/42111161cff80871/out/lang_expr-42111161cff80871)
+
+running 22 tests
+test an_expression_may_run_over_lines_when_it_is_not_in_a_file ... ok
+test invalid_text_comes_back_as_it_was ... ok
+test primary_words ... ok
+test every_node_has_its_token_range ... ok
+test primary_literals ... ok
+test postfix_on_a_computed_value ... ok
+test levels_bind_as_the_grammar_nests_them ... ok
+test unary_minus_binds_to_one_postfix ... ok
+test a_comma_before_a_closing_bracket_is_read_past ... ok
+test an_assignment_in_brackets_is_read_as_a_comparison_or_a_label ... ok
+test postfix_on_record_ids ... ok
+test a_diagnostic_points_at_the_tokens_of_the_nil_record ... ok
+test operators_need_both_sides_and_comparisons_do_not_chain ... ok
+test primary_conditions ... ok
+test primary_parentheses_and_tuples ... ok
+test primary_lists_and_comprehensions ... ok
+test primary_records ... ok
+test postfix_members_indices_and_calls ... ok
+test depth_and_length_are_limited ... ok
+test any_tokens_give_a_tree_or_an_error ... ok
+test a_written_tree_reads_back ... ok
+test the_text_of_a_tree_reads_back ... ok
+
+test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests/lang_grammar.rs (target/debug/build/orbit-core/a16a8b31690a1d46/out/lang_grammar-a16a8b31690a1d46)
+
+running 20 tests
+test file ... ok
+test block_with_record_ids ... ok
+test clause_from_to_is_one_clause ... ok
+test require_has_a_condition_and_a_message ... ok
+test defaults_has_a_kind_and_a_body ... ok
+test clause_through_takes_several_values ... ok
+test body_of_a_block_holds_no_statements ... ok
+test item_takes_every_kind_of_statement ... ok
+test clause_on_the_next_line_continues_the_statement ... ok
+test body_separates_its_fields_by_commas_or_lines ... ok
+test if_has_an_else_or_a_chain ... ok
+test param_has_a_type_a_default_and_a_body ... ok
+test block_has_a_kind_a_name_clauses_and_a_body ... ok
+test define_has_a_host_a_class_and_a_body ... ok
+test let_names_a_value_or_a_function ... ok
+test field_may_have_any_name ... ok
+test for_runs_over_a_range_or_a_list ... ok
+test section_of_every_word_in_a_define ... ok
+test types_of_every_form ... ok
+test clause_of_every_relation_word ... ok
+
+test result: ok. 20 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/lang_lexer.rs (target/debug/build/orbit-core/697d87fcd6f70f55/out/lang_lexer-697d87fcd6f70f55)
+
+running 25 tests
+test a_fraction_is_a_length_only_with_its_unit ... ok
+test a_ratio_has_no_spaces_and_a_range_is_not_a_decimal ... ok
+test a_hyphen_between_feet_and_inches_belongs_to_the_literal_and_with_spaces_it_subtracts ... ok
+test a_quote_mark_after_a_digit_is_never_a_string ... ok
+test a_literal_that_does_not_fit_is_an_error ... ok
+test a_mixed_number_is_a_proper_one_of_inches ... ok
+test a_space_before_the_unit_is_e_unit_space_and_the_length_is_still_read ... ok
+test colours_have_six_or_eight_digits ... ok
+test identifiers_and_punctuation ... ok
+test in_after_a_number_is_a_clause_when_a_value_follows ... ok
+test a_comment_with_another_sign_is_e_comment_and_is_kept ... ok
+test feet_and_inches_on_two_lines_or_behind_a_comma_are_two_lengths ... ok
+test comments_keep_their_text_place_and_blank_lines ... ok
+test lengths_in_every_spelling ... ok
+test marks_and_letters_do_not_mix_in_one_length ... ok
+test a_record_id_has_exactly_26_characters_of_crockford_base_32 ... ok
+test numbers_angles_percentages_and_ratios ... ok
+test one_length_is_one_rational_however_it_is_spelled ... ok
+test operators_of_other_languages_are_corrected ... ok
+test tokens_know_their_line_blank_lines_and_indentation ... ok
+test strings_have_two_escapes_and_end_on_their_line ... ok
+test units_written_out_and_unknown_units ... ok
+test decimals_are_exact ... ok
+test spellings_agree ... ok
+test any_text_is_covered ... ok
+
+test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/lang_matrix.rs (target/debug/build/orbit-core/5bb32716a3007a20/out/lang_matrix-5bb32716a3007a20)
+
+running 10 tests
+test the_arguments_of_min_have_no_labels ... ok
+test a_tree_that_is_no_expression_is_reported ... ok
+test a_word_hides_a_variable_too ... ok
+test every_operator_between_every_two_types ... ok
+test every_comparison_between_every_two_types ... ok
+test a_comparison_does_not_depend_on_the_order ... ok
+test an_expression_fits_its_own_type ... ok
+test every_word_of_every_enum_is_a_word_and_none_in_quotes ... ok
+test the_order_of_statements_changes_nothing ... ok
+test every_parameter_takes_the_values_of_its_type_and_no_others ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.37s
+
+     Running tests/lang_printer.rs (target/debug/build/orbit-core/4b88d590c3ae489d/out/lang_printer-4b88d590c3ae489d)
+
+running 29 tests
+test an_empty_document_prints ... ok
+test a_comment_behind_a_statement_goes_above_it ... ok
+test the_header_has_the_id_of_the_document ... ok
+test an_empty_line_stands_round_what_takes_several ... ok
+test several_else_records_are_one_arm ... ok
+test comments_stay_with_their_statements ... ok
+test a_reference_to_what_is_deleted_is_its_id ... ok
+test a_reference_that_nothing_spells_is_an_id_with_a_warning ... ok
+test an_unnamed_block_that_is_referred_to_gets_a_name ... ok
+test the_arms_of_an_if_have_comments ... ok
+test a_comment_at_the_end_is_kept ... ok
+test a_reserved_name_is_not_written ... ok
+test print_and_print_mapped_agree ... ok
+test literal_spellings_are_kept ... ok
+test a_shadowed_block_of_a_group_is_written_with_its_path ... ok
+test text_that_cannot_be_read_is_kept ... ok
+test a_list_after_through_has_no_brackets ... ok
+test a_clause_that_would_change_the_one_before_it_is_a_field ... ok
+test a_condition_that_would_take_the_body_is_wrapped ... ok
+test a_body_that_is_too_long_for_a_line_is_broken ... ok
+test a_stored_use_of_a_built_in_is_not_captured ... ok
+test a_note_of_any_text_is_a_comment ... ok
+test canonical_statements ... ok
+test the_models_have_no_mistake ... ok
+test every_comment_of_the_models_is_kept ... ok
+test the_models_print_and_read_back ... ok
+test a_generated_document_proves_itself ... ok
+test printing_what_was_read_is_a_fixed_point ... ok
+test every_fix_can_be_applied ... ok
+
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.14s
+
+     Running tests/lang_recovery.rs (target/debug/build/orbit-core/7839755c00bf1d58/out/lang_recovery-7839755c00bf1d58)
+
+running 21 tests
+test a_value_that_does_not_parse_is_kept_in_its_field ... ok
+test a_field_given_twice_is_e_param_both ... ok
+test two_mistakes_give_two_errors_in_source_order ... ok
+test a_bracket_that_is_never_closed_ends_with_its_line ... ok
+test a_statement_that_does_not_parse_is_kept_as_it_is_written ... ok
+test e_parse_field ... ok
+test a_brace_that_is_never_closed_is_found_by_the_indentation ... ok
+test a_brace_that_is_missing_is_put_where_it_belongs ... ok
+test e_comment ... ok
+test e_nest_moves_the_statement_out ... ok
+test e_unit_space ... ok
+test e_parse_field_for_a_missing_colon ... ok
+test values_written_as_in_other_languages ... ok
+test every_mistake_has_its_place_and_its_words ... ok
+test one_mistake_gives_one_error_and_its_neighbours_are_read ... ok
+test nesting_is_limited ... ok
+test any_text_parses ... ok
+test a_model_with_one_token_too_many_has_one_error ... ok
+test a_model_without_one_of_its_tokens_has_at_most_one_error ... ok
+test a_model_without_one_of_its_characters_has_at_most_one_error ... ok
+test a_file_of_mistakes_is_read_to_its_end ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.75s
+
+     Running tests/lang_resolve.rs (target/debug/build/orbit-core/7b181f98a5919f32/out/lang_resolve-7b181f98a5919f32)
+
+running 61 tests
+test rule_1_declarations_are_visible_whatever_their_order ... ok
+test rule_1_inside_its_iteration_a_block_is_one ... ok
+test rule_2_a_name_in_scope_is_meant_even_if_it_is_a_parameter ... ok
+test rule_1_inner_scope_comes_first ... ok
+test rule_1_the_fields_of_a_group_are_read_outside_it ... ok
+test rule_2_a_hosted_block_in_a_definition_has_its_own_host ... ok
+test rule_1_a_loop_variable_names_the_loop ... ok
+test rule_1_the_condition_and_the_range_are_outside_their_scope ... ok
+test rule_1_a_member_of_a_group ... ok
+test a_stored_built_in_call_is_not_captured ... ok
+test names_bound_in_an_expression_are_local ... ok
+test rule_2_host_goes_outward_through_the_parents ... ok
+test rule_1_a_group_shows_its_blocks_and_not_its_lets ... ok
+test each_missing_target_is_told_once_with_the_change_that_deleted_it ... ok
+test materials_are_constants_that_a_block_of_the_name_replaces ... ok
+test a_dangling_reference_names_its_target_and_brings_it_back ... ok
+test rule_2_host_without_a_host ... ok
+test rule_1_file_scope_holds_lets_params_blocks_groups_and_definitions ... ok
+test rule_2_params_of_a_definition_are_lexical_and_read_resolved ... ok
+test rule_1_a_member_of_a_definition ... ok
+test rule_1_sibling_loops_and_arms_have_their_own_names ... ok
+test rule_2_self_outside_a_block_is_unknown ... ok
+test rule_1_a_block_in_a_loop_or_an_arm_belongs_to_the_body ... ok
+test rule_1_outside_its_loop_a_block_is_a_list ... ok
+test rule_2_parent_reads_the_group_or_the_instance ... ok
+test rule_4_a_section_takes_part_in_the_names ... ok
+test rule_3_a_name_that_is_no_word_is_looked_up ... ok
+test rule_2_a_bare_name_is_never_the_blocks_own_parameter ... ok
+test rule_5_a_function_is_called_by_id ... ok
+test rule_5_a_function_of_the_file_comes_before_a_built_in_one ... ok
+test rule_4_a_definition_may_not_take_a_standard_name ... ok
+test rule_4_a_face_that_the_outline_does_not_have ... ok
+test rule_3_words_of_an_enum_a_direction_and_an_or_type ... ok
+test rule_1_a_scope_is_closed_to_what_stands_outside ... ok
+test rule_4_a_block_may_not_take_a_contract_parameter ... ok
+test rule_6_a_block_beside_a_param_of_a_definition ... ok
+test rule_6_a_block_in_both_arms_is_declared_twice ... ok
+test rule_3_a_word_shadows_a_declaration_with_a_warning ... ok
+test rule_6_a_reserved_name_that_arrived_by_sync ... ok
+test rule_1_too_few_indices_list_the_loops ... ok
+test rule_4_a_misspelt_member_has_a_fix ... ok
+test rule_6_a_second_declaration ... ok
+test rule_6_a_missing_name_heals_when_its_target_arrives ... ok
+test rule_5_position_words_are_not_captured ... ok
+test rule_3_a_label_is_always_a_label ... ok
+test rule_2_self_reads_own_values ... ok
+test rule_3_both_arms_of_an_if_are_read_with_the_type_of_the_whole ... ok
+test kinds_and_classes_in_selectors ... ok
+test rule_5_view_exists_only_in_a_symbol ... ok
+test rule_5_call_syntax_never_means_a_block ... ok
+test rule_1_indices_address_the_innermost_loops ... ok
+test rule_5_positions_as_arguments_defaults_and_lets ... ok
+test rule_2_host_reads_the_face_and_then_the_block ... ok
+test rule_6_an_unknown_name_has_the_nearest_as_fixes ... ok
+test rule_5_declarations_that_take_a_built_in_name ... ok
+test rule_4_values_anchors_and_children ... ok
+test rule_4_faces_by_label_part_index_and_compass ... ok
+test rule_4_labels_follow_the_path_through_lets_and_blocks ... ok
+test rule_3_the_operand_across_an_equality_is_read_as_the_enum ... ok
+test rule_5_an_unknown_function_names_the_nearest ... ok
+test resolving_what_is_resolved_changes_nothing ... ok
+
+test result: ok. 61 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/lang_stored.rs (target/debug/build/orbit-core/12b03e9baa5e3be7/out/lang_stored-12b03e9baa5e3be7)
+
+running 23 tests
+test feet_and_a_fraction_read_back ... ok
+test a_mended_value_keeps_the_parentheses_of_its_author ... ok
+test a_member_of_an_instance_keeps_its_instance ... ok
+test resolve_gives_the_tree_of_the_stored_form ... ok
+test a_rename_finds_every_word_of_a_path ... ok
+test a_message_has_the_article_of_its_kind ... ok
+test the_fix_of_an_angle_for_a_direction_needs_the_other_clause ... ok
+test a_column_behind_letters_outside_ascii ... ok
+test a_missing_comma_in_a_record_is_a_token_of_the_stored_form ... ok
+test the_arguments_of_a_function_are_names_and_commas ... ok
+test the_longer_form_is_read_and_printed_alike ... ok
+test a_container_is_identified_by_its_ordinal_with_or_without_a_body ... ok
+test in_on_the_next_line ... ok
+test a_block_of_a_group_in_a_loop_needs_an_index_of_the_group ... ok
+test a_fix_sets_the_stored_form ... ok
+test the_tokens_behind_a_path_stay_where_they_are ... ok
+test a_mended_mistake_moves_nothing_behind_it ... ok
+test behind_an_index_the_steps_stay ... ok
+test unreadable_text_of_several_lines_comes_back ... ok
+test a_path_through_groups_is_the_id_of_what_it_means ... ok
+test any_unreadable_text_comes_back ... ok
+test the_tokens_of_a_damaged_value_are_those_of_its_stored_form ... ok
+test the_maps_of_damaged_models_fit ... ok
+
+test result: ok. 23 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.56s
+
+     Running tests/lang_text.rs (target/debug/build/orbit-core/bcb1b670d56705eb/out/lang_text-bcb1b670d56705eb)
+
+running 8 tests
+test ids_are_26_letters_of_crockford ... ok
+test a_length_that_its_unit_cannot_write_in_decimals_is_a_fraction ... ok
+test a_length_keeps_its_spelling ... ok
+test trees_have_the_parentheses_they_need_and_no_more ... ok
+test canonical_spacing ... ok
+test an_id_reads_back ... ok
+test a_length_reads_back ... ok
+test angles_and_percentages_read_back ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/lang_tree.rs (target/debug/build/orbit-core/a6f2d2bbf8594122/out/lang_tree-a6f2d2bbf8594122)
+
+running 16 tests
+test records_are_numbered_in_source_order ... ok
+test locate_gives_tokens_a_field_or_a_statement ... ok
+test a_statement_has_its_comments ... ok
+test comments_round_an_else ... ok
+test a_blank_line_detaches_a_comment ... ok
+test the_header_is_no_statements_comment ... ok
+test comments_inside_a_statement ... ok
+test comments_above_and_behind_a_statement ... ok
+test columns_count_characters ... ok
+test rekey_puts_in_the_file_and_the_ids ... ok
+test comments_in_a_body ... ok
+test blank_lines_between_entries_are_counted ... ok
+test every_field_has_its_span_and_its_tokens ... ok
+test no_comment_of_a_model_is_lost ... ok
+test the_maps_of_the_models_fit_their_text ... ok
+test comments_survive_wherever_they_stand ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/lang_typecheck.rs (target/debug/build/orbit-core/04847158f432aae4/out/lang_typecheck-04847158f432aae4)
+
+running 28 tests
+test a_zero_needs_no_unit ... ok
+test a_tree_that_was_built_and_not_read_has_no_token_places ... ok
+test an_angle_where_a_direction_is_wanted ... ok
+test edges_take_the_parameters_of_the_kind ... ok
+test a_mistake_in_a_function_is_told_at_the_call ... ok
+test materials_by_role ... ok
+test every_statement_is_checked_wherever_it_stands ... ok
+test a_length_exponent_other_than_0_1_and_2_is_an_error ... ok
+test statements_have_their_types ... ok
+test a_length_divided_by_a_number_is_a_length ... ok
+test conditions ... ok
+test operands_that_do_not_go_together ... ok
+test a_quotient_where_a_slope_is_wanted ... ok
+test an_elevation_where_a_height_is_a_length ... ok
+test units_of_the_document_choose_the_fix ... ok
+test literals ... ok
+test products_and_quotients ... ok
+test arguments_that_do_not_fit ... ok
+test a_block_with_several_faces ... ok
+test comparisons ... ok
+test sums ... ok
+test what_a_type_takes ... ok
+test an_unknown_type_is_the_expected_one_or_the_empty_tuple ... ok
+test what_a_type_does_not_take ... ok
+test every_function_has_its_type ... ok
+test params_with_every_part_of_their_body ... ok
+test deep_and_long_expressions_do_not_exhaust_the_stack ... ok
+test what_doubles_at_each_step_does_not_double_the_work ... ok
+
+test result: ok. 28 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/roof_assembly.rs (target/debug/build/orbit-core/b13d730391bfaa59/out/roof_assembly-b13d730391bfaa59)
+
+running 17 tests
+test roof_model::roof_util::the_oracles_measure_what_they_say ... ok
+test a_part_alone_has_no_seams ... ok
+test of_equal_heights_the_earlier_part_has_the_surface ... ok
+test an_outline_joins_what_is_one_wall ... ok
+test roof_6_5_a_corner_piece_at_an_open_edge_stays_on_the_eaves ... ok
+test roof_6_9_the_outline_goes_round_a_courtyard ... ok
+test an_outline_with_many_inside_corners_is_quick_enough ... ok
+test roof_6_8_random_skylights_against_their_corners ... ok
+test roof_6_7_random_dormers_fit_or_say_why ... ok
+test roof_6_5_the_cliff_check_against_points ... ok
+test roof_6_5_a_step_within_the_shell_is_a_note ... ok
+test a_vertex_in_the_middle_of_a_wall_does_not_cost_a_face ... ok
+test roof_6_9_outputs_of_one_part ... ok
+test a_part_that_reaches_a_corner_of_another_has_disjoint_tiles ... ok
+test roof_6_5_the_recipe_of_stage_3_on_points ... ok
+test roof_6_4_random_wings_die_into_the_main_roof ... ok
+test roof_6_5_random_hips_have_no_seams ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.37s
+
+     Running tests/roof_cases.rs (target/debug/build/orbit-core/ffb235ec472bc078/out/roof_cases-ffb235ec472bc078)
+
+running 18 tests
+test roof_util::the_oracles_measure_what_they_say ... ok
+test roof_6_11_case_04_gambrel ... ok
+test roof_6_11_case_03_shed ... ok
+test roof_6_11_case_10_unequal_corner ... ok
+test roof_6_11_case_02_hip ... ok
+test roof_6_11_case_03_shed_on_an_l_has_one_plane_over_both_arms ... ok
+test roof_6_11_case_14_saltbox ... ok
+test roof_6_11_case_01_gable ... ok
+test roof_6_11_case_16_remainder_off_a_gable_end ... ok
+test roof_6_11_case_07_l_gable_decomposes_into_a_main_part_and_a_wing ... ok
+test roof_6_11_case_16_wing_wider_than_its_host ... ok
+test roof_6_11_case_16_gable_on_a_non_rectilinear_l ... ok
+test roof_6_11_case_16_gable_on_a_plus ... ok
+test roof_6_11_case_16_collinear_edges_that_disagree ... ok
+test roof_6_11_case_05_mansard_with_a_flat_deck ... ok
+test roof_6_11_case_17_concave_pentagon_hip ... ok
+test roof_6_11_case_06_l_hip_rotated_30_degrees ... ok
+test roof_6_11_case_06_l_hip ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/roof_dormer.rs (target/debug/build/orbit-core/733f6d33dec53e28/out/roof_dormer-733f6d33dec53e28)
+
+running 12 tests
+test roof_model::roof_util::the_oracles_measure_what_they_say ... ok
+test a_dormer_refuses_what_is_no_dormer ... ok
+test a_dormer_level_with_the_ridge_is_not_below_it ... ok
+test a_dormer_whose_attic_would_pass_over_the_ridge_is_refused ... ok
+test roof_6_11_case_11_model_b_dormer ... ok
+test roof_6_11_case_11_model_b_dormer_in_plan ... ok
+test the_room_claim_is_bounded_by_the_attic_polygon ... ok
+test a_dormer_on_a_turned_and_mirrored_roof ... ok
+test a_dormer_in_the_wing_of_a_house ... ok
+test a_dormer_stays_on_its_plane ... ok
+test what_shows_of_a_dormer_is_what_lies_above_the_host ... ok
+test roof_6_11_case_11_dormer_sweep ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/roof_joins.rs (target/debug/build/orbit-core/af4b15cfad5b0636/out/roof_joins-af4b15cfad5b0636)
+
+running 22 tests
+test roof_model::roof_util::the_oracles_measure_what_they_say ... ok
+test a_part_leaves_its_host_across_an_eave ... ok
+test roof_6_11_case_18_wing_with_a_higher_plate ... ok
+test an_outline_with_a_courtyard_is_refused ... ok
+test roof_6_11_case_08_faces_and_their_frames ... ok
+test a_joined_shed_has_to_be_less_steep_than_its_host ... ok
+test roof_6_11_case_08_the_eaves_arrive_at_two_heights ... ok
+test what_stands_beneath_is_listed_per_edge ... ok
+test roof_6_11_case_18_without_the_plate_rule_there_is_a_cliff ... ok
+test roof_6_11_case_08_the_top_valley_starts_outside_the_corner ... ok
+test roof_6_11_case_08_strips_and_edges ... ok
+test roof_6_11_case_16_a_wing_wider_than_its_host_with_joins ... ok
+test a_wing_with_four_walls_of_its_own_is_extended_too ... ok
+test roof_6_11_case_19_wing_with_a_lower_plate ... ok
+test explicit_parts_that_overlap_combine_without_an_extension ... ok
+test the_wing_of_a_wing_joins_the_roof_it_stands_on ... ok
+test roof_6_11_case_09_t_plan_with_level_ridges ... ok
+test roof_6_11_case_22_thinner_wing ... ok
+test roof_6_11_case_07_l_gable ... ok
+test roof_6_11_case_08_cross_gable ... ok
+test an_assembly_in_a_turned_or_mirrored_group_is_the_same_roof ... ok
+test roof_6_11_case_21_shallower_wing ... ok
+
+test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/roof_model.rs (target/debug/build/orbit-core/110312c34314ed6b/out/roof_model-110312c34314ed6b)
+
+running 1 test
+test roof_util::the_oracles_measure_what_they_say ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/roof_outlines.rs (target/debug/build/orbit-core/3c82d16839c5024d/out/roof_outlines-3c82d16839c5024d)
+
+running 4 tests
+test roof_util::the_oracles_measure_what_they_say ... ok
+test roof_6_3_outlines_that_once_failed ... ok
+test roof_6_5_random_outlines_drawn_by_hand ... ok
+test roof_6_3_a_wall_bent_by_any_amount_has_a_roof ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.86s
+
+     Running tests/roof_pieces.rs (target/debug/build/orbit-core/d0b61c79c6b6af48/out/roof_pieces-d0b61c79c6b6af48)
+
+running 17 tests
+test roof_5_3_an_outline_that_is_not_normalised_is_refused ... ok
+test roof_util::the_oracles_measure_what_they_say ... ok
+test roof_6_3_edges_on_different_lines_may_differ ... ok
+test roof_6_3_outline_edges_keep_their_labels_and_the_rest_is_open ... ok
+test roof_6_3_overrides_shape_a_wing_and_an_end ... ok
+test roof_6_3_a_kinked_wall_of_a_gable_has_one_pitch_and_one_plate ... ok
+test roof_6_3_edges_on_one_line_that_face_opposite_ways_do_not_conflict ... ok
+test roof_6_2_a_percentage_break_is_one_height_over_the_whole_assembly ... ok
+test roof_6_3_a_side_split_into_collinear_edges_is_one_side ... ok
+test roof_6_3_a_gable_takes_a_kinked_wall_for_one_eave ... ok
+test roof_6_3_a_gable_on_a_t_and_a_u_has_the_wings_a_builder_expects ... ok
+test roof_6_2_a_sliver_of_a_piece_does_not_lower_the_break_of_a_mansard ... ok
+test roof_6_3_ties_between_rectangles_go_by_position ... ok
+test roof_6_3_a_gable_refuses_what_is_not_a_main_part_with_wings ... ok
+test roof_6_3_pieces_of_rectilinear_outlines_are_the_maximal_rectangles ... ok
+test roof_6_3_more_than_eight_inside_corners_are_too_complex ... ok
+test roof_6_3_a_hip_over_a_rectilinear_outline_is_the_distance_in_the_maximum_norm ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/roof_props.rs (target/debug/build/orbit-core/9a77302c49307f44/out/roof_props-9a77302c49307f44)
+
+running 5 tests
+test roof_util::the_oracles_measure_what_they_say ... ok
+test roof_6_11_case_15_volume_of_random_hips_of_one_pitch ... ok
+test roof_6_11_case_15_surfaces_of_random_convex_parts ... ok
+test roof_6_3_pieces_of_random_rectilinear_outlines ... ok
+test roof_6_11_case_15_pieces_cover_random_simple_outlines ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.59s
+
+     Running tests/roof_shapes.rs (target/debug/build/orbit-core/a14dc7af4b34abfb/out/roof_shapes-a14dc7af4b34abfb)
+
+running 20 tests
+test roof_util::the_oracles_measure_what_they_say ... ok
+test roof_6_1_the_ring_at_a_reflex_corner_adds_nothing ... ok
+test roof_6_2_a_gable_over_a_convex_outline_that_is_no_rectangle ... ok
+test roof_6_2_a_break_given_as_a_length ... ok
+test roof_6_1_planes_and_heights_agree ... ok
+test roof_6_2_per_edge_overrides ... ok
+test roof_6_1_the_ring_of_a_rectangle ... ok
+test roof_6_2_values_no_roof_can_have_are_refused ... ok
+test roof_6_2_no_eave_is_refused ... ok
+test roof_6_1_the_corner_piece_of_an_obtuse_corner_with_very_unequal_overhangs ... ok
+test roof_6_2_high_edges_are_within_30_degrees_of_opposite ... ok
+test roof_6_1_each_edge_kind_has_its_plane_and_its_overhang ... ok
+test roof_6_2_the_low_edge_of_a_shed ... ok
+test roof_6_3_a_strip_beside_an_abutted_face_stops_in_its_plane ... ok
+test roof_6_2_the_ridge_runs_along_the_longer_side_and_along_x_on_a_square ... ok
+test roof_6_2_every_row_of_the_shape_table ... ok
+test roof_6_2_eaves_run_within_30_degrees_of_the_ridge ... ok
+test roof_6_1_the_default_overhang_is_less_on_a_steep_roof ... ok
+test roof_6_2_a_flat_roof_is_level_and_overhangs_on_all_sides ... ok
+test roof_4_2_a_mirrored_part_keeps_its_winding_and_its_heights ... ok
+
+test result: ok. 20 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/roof_skylight.rs (target/debug/build/orbit-core/d52b52d413d30a08/out/roof_skylight-d52b52d413d30a08)
+
+running 10 tests
+test roof_model::roof_util::the_oracles_measure_what_they_say ... ok
+test a_skylight_has_a_size ... ok
+test roof_6_11_case_12_across_a_hip ... ok
+test a_corner_a_few_millimetres_over_the_hip_is_over_it ... ok
+test roof_6_11_case_12_on_the_wall_head ... ok
+test roof_6_11_case_12_below_the_ridge ... ok
+test roof_6_11_case_12_beside_the_valley_of_model_b ... ok
+test the_extent_of_a_face ... ok
+test a_skylight_keeps_clear_of_a_dormer_and_the_edge ... ok
+test a_skylight_may_cross_from_piece_to_piece_of_one_plane ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/roof_util.rs (target/debug/build/orbit-core/895843bebe632352/out/roof_util-895843bebe632352)
+
+running 1 test
+test the_oracles_measure_what_they_say ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/stair_layout.rs (target/debug/build/orbit-core/17dec48d3a8aa8cf/out/stair_layout-17dec48d3a8aa8cf)
+
+running 25 tests
+test walls_are_read_from_their_plan_members ... ok
+test a_tread_without_a_nosing_has_its_board_under_it ... ok
+test stair_7_10_case_03_the_well_is_the_projection_of_the_headroom ... ok
+test stair_7_10_case_19_u_fitted_to_a_room ... ok
+test stair_7_10_case_08_model_c_hung ... ok
+test stair_7_10_case_01_model_a ... ok
+test stair_7_10_case_04_u_fitted ... ok
+test the_anchors_of_7_9 ... ok
+test the_nosing_may_be_as_deep_as_50_mm ... ok
+test a_floor_is_chosen_by_elevation ... ok
+test a_landing_guard_leaves_out_the_edges_at_walls ... ok
+test stair_7_10_case_06_l ... ok
+test a_u_whose_second_flight_is_short_keeps_no_tongue ... ok
+test stair_7_10_case_10_beside_a_wall ... ok
+test stair_7_10_case_16_open_risers ... ok
+test stair_7_10_case_09_solid ... ok
+test stair_7_10_case_06_the_two_hands_are_mirror_images ... ok
+test stair_7_10_case_13_width ... ok
+test stair_7_10_case_12_stacked_u ... ok
+test stair_7_10_case_11_top_pin ... ok
+test the_guard_between_the_flights_is_there_however_short ... ok
+test stair_7_10_case_17_railing_and_structure ... ok
+test the_guard_stands_beside_the_stairs_own_top_approach ... ok
+test any_railing_keeps_to_its_place ... ok
+test any_legal_stair_is_laid_out_and_has_its_headroom ... ok
+
+test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests/stair_solve.rs (target/debug/build/orbit-core/65d671fc328a05e1/out/stair_solve-65d671fc328a05e1)
+
+running 32 tests
+test stair_7_10_case_04_u_fitted ... ok
+test stair_7_10_case_01_model_a ... ok
+test landing_after_moves_the_landing ... ok
+test stair_7_10_case_06_l ... ok
+test stair_7_10_case_08_model_c_hung ... ok
+test pins_override_the_search ... ok
+test a_u_given_a_wide_space_is_offered_the_usual_width ... ok
+test the_alternatives_are_ranked ... ok
+test an_l_moves_its_landing_only_when_it_must ... ok
+test a_straight_stair_is_fitted_along_its_length ... ok
+test stair_7_10_case_13_width ... ok
+test a_space_too_narrow_names_the_width ... ok
+test the_figures_of_the_other_levels ... ok
+test the_pitch_line_passes_through_the_nosings_of_every_flight ... ok
+test stair_7_10_case_19_u_fitted_to_a_room ... ok
+test the_example_message_of_7_3 ... ok
+test stair_7_10_case_15_flight_rise ... ok
+test stair_7_10_case_05_u_that_cannot_fit ... ok
+test stair_7_10_case_16_open_risers ... ok
+test the_stair_climbs_from_the_lower_elevation ... ok
+test every_rule_a_pin_can_break_is_reported ... ok
+test the_naive_rule_fails_where_7_3_says_it_does ... ok
+test pins_that_cannot_hold_are_refused_with_the_numbers ... ok
+test stair_7_10_case_11_top_pin ... ok
+test values_no_stair_can_have_are_refused_by_name ... ok
+test stair_7_10_case_20_too_short ... ok
+test stair_7_10_case_02_rise_sweep_ibc ... ok
+test an_unpinned_stair_breaks_no_rule ... ok
+test stair_7_10_case_02_rise_sweep_irc ... ok
+test stair_7_10_case_18_any_stair_is_solved_or_refused ... ok
+test a_mirrored_stair_is_the_other_turn ... ok
+test rise_sweep_with_a_landing ... ok
+
+test result: ok. 32 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.28s
+
+     Running tests/svg_golden.rs (target/debug/build/orbit-core/94885a87adf909b5/out/svg_golden-94885a87adf909b5)
+
+running 16 tests
+test the_xml_reader_refuses_what_is_not_well_formed ... ok
+test a_part_with_no_place_on_paper_does_not_spoil_the_sheet ... ok
+test primitives_keep_the_order_of_the_ir ... ok
+test a_schedule_that_was_not_formatted_does_not_spoil_the_sheet ... ok
+test golden_text_metric ... ok
+test golden_text_imperial ... ok
+test golden_plan_poche ... ok
+test golden_section_mark ... ok
+test golden_title_block ... ok
+test golden_hatches_and_pens ... ok
+test scales_13_8_are_true ... ok
+test golden_dimension_chain ... ok
+test sizes_13_8_are_physical ... ok
+test text_survives_the_file ... ok
+test polylines_keep_their_points ... ok
+test any_ir_gives_a_well_formed_sheet ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+
+     Running tests/sync_conflicts.rs (target/debug/build/orbit-core/5123f97861f8e5f1/out/sync_conflicts-5123f97861f8e5f1)
+
+running 4 tests
+test case_04_an_import_of_a_stale_export ... ok
+test every_row_has_a_vector_in_both_orders ... ok
+test notice_vectors_from_the_file_alone ... ok
+test case_09_who_is_told ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+
+     Running tests/sync_convergence.rs (target/debug/build/orbit-core/92627ec7dc0fc971/out/sync_convergence-92627ec7dc0fc971)
+
+running 4 tests
+test replays_change_nothing ... ok
+test the_generator_reaches_every_notice ... ok
+test replicas_converge_and_nothing_is_silent ... ok
+test copies_converge ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.49s
+
+     Running tests/sync_hub.rs (target/debug/build/orbit-core/f2b6810d07857efc/out/sync_hub-f2b6810d07857efc)
+
+running 12 tests
+test a_document_that_was_not_created ... ok
+test create_is_idempotent ... ok
+test push_refuses_a_base_beyond_the_head_and_goes_on ... ok
+test a_pulled_change_carries_the_servers_author_and_time ... ok
+test push_assigns_a_dense_order_and_reuses_the_number_of_a_known_change ... ok
+test pull_pages_by_count_and_by_bytes_with_at_least_one_change ... ok
+test faults ... ok
+test push_refuses_a_change_that_is_too_large ... ok
+test push_takes_16_changes_and_2_mib ... ok
+test push_answers_a_change_that_is_larger_than_a_push ... ok
+test pull_clamps_what_the_client_asks_for ... ok
+test blobs_are_addressed_by_content ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.89s
+
+     Running tests/sync_replica.rs (target/debug/build/orbit-core/d5ed6d1df29695d5/out/sync_replica-d5ed6d1df29695d5)
+
+running 44 tests
+test an_edit_without_ops_makes_no_change ... ok
+test a_document_without_a_plain_title ... ok
+test a_newer_op_format_stops_the_replica_before_it ... ok
+test a_file_without_its_whole_log_is_read_only ... ok
+test a_replica_with_its_own_sequencer_confirms_at_once_and_asks_for_nothing ... ok
+test a_document_that_is_gone_from_the_server ... ok
+test a_server_behind_the_replica_makes_it_read_only ... ok
+test a_push_that_is_answered_in_part_or_not_at_all ... ok
+test case_06_a_sent_change_is_undone_by_a_change_that_waits ... ok
+test a_server_with_another_history ... ok
+test a_failure_is_reported_and_the_request_made_again ... ok
+test case_06_a_held_undo_is_dropped_by_its_redo ... ok
+test a_new_edit_clears_what_could_be_redone ... ok
+test an_undo_says_what_it_could_not_put_back ... ok
+test case_13_blobs ... ok
+test attaching_queues_the_log_again ... ok
+test case_06_an_unsent_change_is_dropped_and_redo_issues_it_again ... ok
+test from_parts_and_into_parts_are_one_state ... ok
+test everything_works_through_sync_step_alone ... ok
+test case_14_a_copy_sends_what_the_original_dropped ... ok
+test requests_in_order ... ok
+test undoing_a_change_that_did_nothing_makes_no_change ... ok
+test case_11_with_equal_revisions_both_sides_stop ... ok
+test a_change_the_server_refuses_is_kept_for_its_author_and_the_queue_goes_on ... ok
+test a_page_with_a_gap_is_taken_up_to_the_gap ... ok
+test take_dirty_says_what_changed_and_only_that ... ok
+test a_value_that_is_too_large_is_refused ... ok
+test case_11_stale_state_is_folded_again ... ok
+test case_11_unsent_changes_survive_the_update ... ok
+test notices_wait_until_they_are_acknowledged ... ok
+test the_next_change_follows_on_the_one_before_a_refused_one ... ok
+test case_14_an_undo_in_the_tail_of_a_copy ... ok
+test case_03_what_nobody_else_writes_is_in_effect ... ok
+test an_op_that_no_change_can_hold_is_refused ... ok
+test case_06_an_offline_edit_its_offline_undo_and_a_foreign_write ... ok
+test case_11_a_faulty_older_program_is_contained ... ok
+test case_06_insert_delete_and_rename_rename ... ok
+test case_14_copies ... ok
+test an_action_of_too_many_ops_becomes_several_changes ... ok
+test case_06_a_stack_with_a_foreign_write_at_every_position ... ok
+test case_15_a_kill_at_every_point ... ok
+test a_push_holds_16_changes_and_2_mib ... ok
+test an_insert_that_is_too_large_goes_on_in_set_fields ... ok
+test case_10_ten_thousand_changes_behind ... ok
+
+test result: ok. 44 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.16s
+
+     Running tests/sync_undo.rs (target/debug/build/orbit-core/623d25c09d329ecc/out/sync_undo-623d25c09d329ecc)
+
+running 18 tests
+test an_edit_of_undecoded_text_is_refused ... ok
+test redo_of_the_undo_of_a_sent_change_that_did_nothing ... ok
+test the_undo_of_a_change_that_does_nothing_yet ... ok
+test an_undo_that_cannot_be_made_is_reported_and_left_behind ... ok
+test an_undo_puts_back_what_it_can_and_names_the_rest ... ok
+test a_released_undo_that_cannot_be_made_is_refused ... ok
+test a_new_edit_clears_all_of_a_step ... ok
+test a_pending_change_larger_than_a_push_is_refused_and_the_queue_goes_on ... ok
+test a_step_that_loses_a_part ... ok
+test a_value_that_does_not_fit_behind_a_guard ... ok
+test case_14_an_attached_undo_that_grows ... ok
+test a_held_undo_is_cut_in_front_of_what_follows ... ok
+test an_undo_of_several_changes_is_one_step ... ok
+test a_held_undo_is_cut_into_changes_when_it_is_released ... ok
+test case_14_a_redo_of_an_attached_undo_of_several_changes ... ok
+test case_14_an_undo_of_several_changes_is_attached ... ok
+test case_14_an_attached_undo_is_cut_where_it_was ... ok
+test an_undo_of_several_changes_in_every_weather ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.58s
+
+     Running unittests src/lib.rs (target/debug/build/orbit-store/9081c91b3d6534ff/out/orbit_store-9081c91b3d6534ff)
+
+running 2 tests
+test tests::random_ids_are_uuid_v7 ... ok
+test schema::tests::the_schema_is_valid_sql ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests orbit_base
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests orbit_check
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests orbit_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests orbit_store
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: 1 target failed:
+    `-p orbit-core --lib`
+done

@@ -1,0 +1,218 @@
+[
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Insert\":{\"after\":\"00000000000000000000000000000003\",\"fields\":{\"h\":\"@00000000000000000000000002.top\",\"w\":\"12'-6 1/2\\\"\"},\"id\":\"00000000000000000000000000000001\",\"kind\":\"block:wall\",\"name\":\"a\",\"note\":\"n\",\"parent\":\"00000000000000000000000000000002\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Insert\":{\"after\":\"00000000000000000000000000000003\",\"fields\":{\"h\":\"@00000000000000000000000002.top\",\"w\":\"12'-6 1/2\\\"\"},\"id\":\"00000000000000000000000000000001\",\"kind\":\"block:wall\",\"name\":\"a\",\"note\":\"n\",\"parent\":\"00000000000000000000000000000002\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "op_0",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Insert\":{\"after\":null,\"fields\":{},\"id\":\"00000000000000000000000000000001\",\"kind\":\"defaults:@00000000000000000000000002\",\"name\":null,\"note\":null,\"parent\":null}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Insert\":{\"after\":null,\"fields\":{},\"id\":\"00000000000000000000000000000001\",\"kind\":\"defaults:@00000000000000000000000002\",\"name\":null,\"note\":null,\"parent\":null}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "op_1",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"SetField\":{\"field\":\"w\",\"id\":\"00000000000000000000000000000001\",\"value\":\"1m\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"SetField\":{\"field\":\"w\",\"id\":\"00000000000000000000000000000001\",\"value\":\"1m\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "op_2",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"SetField\":{\"field\":\"w\",\"id\":\"00000000000000000000000000000001\",\"value\":null}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"SetField\":{\"field\":\"w\",\"id\":\"00000000000000000000000000000001\",\"value\":null}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "op_3",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"SetName\":{\"id\":\"00000000000000000000000000000001\",\"name\":\"a\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"SetName\":{\"id\":\"00000000000000000000000000000001\",\"name\":\"a\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "op_4",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"SetNote\":{\"id\":\"00000000000000000000000000000001\",\"note\":\"n\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"SetNote\":{\"id\":\"00000000000000000000000000000001\",\"note\":\"n\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "op_5",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Move\":{\"after\":null,\"id\":\"00000000000000000000000000000001\",\"parent\":\"00000000000000000000000000000002\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Move\":{\"after\":null,\"id\":\"00000000000000000000000000000001\",\"parent\":\"00000000000000000000000000000002\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "op_6",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Delete\":{\"id\":\"00000000000000000000000000000001\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Delete\":{\"id\":\"00000000000000000000000000000001\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "op_7",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Restore\":{\"id\":\"00000000000000000000000000000001\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Restore\":{\"id\":\"00000000000000000000000000000001\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "op_8",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Guarded\":{\"expect\":\"00000000000000000000000000000002\",\"op\":{\"Delete\":{\"id\":\"00000000000000000000000000000001\"}},\"stamp\":\"00000000000000000000000000000000\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Guarded\":{\"expect\":\"00000000000000000000000000000002\",\"op\":{\"Delete\":{\"id\":\"00000000000000000000000000000001\"}},\"stamp\":\"00000000000000000000000000000000\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "op_9",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Explode\":{}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":\"[{\\\"Explode\\\":{}}]\",\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "undecodable ops: an unknown op",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":{\"Delete\":null},\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":\"{\\\"Delete\\\":null}\",\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "undecodable ops: not a list",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[1.5],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":\"[1.5]\",\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "undecodable ops: a number with a fraction",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"SetField\":{\"field\":\"w\",\"id\":\"00000000000000000000000000000001\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":\"[{\\\"SetField\\\":{\\\"field\\\":\\\"w\\\",\\\"id\\\":\\\"00000000000000000000000000000001\\\"}}]\",\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "undecodable ops: a missing member",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Delete\":{\"id\":\"00000000000000000000000000000001\",\"why\":\"x\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":\"[{\\\"Delete\\\":{\\\"id\\\":\\\"00000000000000000000000000000001\\\",\\\"why\\\":\\\"x\\\"}}]\",\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "undecodable ops: an unknown member",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Delete\":{\"id\":\"0000000000000000000000000000000A\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":\"[{\\\"Delete\\\":{\\\"id\\\":\\\"0000000000000000000000000000000A\\\"}}]\",\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "undecodable ops: an id in capitals",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Delete\":{\"id\":\"1\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":\"[{\\\"Delete\\\":{\\\"id\\\":\\\"1\\\"}}]\",\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "undecodable ops: a short id",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Insert\":{\"after\":null,\"fields\":{},\"id\":\"00000000000000000000000000000001\",\"kind\":\"block:\",\"name\":null,\"note\":null,\"parent\":null}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":\"[{\\\"Insert\\\":{\\\"after\\\":null,\\\"fields\\\":{},\\\"id\\\":\\\"00000000000000000000000000000001\\\",\\\"kind\\\":\\\"block:\\\",\\\"name\\\":null,\\\"note\\\":null,\\\"parent\\\":null}}]\",\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "undecodable ops: a malformed kind",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Guarded\":{\"expect\":\"00000000000000000000000000000001\",\"op\":{\"Insert\":{\"after\":null,\"fields\":{},\"id\":\"00000000000000000000000000000001\",\"kind\":\"let\",\"name\":null,\"note\":null,\"parent\":null}},\"stamp\":\"00000000000000000000000000000001\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":\"[{\\\"Guarded\\\":{\\\"expect\\\":\\\"00000000000000000000000000000001\\\",\\\"op\\\":{\\\"Insert\\\":{\\\"after\\\":null,\\\"fields\\\":{},\\\"id\\\":\\\"00000000000000000000000000000001\\\",\\\"kind\\\":\\\"let\\\",\\\"name\\\":null,\\\"note\\\":null,\\\"parent\\\":null}},\\\"stamp\\\":\\\"00000000000000000000000000000001\\\"}}]\",\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "undecodable ops: a guard over an insert",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Guarded\":{\"expect\":\"00000000000000000000000000000001\",\"op\":{\"Guarded\":{\"expect\":\"00000000000000000000000000000001\",\"op\":{\"Delete\":{\"id\":\"00000000000000000000000000000001\"}},\"stamp\":\"00000000000000000000000000000001\"}},\"stamp\":\"00000000000000000000000000000001\"}}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":\"[{\\\"Guarded\\\":{\\\"expect\\\":\\\"00000000000000000000000000000001\\\",\\\"op\\\":{\\\"Guarded\\\":{\\\"expect\\\":\\\"00000000000000000000000000000001\\\",\\\"op\\\":{\\\"Delete\\\":{\\\"id\\\":\\\"00000000000000000000000000000001\\\"}},\\\"stamp\\\":\\\"00000000000000000000000000000001\\\"}},\\\"stamp\\\":\\\"00000000000000000000000000000001\\\"}}]\",\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "undecodable ops: a guard over a guard",
+ "reads": true
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[{\"Undecodable\":\"x\"}],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "canonical": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":\"[{\\\"Undecodable\\\":\\\"x\\\"}]\",\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "undecodable ops: the mark of ops that did not decode",
+ "reads": true
+},
+{
+ "bytes": "",
+ "name": "no change: nothing",
+ "reads": false
+},
+{
+ "bytes": "change",
+ "name": "no change: not JSON",
+ "reads": false
+},
+{
+ "bytes": "[]",
+ "name": "no change: not an object",
+ "reads": false
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1, \"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "no change: whitespace",
+ "reads": false
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}\n",
+ "name": "no change: a final newline",
+ "reads": false
+},
+{
+ "bytes": "{\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[],\"apply_rev\":7,\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "no change: keys out of order",
+ "reads": false
+},
+{
+ "bytes": "{\"apply_rev\":7,\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "no change: a key twice",
+ "reads": false
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set \\u00e9\",\"ops\":[],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "no change: a needless escape",
+ "reads": false
+},
+{
+ "bytes": "{\"apply_rev\":7.0,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "no change: a number with a fraction",
+ "reads": false
+},
+{
+ "bytes": "{\"apply_rev\":65536,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "no change: a number out of range",
+ "reads": false
+},
+{
+ "bytes": "{\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "no change: a missing member",
+ "reads": false
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"from\":2,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "no change: an unknown member",
+ "reads": false
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"ababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "no change: a short hash",
+ "reads": false
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababAB\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "no change: a hash in capitals",
+ "reads": false
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":[],\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "no change: no format",
+ "reads": false
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "no change: no ops",
+ "reads": false
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":\"[]\",\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "no change: no ops, as a string",
+ "reads": false
+},
+{
+ "bytes": "{\"apply_rev\":7,\"base_hash\":\"abababababababababababababababababababababababababababababababab\",\"base_seq\":18446744073709551615,\"format\":1,\"id\":\"00000000000000000000000000000001\",\"label\":\"set é\",\"ops\":\"[{\\\"Delete\\\":{\\\"id\\\":\\\"00000000000000000000000000000001\\\"}}]\",\"prev\":\"00000000000000000000000000000003\",\"replica\":\"00000000000000000000000000000002\"}",
+ "name": "no change: ops as a string",
+ "reads": false
+}
+]

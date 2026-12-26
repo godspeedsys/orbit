@@ -1,0 +1,13 @@
+[package]
+name = "orbit-check"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+libm.workspace = true
+orbit-base.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true

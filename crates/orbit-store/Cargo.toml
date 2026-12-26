@@ -1,0 +1,16 @@
+[package]
+name = "orbit-store"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+orbit-core.workspace = true
+rusqlite.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+# "trace": the kill tests look at the file before every statement. "hooks": they make a COMMIT fail.
+rusqlite = { workspace = true, features = ["hooks", "trace"] }
+# The document tests of orbit-core, whose helpers are used here too, read their vectors with it.
+serde_json.workspace = true

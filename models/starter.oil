@@ -1,0 +1,23 @@
+// Starter house: one storey and a loft under a gable roof.
+document { units: metric, module: metric, rules: irc, catalog: 1, title: "Starter house" }
+
+level ground at 0
+level loft   at 2.7m
+
+wall  shell on ground along rect(8m, 6m) { top: loft + 90cm }
+floor slab  on ground
+floor deck  on loft
+roof  attic on shell { shape: gable, pitch: 9:12, overhang: 45cm }
+
+door     front in shell.south at center
+window   in shell.south at left(1m)
+window   in shell.south at right(1m)
+window   in shell.north at center { width: 1.8m }
+window   in shell.east  at center
+window   in shell.west  at center { sill: loft + 90cm, width: 90cm, height: 1.1m }
+skylight in attic.south at (5.5m, 55%)
+
+stair up from ground to loft at (2m, 3m) facing east
+
+space living   on ground at (4m, 1.5m)
+space sleeping on loft   at (1m, 3m)

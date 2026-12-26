@@ -1,0 +1,21 @@
+Kernel: Solid::skin fails ("in a chain of planes that spreads over more than twice the tolerance") or slivers of 3 to 11 cm3
+are lost for columns through one slab in a turned group. Turn 31 (12 columns): the skin fails; so do 26, 27, 30, 35, 55, 60, 64, 75.
+Turn 23 and 76 (4 columns): E-THIN. The toy kinds of crates/orbit-core/tests/engine_common/house.rs:
+
+level ground at 0
+level first at 3m
+floor f on first { outline: rect(40m, 40m, at: (-20m, -20m)) }
+group g at (1.23m, 2.34m) rotated 31deg {
+column c0 on ground at (1m, 1m) { height: 5m }
+column c1 on ground at (3m, 1m) { height: 5m }
+column c2 on ground at (5m, 1m) { height: 5m }
+column c3 on ground at (7m, 1m) { height: 5m }
+column c4 on ground at (1m, 3m) { height: 5m }
+column c5 on ground at (3m, 3m) { height: 5m }
+column c6 on ground at (5m, 3m) { height: 5m }
+column c7 on ground at (7m, 3m) { height: 5m }
+column c8 on ground at (1m, 5m) { height: 5m }
+column c9 on ground at (3m, 5m) { height: 5m }
+column c10 on ground at (5m, 5m) { height: 5m }
+column c11 on ground at (7m, 5m) { height: 5m }
+}

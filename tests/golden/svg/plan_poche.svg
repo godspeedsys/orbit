@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" font-family="Helvetica, Arial, sans-serif" xml:space="preserve">
+<title>A101 Test sheet</title>
+<defs>
+<pattern id="h1" width="1.5" height="1.5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M0 0.75H1.5" stroke-width="0.13"/></pattern>
+<pattern id="h2" width="2" height="2" patternUnits="userSpaceOnUse"><path d="M0.35 0.35h0.3v0.3h-0.3ZM1.35 1.35h0.3v0.3h-0.3Z" fill="#000" stroke="none"/></pattern>
+</defs>
+<rect width="297" height="210" fill="#fff" stroke="none"/>
+<path d="M10 200L287 200L287 10L10 10Z" stroke-width="0.5"/>
+<g data-view="plan_ground" data-kind="plan">
+<path d="M60 140L160 140L160 134L66 134L66 120L60 120Z" fill="url(#h1)" fill-rule="evenodd" stroke="none" data-poche="brick"/>
+<path d="M60 102L66 102L66 60L60 60Z" fill="url(#h1)" fill-rule="evenodd" stroke="none" data-poche="brick"/>
+<path d="M100 100L124 100L124 80L100 80ZM106 94L118 94L118 86L106 86Z" fill="url(#h2)" fill-rule="evenodd" stroke="none" data-poche="concrete"/>
+<path d="M60 140L160 140L160 134L66 134L66 120L60 120Z" stroke-width="0.5"/>
+<path d="M60 102L66 102L66 60L60 60Z" stroke-width="0.5"/>
+<path d="M100 100L124 100L124 80L100 80Z" stroke-width="0.5"/>
+<path d="M106 94L118 94L118 86L106 86Z" stroke-width="0.5"/>
+<path d="M66 120L84 120" stroke-width="0.35"/>
+<path d="M84 120A18 18 0 0 0 66 102" stroke-width="0.18"/>
+<path d="M48 152L160 152" stroke-width="0.18" stroke-dasharray="2 1" stroke-linecap="butt"/>
+<path d="M132 134L132 60" stroke-width="0.18" stroke-dasharray="2 1" stroke-linecap="butt"/>
+<path d="M48 90L160 90" stroke-width="0.18" stroke-dasharray="6 1 1 1" stroke-linecap="butt"/>
+<path d="M66 70L160 70" stroke-width="0.25"/>
+<text x="75" y="114" font-size="3.482" text-anchor="middle" fill="#000" stroke="none">D1</text>
+</g>
+<g data-title="">
+<path d="M227 200L227 10" stroke-width="0.5"/>
+<text x="229" y="198" font-size="3.482" fill="#000" stroke="none">Sheet 1 of 1</text>
+<path d="M227 193.5L287 193.5" stroke-width="0.18"/>
+<text x="229" y="191.5" font-size="6.964" fill="#000" stroke="none">A101</text>
+<path d="M227 184.5L287 184.5" stroke-width="0.18"/>
+<text x="229" y="182.5" font-size="6.964" fill="#000" stroke="none">Test sheet</text>
+<path d="M227 175.5L287 175.5" stroke-width="0.18"/>
+</g>
+</svg>

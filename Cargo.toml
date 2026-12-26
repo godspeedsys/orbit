@@ -1,16 +1,30 @@
-[package]
-name = "orbit"
+[workspace]
+resolver = "2"
+members = [
+    "crates/orbit-base",
+    "crates/orbit-core",
+    "crates/orbit-check",
+    "crates/orbit-store",
+    "crates/orbit-app",
+]
+
+[workspace.package]
 version = "0.1.0"
 edition = "2021"
 
-[dependencies]
+[workspace.dependencies]
+orbit-base = { path = "crates/orbit-base" }
+orbit-core = { path = "crates/orbit-core" }
+orbit-check = { path = "crates/orbit-check" }
+orbit-store = { path = "crates/orbit-store" }
+
 # Window + event loop
 winit = "0.30"
 
 # GPU rendering
 wgpu = "24"
 
-# Math
+# Math (the app's camera only)
 nalgebra = "0.33"
 
 # SQLite (bundled for portability)
@@ -19,15 +33,18 @@ rusqlite = { version = "0.32", features = ["bundled", "blob"] }
 # UUIDv7
 uuid = { version = "1", features = ["v7"] }
 
-# Serialization
-serde = { version = "1", features = ["derive"] }
-serde_json = "1"
+# Serialization. "rc": names are Arc<str>. "float_roundtrip": a proof bundle must read back bit for bit (12.1).
+serde = { version = "1", features = ["derive", "rc"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+
+# Query fingerprints, state and log hashes, content hashes
+sha2 = "0.10"
+
+# Bit-identical trigonometry across platforms
+libm = "0.2"
 
 # Spatial index (R-tree)
 rstar = "0.12"
-
-# Time (ISO 8601)
-chrono = { version = "0.4", features = ["serde"] }
 
 # Error handling
 thiserror = "2"
@@ -40,8 +57,29 @@ env_logger = "0.11"
 # Async block_on for wgpu init
 pollster = "0.4"
 
-# Zero-copy byte casting for packed BLOBs and GPU buffers
+# Zero-copy byte casting for GPU buffers
 bytemuck = { version = "1", features = ["derive"] }
 
 # PNG export for screenshots
 image = "0.25"
+
+# Property tests (dev-dependency only)
+proptest = "1"
+
+# The property tests of these crates do in a debug build what takes minutes there and seconds with a little optimisation.
+# Debug assertions and overflow checks stay on.
+[profile.test.package.orbit-base]
+opt-level = 1
+
+[profile.test.package.orbit-core]
+opt-level = 1
+
+[profile.test.package.orbit-check]
+opt-level = 1
+
+# SQLite and SHA-256, which the tests of orbit-store wait for.
+[profile.test.package.libsqlite3-sys]
+opt-level = 2
+
+[profile.test.package.sha2]
+opt-level = 2

@@ -1,0 +1,30 @@
+document
+  units: metric
+  module: metric
+  rules: irc
+  catalog: 1
+  title: "Starter house"
+level ground <At 0>
+level loft <At 27/10M>
+wall shell <On ground> <Along (rect! 8/1M 6/1M)>
+  top: (+ loft 9/10Cm)
+floor slab <On ground>
+floor deck <On loft>
+roof attic <On shell>
+  shape: gable
+  pitch: 9:12
+  overhang: 9/20Cm
+door front <In shell.south> <At center>
+window <In shell.south> <At (left! 1/1M)>
+window <In shell.south> <At (right! 1/1M)>
+window <In shell.north> <At center>
+  width: 9/5M
+window <In shell.east> <At center>
+window <In shell.west> <At center>
+  sill: (+ loft 9/10Cm)
+  width: 9/10Cm
+  height: 11/10M
+skylight <In attic.south> <At (tuple 11/2M 0.55pct)>
+stair up <From ground> <To loft> <At (tuple 2/1M 3/1M)> <Facing east>
+space living <On ground> <At (tuple 4/1M 3/2M)>
+space sleeping <On loft> <At (tuple 1/1M 3/1M)>
